@@ -47,7 +47,8 @@ button{cursor:pointer}
 .nav a:hover{background:rgba(255,255,255,.22)}
 .stage{display:grid;background:var(--card);border-radius:var(--r) var(--r) 0 0;overflow:hidden;color:var(--ink)}
 .mapbox{position:relative;background:var(--seaMap);min-height:320px}
-.mapbox svg{display:block;width:100%;height:auto;aspect-ratio:2.5;touch-action:manipulation}
+.mapbox svg{display:block;width:100%;height:auto;aspect-ratio:2.3;touch-action:manipulation}
+@media (max-width:1000px){.mapbox svg{aspect-ratio:1.45}}
 .zoom{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap}
 .zoom button,.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 13px;font-size:14px;min-height:36px}
 .zoom button[aria-pressed=true],.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -58,7 +59,19 @@ button{cursor:pointer}
 .side .when{font:600 15px Outfit,sans-serif;color:var(--sea)}
 :root .side .when{color:light-dark(#0e6f73,#7fd3cf)}
 svg text{font-family:Outfit,sans-serif;paint-order:stroke;stroke:var(--seaMap);stroke-linejoin:round}
-.stop-dot{cursor:pointer}
+.lbl{cursor:pointer}
+.lbl rect{fill:var(--card);stroke:var(--line);stroke-width:1px;vector-effect:non-scaling-stroke}
+.lbl text{fill:var(--ink);stroke:none;font-weight:600}
+.lbl.main>rect:first-child{stroke:var(--sea);stroke-width:1.5px;filter:drop-shadow(0 1px 1.5px rgb(16 35 31/.25))}
+.lbl.main .num{fill:var(--sea);stroke:none}.lbl.main text.n{fill:#fff;font-weight:700}
+.lbl.main.on>rect:first-child{fill:var(--hib);stroke:var(--hib)}.lbl.main.on text{fill:#fff}.lbl.main.on .num{fill:#fff}.lbl.main.on text.n{fill:var(--hib)}
+.lbl.sub.on rect{fill:var(--hib);stroke:var(--hib)}.lbl.sub.on text{fill:#fff}
+.lbl.dim,.it-dot.dim{opacity:.55}
+.lbl:hover>rect:first-child{stroke:var(--hib)}
+.lbl:focus-visible{outline:none}.lbl:focus-visible>rect:first-child{stroke:var(--hib);stroke-width:3px}
+.sdot{cursor:pointer}
+.zoom .back{order:-1;background:var(--hib);color:#fff;border-color:var(--hib)}
+.legend .hint{color:var(--mute)}
 .it-dot{cursor:pointer}
 .stepper{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;overflow:hidden}
 .stepper button{border:0;background:transparent;width:44px;height:40px;font-size:20px}
@@ -129,7 +142,7 @@ dt{color:var(--mute)}dd{margin:0}
 .status{position:fixed;right:14px;bottom:14px;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .3s;pointer-events:none}
 .status.on{opacity:1}
 @media (max-width:900px){.side{grid-template-columns:1fr}.vars,.claude{grid-template-columns:1fr}}
-@media (max-width:600px){.mapbox svg{aspect-ratio:1.15}}
+@media (max-width:600px){.mapbox svg{aspect-ratio:.95}.zoom{right:10px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.zoom button{flex:none;padding:6px 11px}.legend{font-size:12px;gap:8px}}
 @media (max-width:600px){.leg{grid-template-columns:1fr}.leg .move{grid-column:1}.kpi b{font-size:28px}.legend{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
@@ -149,10 +162,10 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
   <div class="stage">
    <div class="mapbox">
     <div class="zoom" role="group" aria-label="Kartenausschnitt">
-     <button data-z="all" aria-pressed="true">Ganze Reise</button><button data-z="west">Halbinsel</button><button data-z="kl">Rund um KL</button><button data-z="sabah">Sabah</button>
+     <button data-z="all" aria-pressed="true">Ganze Reise</button><button data-z="west">Halbinsel</button><button data-z="kl">Rund um KL</button><button data-z="sabah">Sabah</button><button id="mapBack" class="back" hidden>Zurück zur Übersicht</button>
     </div>
     <svg id="map" viewBox="0 0 2020 672" role="img" aria-label="Karte von Malaysia mit der Reiseroute"></svg>
-    <div class="legend"><span><i style="background:var(--sea)"></i>Station</span><span><i style="background:var(--yes)"></i>Ja</span><span><i style="background:var(--maybe)"></i>Vielleicht</span><span><i style="background:#fff;border:1px solid var(--mute)"></i>offen</span></div>
+    <div class="legend"><span><i style="background:var(--sea)"></i>Station</span><span><i style="background:var(--yes)"></i>Ja</span><span><i style="background:var(--maybe)"></i>Vielleicht</span><span><i style="background:#fff;border:1px solid var(--mute)"></i>offen</span><span class="hint">Station antippen: Ausflüge dort sehen</span></div>
    </div>
    <aside class="side" id="side" aria-live="polite"></aside>
   </div>
@@ -258,50 +271,111 @@ function fitInfo(it){if(!it.days)return null;const L=legs().out.find(l=>l.s.id==
   return hits.length?{ok:true,t:'Passt: '+hits.join(', ')}:{ok:false,t:'Passt mit den aktuellen Daten nicht ('+it.days.map(x=>WD[x]).join('/')+')'}}
 
 /* ---------- map ---------- */
+/* Hauptlabels = Stationen (immer sichtbar), Nebenlabels = Ausflüge.
+   Antippen einer Station zoomt hinein und zeigt ihre Ausflüge mit Namen. */
 const B=LAND.B,K=LAND.k;
 const P=(lat,lon)=>[(lon-B.x0)*100,(B.y1-lat)*100*K];
 const VB={all:[0,0,2020,672],west:[0,60,560,560],kl:[206,424,44,32],sabah:[1600,40,420,300]};
-function fitVB(v){const w=svg.clientWidth||900,h=svg.clientHeight||360,a=w/h;let [x,y,W,H]=v;if(W/H<a){const n=H*a;x-=(n-W)/2;W=n}else{const n=W/a;y-=(n-H)/2;H=n}return [x,y,W,H]}
-let zoom='all',sel={type:'stop',id:'kl1'};
 const svg=$('#map');
+function fitVB(v){const w=svg.clientWidth||900,h=svg.clientHeight||360,a=w/h;let [x,y,W,H]=v;if(W/H<a){const n=H*a;x-=(n-W)/2;W=n}else{const n=W/a;y-=(n-H)/2;H=n}return [x,y,W,H]}
+let zoom='all',focus=null,sel={type:'stop',id:'kl1'},curVB=null,animId=0;
 function itemColor(id){const v=S.votes[id];return v==='ja'?'var(--yes)':v==='vielleicht'?'var(--maybe)':v==='nein'?'var(--no)':'#fff'}
-const LDIR={kl1:'r',kl2:'r',ch:'r',melaka:'r',ipoh:'l',penang:'l',sepilok:'u',kina:'d',kundasang:'u',kk:'l',bade:'r'};
-function labelAt(s,cx,cy,r,u){const t=esc(s.id==='bade'?R.variants[S.variant].place:s.short);const d=LDIR[s.id]||'r';const fs=15*u;
-  const [x,y,an]=d==='r'?[cx+r+5*u,cy+fs*0.35,'start']:d==='l'?[cx-r-5*u,cy+fs*0.35,'end']:d==='u'?[cx,cy-r-6*u,'middle']:[cx,cy+r+fs,'middle'];
-  return `<text x="${x}" y="${y}" text-anchor="${an}" font-size="${fs}" font-weight="600" stroke-width="${3.5*u}" fill="var(--ink)">${t}</text>`}
-function drawMap(){
-  const vb=fitVB(VB[zoom]);svg.setAttribute('viewBox',vb.map(n=>n.toFixed(1)).join(' '));
-  const w=svg.clientWidth||900;const u=vb[2]/w; // svg units per css px
+const SNAME={kl1:'Kuala Lumpur',kl2:'Kuala Lumpur',ch:'Cameron Highlands',kk:'Kota Kinabalu',penang:'Penang',kina:'Kinabatangan'};
+const stopName=s=>s.id==='bade'?R.variants[S.variant].place:(SNAME[s.id]||s.short);
+const itemShort=it=>it.short||it.title;
+function stopItems(id){const sid=id==='kl2'?'kl1':id==='bade'?'bade'+S.variant:id;return ITEMS.filter(i=>i.stop===sid)}
+function itemStopId(it){if(!it.stop)return null;if(/^bade/.test(it.stop))return 'bade';return it.stop}
+function focusVB(id){const s=R.stops.find(x=>x.id===id);const pts=[P(...stopPos(s)),...stopItems(id).map(i=>P(i.lat,i.lon))];
+  const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+  const W=Math.max(x1-x0,24)*1.9+16,H=Math.max(y1-y0,18)*1.9+12;return fitVB([(x0+x1)/2-W/2,(y0+y1)/2-H/2,W,H])}
+const targetVB=()=>focus?focusVB(focus):fitVB(VB[zoom]);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+function goView(fn){const from=curVB||targetVB();fn();const to=targetVB();syncZoomBtns();
+  if(reduce.matches){drawMap(to);return}const id=++animId,t0=performance.now(),D=420;
+  const step=now=>{if(id!==animId)return;let t=Math.min(1,(now-t0)/D);t=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+    drawMap(from.map((v,i)=>v+(to[i]-v)*t));if(t<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+function syncZoomBtns(){document.querySelectorAll('.zoom button[data-z]').forEach(x=>x.setAttribute('aria-pressed',!focus&&x.dataset.z===zoom));
+  const bk=$('#mapBack');bk.hidden=!focus;if(focus){const s=R.stops.find(x=>x.id===focus);bk.textContent='Zurück zur Übersicht'}}
+const meas=document.createElement('canvas').getContext('2d');
+function tw(t,fs,wt){meas.font=`${wt} ${fs}px Outfit, sans-serif`;return meas.measureText(t).width}
+const hit=(a,b,m=2)=>a.x<b.x+b.w+m&&b.x<a.x+a.w+m&&a.y<b.y+b.h+m&&b.y<a.y+a.h+m;
+const ovl=(a,b)=>Math.max(0,Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x))*Math.max(0,Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y));
+const DIRS=[[1,0],[-1,0],[0,-1],[0,1],[1,-1],[1,1],[-1,-1],[-1,1]];
+/* findet einen freien Platz für ein Label rund um seinen Punkt; required=true nimmt notfalls den am wenigsten verdeckten */
+function place(ax,ay,r,w,h,boxes,W,H,required){let best=null,bo=1e9;
+  for(const dist of required?[r+4,r+18,r+36,r+60,r+90,r+125]:[r+4,r+16]){for(const [dx,dy] of DIRS){const d=dx&&dy?dist*.75:dist;
+    const x=dx>0?ax+d:dx<0?ax-d-w:ax-w/2,y=dy>0?ay+d:dy<0?ay-d-h:ay-h/2;const R_={x,y,w,h};
+    if(x<4||y<4||x+w>W-4||y+h>H-4)continue;let o=0;for(const b of boxes){if(hit(R_,b)){o+=ovl(R_,b)+1;if(!required)break}}
+    if(!o)return {r:R_,lead:dist>r+4};if(o<bo){bo=o;best={r:R_,lead:dist>r+4}}}}
+  return required?best:null}
+function uiBoxes(){const sr=svg.getBoundingClientRect();return [...document.querySelectorAll('.zoom,.legend')].map(e=>{const b=e.getBoundingClientRect();return {x:b.left-sr.left,y:b.top-sr.top,w:b.width,h:b.height}})}
+function drawMap(vbIn){
+  const vb=vbIn||targetVB();curVB=vb;svg.setAttribute('viewBox',vb.map(n=>n.toFixed(2)).join(' '));
+  const W=svg.clientWidth||900,H=svg.clientHeight||360;const u=vb[2]/W;
+  const toPx=(x,y)=>[(x-vb[0])/u,(y-vb[1])/u],toU=(px,py)=>[vb[0]+px*u,vb[1]+py*u];
+  const inView=([px,py])=>px>-20&&py>-20&&px<W+20&&py<H+20;
   const {out}=legs();const act=out.filter(l=>l.on&&l.n>0);
-  let route='';const pts=act.map(l=>P(...stopPos(l.s)));
-  for(let i=0;i<pts.length-1;i++){const [x1,y1]=pts[i],[x2,y2]=pts[i+1];const dist=Math.hypot(x2-x1,y2-y1);if(dist<2)continue;
+  let route='';const rp=act.map(l=>P(...stopPos(l.s)));
+  for(let i=0;i<rp.length-1;i++){const [x1,y1]=rp[i],[x2,y2]=rp[i+1];const dist=Math.hypot(x2-x1,y2-y1);if(dist<2)continue;
     const fly=dist>250;const mx=(x1+x2)/2,my=(y1+y2)/2-(fly?dist*0.18:0);
-    route+=`<path d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" fill="none" stroke="${fly?'var(--hib)':'var(--sea)'}" stroke-width="${2.2*u}" stroke-dasharray="${fly?6*u+' '+5*u:'none'}" opacity=".9"/>`}
-  const showItems=zoom!=='all';
-  let items='';if(showItems){const sc=1/u;
-    const pts=ITEMS.map(it=>{const [x,y]=P(it.lat,it.lon);return {it,x,y,sx:x*sc,sy:y*sc}});
-    for(let k=0;k<40;k++)for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j];let dx=b.sx-a.sx,dy=b.sy-a.sy,d=Math.hypot(dx,dy);if(d<24){if(d<0.01){dx=Math.cos(i+j);dy=Math.sin(i+j);d=1}const m=(24-d)/2;a.sx-=dx/d*m;a.sy-=dy/d*m;b.sx+=dx/d*m;b.sy+=dy/d*m}}
-    for(const p of pts){const it=p.it,on=sel.type==='item'&&sel.id===it.id;const x=p.sx*u,y=p.sy*u;const r=(on?9:7)*u;
-      items+=`<g class="it-dot" data-item="${esc(it.id)}" tabindex="0" role="button" aria-label="${esc(it.title)}"><title>${esc(it.title)}</title>`+
-       (Math.hypot(x-p.x,y-p.y)>2*u?`<line x1="${p.x}" y1="${p.y}" x2="${x}" y2="${y}" stroke="var(--ink)" stroke-width="${u}" opacity=".5"/><circle cx="${p.x}" cy="${p.y}" r="${2*u}" fill="var(--ink)"/>`:'')+
-       `<circle cx="${x}" cy="${y}" r="${r}" fill="${on?'var(--hib)':itemColor(it.id)}" stroke="var(--ink)" stroke-width="${1.4*u}"/>`+
-       (on?`<text x="${x+r+4*u}" y="${y+5*u}" font-size="${14*u}" font-weight="600" stroke-width="${4*u}" fill="var(--ink)">${esc(it.title)}</text>`:'')+`</g>`}}
-  let stops='';let k=0;const seen={};
-  for(const l of out){if(!l.on||!l.n)continue;k++;const [x,y]=P(...stopPos(l.s));const key=Math.round(x)+'_'+Math.round(y);const dup=seen[key];seen[key]=(seen[key]||0)+1;
-    const r=13*u;const off=dup?[2.2*r,0]:[0,0];const cx=x+off[0],cy=y+off[1];
-    const on=sel.type==='stop'&&sel.id===l.s.id;
-    stops+=`<g class="stop-dot" data-stop="${l.s.id}" tabindex="0" role="button" aria-label="${k}. ${esc(l.s.name)}"><circle cx="${cx}" cy="${cy}" r="${r*(on?1.25:1)}" fill="${on?'var(--hib)':'var(--sea)'}" stroke="#fff" stroke-width="${2.5*u}"/><text x="${cx}" y="${cy+4.6*u}" text-anchor="middle" font-size="${13*u}" font-weight="700" fill="#fff" stroke="none">${k}</text>`+
-     (showItems&&zoom==='kl'||dup?'':labelAt(l.s,cx,cy,r,u))+`</g>`}
+    route+=`<path d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" fill="none" stroke="${fly?'var(--hib)':'var(--sea)'}" stroke-width="${2.2*u}" stroke-dasharray="${fly?6*u+' '+5*u:'none'}" opacity=".85"/>`}
+  const boxes=uiBoxes();
+  /* Stationen (doppelte Orte wie KL Anfang/Ende zusammenfassen) */
+  const groups=[];let k=0;
+  for(const l of out){if(!l.on||!l.n)continue;k++;const [x,y]=P(...stopPos(l.s));const g=groups.find(g=>Math.hypot(g.x-x,g.y-y)<1);
+    if(g){g.nums.push(k);g.ids.push(l.s.id)}else groups.push({x,y,nums:[k],ids:[l.s.id],s:l.s})}
+  for(const g of groups){[g.px,g.py]=toPx(g.x,g.y);g.on=sel.type==='stop'&&g.ids.includes(sel.id)||focus&&g.ids.includes(focus);boxes.push({x:g.px-8,y:g.py-8,w:16,h:16})}
+  /* Ausflüge */
+  const showItems=zoom!=='all'||focus;let dots=[];
+  if(showItems){dots=ITEMS.map(it=>{const [x,y]=P(it.lat,it.lon);const [px,py]=toPx(x,y);return {it,px,py,sx:px,sy:py,mine:focus&&itemStopId(it)===focus||(!focus&&false)}}).filter(d=>inView([d.px,d.py]));
+    for(let n=0;n<30;n++)for(let i=0;i<dots.length;i++)for(let j=i+1;j<dots.length;j++){const a=dots[i],b=dots[j];let dx=b.sx-a.sx,dy=b.sy-a.sy,d=Math.hypot(dx,dy);
+      if(d<15){if(d<.01){dx=Math.cos(i+j);dy=Math.sin(i+j);d=1}const m=(15-d)/2;a.sx-=dx/d*m;a.sy-=dy/d*m;b.sx+=dx/d*m;b.sy+=dy/d*m}}
+    for(const d of dots)boxes.push({x:d.sx-6,y:d.sy-6,w:12,h:12})}
+  /* Labels: erst Hauptlabels, dann Nebenlabels der gewählten Station, dann weitere Nebenlabels wo Platz ist */
+  let lead='',labels='';const FS=W<520?13:14.5,FI=W<520?12:13;
+  for(const g of groups){const num=g.nums.join(' + ');const name=W<520&&g.s.id!=='bade'?g.s.short:stopName(g.s);const bw=Math.max(22,tw(num,FS-2,700)+12);
+    let txt=name,w=bw+tw(txt,FS,600)+16;const h=FS+14;let pl=place(g.px,g.py,8,w,h,boxes,W,H,false);
+    if(!pl&&name!==g.s.short){txt=g.s.short;w=bw+tw(txt,FS,600)+16;pl=place(g.px,g.py,8,w,h,boxes,W,H,false)}
+    if(!pl){txt=name;w=bw+tw(txt,FS,600)+16;pl=place(g.px,g.py,8,w,h,boxes,W,H,true)}
+    if(!pl)continue;boxes.push(pl.r);const b=pl.r;const [x,y]=toU(b.x,b.y);
+    if(pl.lead){const cx=Math.max(b.x,Math.min(g.px,b.x+b.w)),cy=Math.max(b.y,Math.min(g.py,b.y+b.h));const [a1,a2]=toU(g.px,g.py),[c1,c2]=toU(cx,cy);lead+=`<line x1="${a1}" y1="${a2}" x2="${c1}" y2="${c2}" stroke="var(--sea)" stroke-width="${1.5*u}"/>`}
+    labels+=`<g class="lbl main${g.on?' on':''}" data-stop="${g.ids[0]}" tabindex="0" role="button" aria-label="${esc(g.nums.join(' und '))}. ${esc(g.s.name)}: Ausflüge zeigen">`+
+      `<rect x="${x}" y="${y}" width="${w*u}" height="${h*u}" rx="${h/2*u}"/>`+
+      `<rect class="num" x="${x+3*u}" y="${y+3*u}" width="${bw*u}" height="${(h-6)*u}" rx="${(h-6)/2*u}"/>`+
+      `<text class="n" x="${x+(3+bw/2)*u}" y="${y+(h/2+FS*.36)*u}" text-anchor="middle" font-size="${(FS-2)*u}">${esc(num)}</text>`+
+      `<text x="${x+(bw+10)*u}" y="${y+(h/2+FS*.36)*u}" font-size="${FS*u}">${esc(txt)}</text></g>`}
+  const order=[...dots].sort((a,b)=>(b.mine-a.mine)||((sel.type==='item'&&b.it.id===sel.id)-(sel.type==='item'&&a.it.id===sel.id)));
+  let dotSvg='';
+  for(const d of dots){const it=d.it,on=sel.type==='item'&&sel.id===it.id;const [x,y]=toU(d.sx,d.sy);const r=(on?8:d.mine||!focus?6:4.5)*u;
+    dotSvg+=`<g class="it-dot${focus&&!d.mine?' dim':''}" data-item="${esc(it.id)}"><title>${esc(it.title)}</title>`+
+     (Math.hypot(d.sx-d.px,d.sy-d.py)>2?`<line x1="${toU(d.px,d.py).join('" y1="')}" x2="${x}" y2="${y}" stroke="var(--ink)" stroke-width="${u}" opacity=".45"/>`:'')+
+     `<circle cx="${x}" cy="${y}" r="${r}" fill="${on?'var(--hib)':itemColor(it.id)}" stroke="var(--ink)" stroke-width="${1.3*u}"/></g>`}
+  for(const d of order){const it=d.it,on=sel.type==='item'&&sel.id===it.id;const need=on||d.mine;
+    if(focus&&!d.mine&&!on&&W<520)continue;
+    const t=itemShort(it);const w=tw(t,FI,600)+18,h=FI+11;const pl=place(d.sx,d.sy,6,w,h,boxes,W,H,need);if(!pl)continue;boxes.push(pl.r);
+    const b=pl.r;const [x,y]=toU(b.x,b.y);
+    if(pl.lead){const cx=Math.max(b.x,Math.min(d.sx,b.x+b.w)),cy=Math.max(b.y,Math.min(d.sy,b.y+b.h));const [a1,a2]=toU(d.sx,d.sy),[c1,c2]=toU(cx,cy);lead+=`<line x1="${a1}" y1="${a2}" x2="${c1}" y2="${c2}" stroke="var(--ink)" stroke-width="${u}" opacity=".5"/>`}
+    labels+=`<g class="lbl sub${on?' on':''}${focus&&!d.mine?' dim':''}" data-item="${esc(it.id)}" tabindex="0" role="button" aria-label="${esc(it.title)}">`+
+      `<rect x="${x}" y="${y}" width="${w*u}" height="${h*u}" rx="${5*u}"/><circle cx="${x+8*u}" cy="${y+h/2*u}" r="${3.5*u}" fill="${on?'#fff':itemColor(it.id)}" stroke="var(--ink)" stroke-width="${u}"/>`+
+      `<text x="${x+14*u}" y="${y+(h/2+FI*.36)*u}" font-size="${FI*u}">${esc(t)}</text></g>`}
+  let stopDots='';for(const g of groups){const [x,y]=[g.x,g.y];stopDots+=`<circle class="sdot" data-stop="${g.ids[0]}" cx="${x}" cy="${y}" r="${(g.on?7:6)*u}" fill="${g.on?'var(--hib)':'var(--sea)'}" stroke="#fff" stroke-width="${2*u}"/>`}
   svg.innerHTML=`<rect x="-3000" y="-3000" width="8000" height="7000" fill="var(--seaMap)"/><path d="${LAND.other}" fill="var(--land2)" stroke="var(--coast)" stroke-width="${0.8*u}"/><path d="${LAND.my}" fill="var(--land)" stroke="var(--coast)" stroke-width="${1*u}"/>`+
-   (zoom==='all'?`<text x="1010" y="330" text-anchor="middle" font-size="22" fill="var(--mute)" stroke-width="0" opacity=".8" font-style="italic">Südchinesisches Meer</text><text x="230" y="640" font-size="18" fill="var(--mute)" stroke-width="0" opacity=".8">Halbinsel Malaysia</text><text x="1700" y="560" font-size="18" fill="var(--mute)" stroke-width="0" opacity=".8">Borneo (Sabah)</text>`:'')+route+items+stops;
+   (zoom==='all'&&!focus?`<text x="1010" y="330" text-anchor="middle" font-size="22" fill="var(--mute)" stroke-width="0" opacity=".8" font-style="italic">Südchinesisches Meer</text><text x="1700" y="560" font-size="18" fill="var(--mute)" stroke-width="0" opacity=".8">Borneo (Sabah)</text>`:'')+route+dotSvg+stopDots+lead+labels;
 }
+function focusStop(id){goView(()=>{focus=id==='kl2'?'kl1':id})}
 svg.addEventListener('click',e=>{const g=e.target.closest('[data-stop],[data-item]');if(!g)return;
-  if(g.dataset.stop)select('stop',g.dataset.stop);else select('item',g.dataset.item)});
+  if(g.dataset.stop){const id=g.dataset.stop;sel={type:'stop',id};renderSide();focusStop(id)}
+  else{sel={type:'item',id:g.dataset.item};renderSide();drawMap(curVB)}});
 svg.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const g=e.target.closest('[data-stop],[data-item]');if(g){e.preventDefault();g.dispatchEvent(new MouseEvent('click',{bubbles:true}))}}});
-document.querySelectorAll('.zoom button').forEach(b=>b.onclick=()=>{zoom=b.dataset.z;document.querySelectorAll('.zoom button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawMap()});
-const roMap=new ResizeObserver(()=>drawMap());roMap.observe(svg);
+document.querySelectorAll('.zoom button[data-z]').forEach(b=>b.onclick=()=>goView(()=>{zoom=b.dataset.z;focus=null}));
+$('#mapBack').onclick=()=>goView(()=>{focus=null;zoom='all'});
+const roMap=new ResizeObserver(()=>{animId++;drawMap()});roMap.observe(svg);
+if(document.fonts)document.fonts.ready.then(()=>drawMap());
 function select(type,id){sel={type,id};
-  drawMap();renderSide()}
+  if(type==='item'){const it=ITEMS.find(i=>i.id===id);const sid=itemStopId(it);
+    if(!focus||focus!==sid){if(sid)focusStop(sid);else goView(()=>{focus=null;zoom='west'})}else drawMap(curVB)}
+  else{focusStop(id)}
+  renderSide()}
 
 /* ---------- side panel ---------- */
 function photoTag(it,cls=''){return it.photo?`<img class="${cls}" src="${photoSrc(it.id)}" alt="${esc(it.title)}" loading="lazy" data-fallback="Foto folgt">`:`<div class="ph ${cls}">kein geprüftes Foto</div>`}
@@ -398,7 +472,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
   else if(t.dataset.var){S.variant=t.dataset.var;savePlan();sel={type:'stop',id:'bade'};renderAll()}
   else if(t.dataset.stopsel){select('stop',t.dataset.stopsel);document.querySelector('.stage').scrollIntoView({block:'start'})}
   else if(t.dataset.itemsel){select('item',t.dataset.itemsel)}
-  else if(t.dataset.mapsel){const it=ITEMS.find(i=>i.id===t.dataset.mapsel);zoom=it.stop==='kl1'?'kl':it.lon>110?'sabah':'west';document.querySelectorAll('.zoom button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.z===zoom));select('item',it.id);document.querySelector('.stage').scrollIntoView({block:'start'})}
+  else if(t.dataset.mapsel){select('item',t.dataset.mapsel);document.querySelector('.stage').scrollIntoView({block:'start'})}
   else if(t.dataset.jump){F={q:'',stop:'',cat:'',vote:''};$('#q').value='';$('#fStop').value='';$('#fCat').value='';renderFilters();renderGrid();const c=document.getElementById('c-'+t.dataset.jump);if(c)c.scrollIntoView({block:'center'})}
   else if(t.dataset.fv!==undefined){F.vote=t.dataset.fv;renderFilters();renderGrid()}});
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset.opt){S.opt[t.dataset.opt]=t.checked;savePlan();renderAll()}});

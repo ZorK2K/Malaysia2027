@@ -38,7 +38,8 @@
     "by": "Takeshi Aida",
     "lic": "CC BY-SA 2.0",
     "note": ""
-   }
+   },
+   "short": "Petronas Towers"
   },
   {
    "id": "kl-mkt-alor",
@@ -74,7 +75,8 @@
     "by": "Azreey",
     "lic": "CC BY-SA 3.0",
     "note": ""
-   }
+   },
+   "short": "Jalan Alor"
   },
   {
    "id": "kl-mkt-petaling",
@@ -110,7 +112,8 @@
     "by": "Azreey",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Petaling Street"
   },
   {
    "id": "kl-mkt-connaught",
@@ -145,7 +148,8 @@
    },
    "days": [
     3
-   ]
+   ],
+   "short": "Taman Connaught"
   },
   {
    "id": "kl-batu",
@@ -181,7 +185,8 @@
     "by": "KQuhen",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Batu Caves"
   },
   {
    "id": "kl-rain-petrosains",
@@ -217,7 +222,8 @@
     "by": "Phalinn Ooi",
     "lic": "CC BY 2.0",
     "note": "Zeigt Aquaria KLCC"
-   }
+   },
+   "short": "Aquaria & Petrosains"
   },
   {
    "id": "kl-rain-timessquare",
@@ -249,7 +255,8 @@
     "by": "Cmglee",
     "lic": "CC BY-SA 3.0",
     "note": ""
-   }
+   },
+   "short": "Times Square Indoorpark"
   },
   {
    "id": "kl-rain-illusions",
@@ -281,7 +288,8 @@
     "by": "Chongkian",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Museum of Illusions"
   },
   {
    "id": "kl-birdpark",
@@ -313,7 +321,8 @@
     "by": "Jakub Hałun",
     "lic": "CC BY 4.0",
     "note": ""
-   }
+   },
+   "short": "Bird Park"
   },
   {
    "id": "kl-frim",
@@ -345,7 +354,8 @@
     "by": "asienreise2008.de",
     "lic": "CC BY-SA 3.0",
     "note": ""
-   }
+   },
+   "short": "FRIM Baumwipfelpfad"
   },
   {
    "id": "kl-fireflies",
@@ -377,7 +387,8 @@
     "by": "Leonard Reback",
     "lic": "CC BY-SA 4.0",
     "note": "Silberne Languren am Bukit Melawati, Kuala Selangor"
-   }
+   },
+   "short": "Glühwürmchen"
   },
   {
    "id": "melaka-city",
@@ -418,7 +429,8 @@
     5,
     6,
     0
-   ]
+   ],
+   "short": "Jonker Walk"
   },
   {
    "id": "ch-boh",
@@ -454,7 +466,8 @@
     "by": "Vyacheslav Argenberg",
     "lic": "CC BY 4.0",
     "note": ""
-   }
+   },
+   "short": "BOH-Teeplantage"
   },
   {
    "id": "ch-mkt-goldenhills",
@@ -485,7 +498,8 @@
    "days": [
     5,
     6
-   ]
+   ],
+   "short": "Golden-Hills-Markt"
   },
   {
    "id": "ch-mossy",
@@ -517,7 +531,8 @@
     "by": "Pro QueeNia",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Mossy Forest"
   },
   {
    "id": "ipoh-caves",
@@ -553,7 +568,8 @@
     "by": "Marufish",
     "lic": "CC BY-SA 2.0",
     "note": "Kek Lok Tong, Ipoh"
-   }
+   },
+   "short": "Höhlentempel"
   },
   {
    "id": "ipoh-tambun",
@@ -585,7 +601,8 @@
     "by": "Shafika Tahir",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Lost World Tambun"
   },
   {
    "id": "penang-georgetown",
@@ -621,7 +638,8 @@
     "by": "Azreey",
     "lic": "CC BY-SA 3.0",
     "note": ""
-   }
+   },
+   "short": "Wandbilder"
   },
   {
    "id": "penang-mkt-chulia",
@@ -657,7 +675,8 @@
     "by": "Shoestring (Wikivoyage)",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Chulia Street"
   },
   {
    "id": "taman-negara",
@@ -689,7 +708,8 @@
     "by": "RoB",
     "lic": "CC BY-SA 3.0",
     "note": ""
-   }
+   },
+   "short": "Taman Negara"
   },
   {
    "id": "sabah-sepilok",
@@ -725,7 +745,8 @@
     "by": "CEphoto, Uwe Aranas",
     "lic": "CC BY-SA 3.0",
     "note": ""
-   }
+   },
+   "short": "Orang-Utans"
   },
   {
    "id": "sabah-sunbear",
@@ -753,7 +774,8 @@
     "by": "CEphoto, Uwe Aranas",
     "lic": "CC BY-SA 3.0",
     "note": ""
-   }
+   },
+   "short": "Malaienbären"
   },
   {
    "id": "sabah-rdc",
@@ -785,7 +807,8 @@
     "by": "CEphoto, Uwe Aranas",
     "lic": "CC BY-SA 3.0",
     "note": ""
-   }
+   },
+   "short": "Rainforest Centre"
   },
   {
    "id": "sabah-kinabatangan",
@@ -817,7 +840,8 @@
     "by": "CEphoto, Uwe Aranas",
     "lic": "CC BY-SA 3.0",
     "note": ""
-   }
+   },
+   "short": "Bootssafari"
   },
   {
    "id": "sabah-labuk",
@@ -845,7 +869,8 @@
     "by": "Charles J. Sharp",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Nasenaffen Labuk Bay"
   },
   {
    "id": "sabah-gomantong",
@@ -873,7 +898,8 @@
     "by": "Laura (Genf)",
     "lic": "CC BY 2.0",
     "note": ""
-   }
+   },
+   "short": "Gomantong-Höhle"
   },
   {
    "id": "sabah-danum",
@@ -901,7 +927,8 @@
     "by": "Rob and Stephanie Levy",
     "lic": "CC BY 2.0",
     "note": ""
-   }
+   },
+   "short": "Danum Valley"
   },
   {
    "id": "sabah-kk-resort",
@@ -937,7 +964,8 @@
     "by": "Irvine Isaac",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Tanjung Aru"
   },
   {
    "id": "sabah-mkt-kkwaterfront",
@@ -969,7 +997,8 @@
     "by": "Bahnfrend",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Waterfront-Markt"
   },
   {
    "id": "sabah-mkt-apiapi",
@@ -1010,7 +1039,8 @@
     5,
     6,
     0
-   ]
+   ],
+   "short": "Gaya Street"
   },
   {
    "id": "sabah-kundasang",
@@ -1042,7 +1072,8 @@
     "by": "kallerna",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Kinabalu-Park"
   },
   {
    "id": "sabah-poring",
@@ -1074,7 +1105,8 @@
     "by": "shankar s.",
     "lic": "CC BY 2.0",
     "note": ""
-   }
+   },
+   "short": "Poring"
   },
   {
    "id": "sabah-marimari",
@@ -1102,7 +1134,8 @@
     "by": "Eugene Alvin Villar",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Mari Mari"
   },
   {
    "id": "sabah-kudat",
@@ -1134,7 +1167,8 @@
     "by": "CEphoto, Uwe Aranas",
     "lic": "CC BY-SA 3.0",
     "note": ""
-   }
+   },
+   "short": "Tip of Borneo"
   },
   {
    "id": "beach-perhentian",
@@ -1170,7 +1204,8 @@
     "by": "Vyacheslav Argenberg",
     "lic": "CC BY 4.0",
     "note": ""
-   }
+   },
+   "short": "Perhentian Besar"
   },
   {
    "id": "beach-tarp",
@@ -1202,7 +1237,8 @@
     "by": "Mx. Granger",
     "lic": "CC0",
     "note": ""
-   }
+   },
+   "short": "Sapi & Manukan"
   },
   {
    "id": "beach-redang",
@@ -1230,7 +1266,8 @@
     "by": "Azreey",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Redang"
   },
   {
    "id": "beach-semporna",
@@ -1258,7 +1295,8 @@
     "by": "Cerevisae",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Semporna & Mabul"
   },
   {
    "id": "ch-lata",
@@ -1281,7 +1319,8 @@
     "by": "Ghaydaa Sayed",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Lata Iskandar"
   },
   {
    "id": "ch-strawberry",
@@ -1304,7 +1343,8 @@
     "by": "Adam Jones",
     "lic": "CC BY-SA 2.0",
     "note": ""
-   }
+   },
+   "short": "Erdbeerfarm"
   },
   {
    "id": "sabah-desa",
@@ -1327,7 +1367,8 @@
     "by": "Taufik",
     "lic": "CC BY-SA 4.0",
     "note": ""
-   }
+   },
+   "short": "Desa-Milchfarm"
   }
  ]
 }
