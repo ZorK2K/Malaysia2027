@@ -1,0 +1,1333 @@
+{
+ "items": [
+  {
+   "id": "kl-klcc",
+   "title": "KLCC-Park & Petronas Towers",
+   "stop": "kl1",
+   "lat": 3.155,
+   "lon": 101.713,
+   "cat": "draft",
+   "tag": "Im Entwurf · Hauptstation",
+   "travel": "0–15 Min. (Zentrum / LRT)",
+   "kids": "Top (4 & 7 J.) · Schatten & Planschbecken",
+   "budget": "€ (Park & Wassershow gratis)",
+   "pros": "Riesiger schattiger Spielplatz & flaches Kinder-Planschbecken direkt vor den Petronas Twin Towers; abends Lake Symphony Show.",
+   "cons": "Skybridge-Tickets müssen vorab online reserviert werden.",
+   "subs": [
+    [
+     "KLCC Park & Kinder-Planschbecken",
+     "Kostenlos austoben direkt unter den Türmen."
+    ],
+    [
+     "Saloma Link Brücke",
+     "Abends bunt beleuchtete Fußgängerbrücke mit Skyline-Blick."
+    ],
+    [
+     "Merdeka Square & River of Life",
+     "Historisches Zentrum mit abendlicher Licht- & Nebelshow."
+    ],
+    [
+     "Helipad Lounge Bar (BetterBeyond-Tipp)",
+     "Vor 19 Uhr (auch mit Kindern) 360°-Blick vom Hubschrauberlandeplatz."
+    ]
+   ],
+   "why": "Perfekter, stressfreier Einstieg nach dem Nachtflug mit kurzen Wegen und viel Bewegung.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "KLCC Park Swimming Pool with Petronas Twin Towers (53332350459).jpg",
+    "by": "Takeshi Aida",
+    "lic": "CC BY-SA 2.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "kl-mkt-alor",
+   "title": "Jalan Alor (Essensstraße)",
+   "stop": "kl1",
+   "lat": 3.1455,
+   "lon": 101.709,
+   "cat": "market",
+   "tag": "Nachtmarkt · Im Entwurf",
+   "travel": "10 Min. (Bukit Bintang / Monorail)",
+   "kids": "Super abends · Satay, Hähnchen & Mango-Shakes",
+   "budget": "€ (1,50–4 € pro Portion)",
+   "pros": "Die berühmteste Open-Air-Fressmeile Malaysias: gegrillte Hähnchenflügel, Satay-Spieße, Meeresfrüchte, Dim Sum & frische Kokosnuss.",
+   "cons": "Ab 19:30 Uhr sehr trubelig; Kinderwagen im Gedränge lieber im Hotel lassen.",
+   "subs": [
+    [
+     "Wong Ah Wah",
+     "Legendäre gegrillte Chicken Wings & Satay-Spieße."
+    ],
+    [
+     "Tipp „Tak pedas“",
+     "Immer dazusagen für milde Nudeln/Reis ohne Chili für die Kinder."
+    ],
+    [
+     "ChangKat / Bukit Bintang Nebenstraßen",
+     "Ruhigere Garküchen nur 2 Gehminuten entfernt."
+    ]
+   ],
+   "why": "Pflichtprogramm für euch als Straßenessen-Fans direkt am ersten oder zweiten Abend.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "KL-Jalan Alor.JPG",
+    "by": "Azreey",
+    "lic": "CC BY-SA 3.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "kl-mkt-petaling",
+   "title": "Petaling Street & Kwai Chai Hong",
+   "stop": "kl1",
+   "lat": 3.1435,
+   "lon": 101.697,
+   "cat": "market",
+   "tag": "Nachtmarkt · Chinatown",
+   "travel": "10 Min. (LRT Pasar Seni)",
+   "kids": "Gut · Bunte Gassen & Suppenküchen",
+   "budget": "€",
+   "pros": "Chinesisch-malaiische Garküchen, gebratene Nudeln, Curry Laksa, Muah Chee (Klebreis-Bällchen) und bunte Street-Art-Gassen.",
+   "cons": "Auf der Hauptstraße viele Souvenir-Stände – das beste Essen versteckt sich in den Seitenstraßen.",
+   "subs": [
+    [
+     "Kwai Chai Hong",
+     "Restaurierte Gasse mit interaktiven Wandbildern & Lampions."
+    ],
+    [
+     "Madras Lane Hawkers",
+     "Authentische Suppenküchen (Yong Tau Foo & Curry Laksa)."
+    ],
+    [
+     "Central Market (Pasar Seni)",
+     "Klimatisierte Markthalle direkt nebenan als Hitze-Pause."
+    ]
+   ],
+   "why": "Toller Kontrast zu Jalan Alor – besonders am späten Nachmittag bis frühen Abend.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Kuala Lumpur - Kwai Chai Hong (Petaling Street).jpg",
+    "by": "Azreey",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "kl-mkt-connaught",
+   "title": "Taman Connaught Nachtmarkt (nur Mi)",
+   "stop": "kl1",
+   "lat": 3.083,
+   "lon": 101.738,
+   "cat": "market",
+   "tag": "Mega-Nachtmarkt (Mittwoch)",
+   "travel": "20 Min. (MRT Taman Connaught / Grab)",
+   "kids": "Riesiges Erlebnis · Nur mittwochs ab 17:30 Uhr",
+   "budget": "€",
+   "pros": "Über 2 km langer Nachtmarkt mit 700+ Ständen – erinnert stark an eure Lieblings-Nachtmärkte in Taiwan (Ruifeng/Raohe)!",
+   "cons": "Findet nur mittwochs statt. Ob ein Mittwoch in eure KL-Tage fällt, zeigt die Karte oben automatisch.",
+   "subs": [
+    [
+     "Taiwan- & Malaysia-Snacks",
+     "Knusprige Pfannkuchen (Apam Balik), Gyoza, gegrillter Tintenfisch & Bubble Tea."
+    ],
+    [
+     "Früh da sein (17:30–18:30 Uhr)",
+     "Dann ist es mit 4- & 7-Jährigen noch entspannt zum Durchschlendern."
+    ]
+   ],
+   "why": "Volltreffer für Streetfood-Fans, wenn ein Mittwochabend in KL liegt.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Night market or pasar malam near Jelatek LRT Putra Station.jpg",
+    "by": "naim fadil",
+    "lic": "CC BY-SA 2.0",
+    "note": "Ähnlicher Nachtmarkt in KL (Jelatek), kein geprüftes Foto von Taman Connaught gefunden"
+   },
+   "days": [
+    3
+   ]
+  },
+  {
+   "id": "kl-batu",
+   "title": "Batu Caves",
+   "stop": "kl1",
+   "lat": 3.237,
+   "lon": 101.684,
+   "cat": "draft",
+   "tag": "Im Entwurf",
+   "travel": "25–30 Min. (Grab / KTM-Zug)",
+   "kids": "Super (4 & 7 J.) · Früh starten!",
+   "budget": "€ (Haupttempel gratis)",
+   "pros": "42 m hohe goldene Statue, 272 bunte Stufen und riesige Kalksteinhöhle; direkt links daneben die beleuchtete Ramayana Cave.",
+   "cons": "Freche Makaken auf den Stufen (keine Tüten/Snacks sichtbar tragen!); ab 10:30 Uhr sehr heiß.",
+   "subs": [
+    [
+     "Temple Cave",
+     "Haupttreppe mit Affen & gigantischem Höhlendom."
+    ],
+    [
+     "Ramayana Cave",
+     "Bunt beleuchtete Höhle mit Figuren & Geschichten (ideal für Kinder)."
+    ],
+    [
+     "Dark Cave / Vorplatz",
+     "Leckere indische Dosas & frische Kokosnüsse am Fuß der Treppe."
+    ]
+   ],
+   "why": "Kompakter Vormittagsausflug, der ohne lange Anfahrt sofort Begeisterung weckt.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Batu Caves Murugan Statue and Stairs 2015.jpg",
+    "by": "KQuhen",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "kl-rain-petrosains",
+   "title": "Aquaria KLCC & Petrosains",
+   "stop": "kl1",
+   "lat": 3.1535,
+   "lon": 101.713,
+   "cat": "rain",
+   "tag": "Regen & Kids · KLCC",
+   "travel": "0–10 Min. (Direkt im Suria KLCC)",
+   "kids": "10/10 Punkte für 4 & 7 J. · Komplett klimatisiert",
+   "budget": "€€",
+   "pros": "Zwei Top-Indoor-Attraktionen unter einem Dach bei den Petronas Towers: Mitmach-Wissenschaftsmuseum + Unterwassertunnel mit Haien & Rochen.",
+   "cons": "Am Wochenende & bei starkem Regen gut besucht – Tickets online buchen.",
+   "subs": [
+    [
+     "Petrosains Discovery Centre",
+     "Start mit Dark-Ride-Gondel, Dinos, Hubschrauber-Simulator & Riesenseifenblasen."
+    ],
+    [
+     "Aquaria KLCC",
+     "90 m langer Unterwassertunnel (stimmt Kinder super aufs Schnorcheln ein!)."
+    ],
+    [
+     "Suria KLCC Food Court",
+     "Riesige klimatisierte Essensauswahl direkt dazwischen."
+    ]
+   ],
+   "why": "Eure beste Schlechtwetter- & Hitze-Versicherung in Kuala Lumpur!",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Underwater tunnel in Aquaria KLCC.jpg",
+    "by": "Phalinn Ooi",
+    "lic": "CC BY 2.0",
+    "note": "Zeigt Aquaria KLCC"
+   }
+  },
+  {
+   "id": "kl-rain-timessquare",
+   "title": "Indoor-Freizeitpark Times Square",
+   "stop": "kl1",
+   "lat": 3.142,
+   "lon": 101.711,
+   "cat": "rain",
+   "tag": "Regen & Kids · Indoor-Park",
+   "travel": "10 Min. (Monorail Imbi)",
+   "kids": "Riesen-Spaß · Fantasy Garden für 4 & 7 J.",
+   "budget": "€€",
+   "pros": "Größter Indoor-Freizeitpark Malaysias mitten in einer Mall – eigener Kinderbereich (Fantasy Garden) mit Karussells, Bimmelbahn & Spielplatz.",
+   "cons": "Sehr bunt und laut – aber bei Dauerregen ein echter Retter.",
+   "subs": [
+    [
+     "Fantasy Garden (Level 7)",
+     "Fahrgeschäfte speziell für Kinder ab 3–4 Jahren."
+    ],
+    [
+     "SuperPark Malaysia (Avenue K)",
+     "Alternative Indoor-Bewegungswelt mit Trampolinen & Rutschen."
+    ]
+   ],
+   "why": "Knüpft an euren geliebten Children’s Amusement Park in Taipei an – komplett wetterunabhängig.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Berjaya Times Square theme park.jpg",
+    "by": "Cmglee",
+    "lic": "CC BY-SA 3.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "kl-rain-illusions",
+   "title": "Museum of Illusions",
+   "stop": "kl1",
+   "lat": 3.147,
+   "lon": 101.706,
+   "cat": "rain",
+   "tag": "Regen & Kids · Bukit Bintang",
+   "travel": "5 Min. (Bukit Bintang / nahe Jalan Alor)",
+   "kids": "Sehr lustig (1–1,5 Std.) · Tolle Familienfotos",
+   "budget": "€€",
+   "pros": "Schiefe Räume, Schwebetrick-Spiegel und optische Täuschungen – perfekt für einen kurzen Regenschauer vor dem Abendessen auf der Jalan Alor.",
+   "cons": "Nach ca. 60–75 Minuten hat man alles gesehen.",
+   "subs": [
+    [
+     "Museum of Illusions (Ansa Hotel)",
+     "Direkt an der Bukit Bintang Kreuzung."
+    ],
+    [
+     "Islamic Arts Museum (Alternative)",
+     "Wunderschöne Kuppeln & Miniatur-Moscheen im ruhigen Parkviertel."
+    ]
+   ],
+   "why": "Ideal zum Überbrücken eines tropischen Nachmittagsgewitters direkt neben den Nachtmärkten.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Museum of Illusions Kuala Lumpur.jpg",
+    "by": "Chongkian",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "kl-birdpark",
+   "title": "KL Bird Park & Lake Gardens",
+   "stop": "kl1",
+   "lat": 3.143,
+   "lon": 101.688,
+   "cat": "optional",
+   "tag": "Spontan-Ausflug 20 Min.",
+   "travel": "15–20 Min. (Grab ab Zentrum)",
+   "kids": "Sehr gut · Schattige Wege & Spielplätze",
+   "budget": "€€",
+   "pros": "Riesige begehbare Freiflugvoliere mit Nashornvögeln & Pfauen + direkt angrenzender Botanischer Garten.",
+   "cons": "Nachmittags schwül; Touristen-Eintritt etwas höher.",
+   "subs": [
+    [
+     "KL Bird Park",
+     "Freilaufende Pfauen & Fütterungszeiten."
+    ],
+    [
+     "Perdana Botanical Gardens",
+     "Kostenlose riesige Parkanlage mit Spielplätzen."
+    ]
+   ],
+   "why": "Schöne Halbtags-Option, falls ihr in KL noch einen entspannten Natur-Vormittag braucht.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Painted stork (Mycteria leucocephala) at Kuala Lumpur Bird Park, 20250820 1251 2489.jpg",
+    "by": "Jakub Hałun",
+    "lic": "CC BY 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "kl-frim",
+   "title": "FRIM Baumwipfelpfad",
+   "stop": "kl1",
+   "lat": 3.236,
+   "lon": 101.634,
+   "cat": "optional",
+   "tag": "Spontan-Ausflug 45 Min.",
+   "travel": "35–45 Min. (Grab nördlich von KL)",
+   "kids": "Super ab 4 J. · Stabiler Stahl-Skywalk",
+   "budget": "€",
+   "pros": "250 m langer Baumwipfelpfad mit Blick bis zu den Petronas Towers + schattiger Dschungelbach.",
+   "cons": "Schließt bei Gewitter/Regen; Tickets vorab reservieren.",
+   "subs": [
+    [
+     "FRIM Forest Skywalk",
+     "18–50 m hoher Stahlsteg über den Baumkronen."
+    ],
+    [
+     "Sungai Kroh Picknickplatz",
+     "Flacher Waldbach zum Füßekühlen."
+    ]
+   ],
+   "why": "Toller grüner Vormittags-Ausflug ohne lange Überlandfahrt.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "FRIM künstlicher Regenwald nordöstlich von Kuala Lumpur, mit Canopy Walkway.jpg",
+    "by": "asienreise2008.de",
+    "lic": "CC BY-SA 3.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "kl-fireflies",
+   "title": "Kuala Selangor: Glühwürmchen & Affen",
+   "stop": "kl1",
+   "lat": 3.34,
+   "lon": 101.25,
+   "cat": "optional",
+   "tag": "Ausflug 1,5 Std. (Abends)",
+   "travel": "1,5 Std. (Grab / Fahrer ab KL)",
+   "kids": "Magisch · Rückkehr ca. 21:30 Uhr",
+   "budget": "€€",
+   "pros": "Zutrauliche Silberhaubenlanguren (mit knallorangen Babys!) am Bukit Melawati + lautlose Bootsfahrt zu tausenden Glühwürmchen.",
+   "cons": "Späte Rückkehr nach KL; Mückenspray einpacken.",
+   "subs": [
+    [
+     "Bukit Melawati (16:30 Uhr)",
+     "Silberblattaffen & Leuchtturm."
+    ],
+    [
+     "Kampung Kuantan / Pasir Penambang",
+     "Glühwürmchen-Bootstour + frisches Seafood-Abendessen."
+    ]
+   ],
+   "why": "Weggelassen am Ankunftstag wegen Jetlag – am 2. oder 3. Abend in KL aber ein tolles Tier-Erlebnis!",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Monkeys bukit melawati.jpg",
+    "by": "Leonard Reback",
+    "lic": "CC BY-SA 4.0",
+    "note": "Silberne Languren am Bukit Melawati, Kuala Selangor"
+   }
+  },
+  {
+   "id": "melaka-city",
+   "title": "Melaka & Jonker Walk",
+   "stop": "melaka",
+   "lat": 2.195,
+   "lon": 102.249,
+   "cat": "market",
+   "tag": "Nachtmarkt & Tagesausflug (2 Std.)",
+   "travel": "2 Std. südlich von KL (Expressbus / Grab)",
+   "kids": "Sehr kinderfreundlich · Bunte Rikschas & Boot",
+   "budget": "€",
+   "pros": "Kolonialer Red Square (Stadthuys), beleuchtete Musik-Rikschas, 45-Min.-Flussboot & der berühmte Jonker Walk Night Market (Fr–So).",
+   "cons": "Liegt 2 Std. südlich von KL (entgegengesetzt zu den Highlands).",
+   "subs": [
+    [
+     "Jonker Walk Night Market (Fr–So)",
+     "Chicken Rice Balls, Satay Celup, Kokos-Eis & Waffeln."
+    ],
+    [
+     "Melaka River Cruise",
+     "Entsperrte Bootsfahrt vorbei an bemalten Häusern."
+    ],
+    [
+     "Stadthuys & St. Paul’s Hill",
+     "Kurzer Spaziergang mit Blick aufs Meer."
+    ]
+   ],
+   "why": "Erinnert an Fort Galle in Sri Lanka – ideal als Tagesausflug oder 1 Übernachtung am Wochenende.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Stadthuys Melaka.jpg",
+    "by": "Philip Nalangan",
+    "lic": "CC BY 4.0",
+    "note": ""
+   },
+   "days": [
+    5,
+    6,
+    0
+   ]
+  },
+  {
+   "id": "ch-boh",
+   "title": "BOH-Teeplantage Sungai Palas",
+   "stop": "ch",
+   "lat": 4.55,
+   "lon": 101.41,
+   "cat": "draft",
+   "tag": "Im Entwurf · Hauptstation",
+   "travel": "3,5–4 Std. ab KL (Bus / Mietwagen / Fahrer)",
+   "kids": "Top · Angenehme 20–24 °C Bergluft",
+   "budget": "€ (Plantagen gratis)",
+   "pros": "Endlose grüne Teehügel (BOH & Bharat Tea), spektakuläres Aussichts-Café & kurze Fabrikführung bei angenehmen Temperaturen.",
+   "cons": "Blog-Tipp (BetterBeyond): Unbedingt vormittags starten, da nachmittags oft Nebel/Schauer aufziehen.",
+   "subs": [
+    [
+     "BOH Sungai Palas Tea Centre",
+     "Gläsernes Café über den Teeterrassen + Fabrikrundgang."
+    ],
+    [
+     "Cameron Valley / Bharat Tea",
+     "Noch leichter zugänglich mit Spazierwegen direkt durch die Teesträucher."
+    ],
+    [
+     "Mossy Forest & Erdbeerfarmen",
+     "Kurzer Holzsteg durch den Märchenwald + Erdbeeren selbst pflücken."
+    ]
+   ],
+   "why": "Kernroute: Herrliche Abkühlung nach der Tropenhitze und wunderschöne Landschaft.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "BOH tea estate 2, Cameron Highlands, Malaysia.jpg",
+    "by": "Vyacheslav Argenberg",
+    "lic": "CC BY 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "ch-mkt-goldenhills",
+   "title": "Nachtmarkt Golden Hills, Brinchang",
+   "stop": "ch",
+   "lat": 4.5,
+   "lon": 101.39,
+   "cat": "market",
+   "tag": "Nachtmarkt · Highlands (Fr–Sa)",
+   "travel": "10 Min. (zwischen Tanah Rata & Brinchang)",
+   "kids": "Super · Dampfende Suppen & Erdbeer-Waffeln",
+   "budget": "€",
+   "pros": "Bei kühlen 18 °C abends über den Pasar Malam schlendern: gegrillter Süßmais, dampfende Nudel-Suppen, Satay & frische Erdbeeren.",
+   "cons": "Regulär Freitag & Samstag abends (in den malaysischen Schulferien oft täglich).",
+   "subs": [
+    [
+     "Golden Hills Pasar Malam",
+     "Über 100 Stände mit heißen Snacks & lokalen Spezialitäten."
+    ],
+    [
+     "Kea Farm Tagesmarkt",
+     "Täglich tagsüber geöffnet für frisches Obst, Mais & Erdbeeren."
+    ]
+   ],
+   "why": "Macht die Abende in den Highlands kulinarisch zum Highlight für die ganze Familie.",
+   "src": "Gemini-Planer",
+   "photo": null,
+   "days": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "ch-mossy",
+   "title": "Mossy Forest (Nebelwald)",
+   "stop": "ch",
+   "lat": 4.53,
+   "lon": 101.38,
+   "cat": "draft",
+   "tag": "Im Entwurf",
+   "travel": "25–40 Min. ab Tanah Rata (Half-Day Tour)",
+   "kids": "Super (4 & 7 J.) · Kurzer Holzsteg",
+   "budget": "€€",
+   "pros": "Märchenhafter moosbewachsener Nebelwald mit fleischfressenden Kannenpflanzen über einen kurzen, sicheren Holzsteg.",
+   "cons": "Oben auf 2.000 m oft windig/kühl – dünne Regenjacke einpacken.",
+   "subs": [
+    [
+     "Mossy Forest Boardwalk",
+     "Ca. 30–45 Min. gemütlicher Rundweg."
+    ],
+    [
+     "Raju’s Hill / Big Red Strawberry Farm",
+     "Erdbeer-Waffeln & Eis direkt auf dem Rückweg."
+    ]
+   ],
+   "why": "Kernroute: Kurze Gehzeit, abwechslungsreich und Erdbeeren als Belohnung.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Walking into Mossy Forest, Cameron Highlands.jpg",
+    "by": "Pro QueeNia",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "ipoh-caves",
+   "title": "Ipoh: Höhlentempel",
+   "stop": "ipoh",
+   "lat": 4.567,
+   "lon": 101.13,
+   "cat": "optional",
+   "tag": "Spontan-Stopp 1,5 Std.",
+   "travel": "1,5 Std. westlich unterhalb der Highlands",
+   "kids": "Gut · Versteckter Seegarten mit Schildkröten",
+   "budget": "€",
+   "pros": "Beeindruckende Höhlentempel (Kek Lok Tong, Sam Poh Tong, Ling Sen Tong) in steilen Kalksteinfelsen + Street Art in der Altstadt.",
+   "cons": "Mittags deutlich wärmer als oben in den Highlands.",
+   "subs": [
+    [
+     "Kek Lok Tong & Tasik Cermin",
+     "Riesige Tropfsteinhöhle mit verstecktem Seegarten dahinter."
+    ],
+    [
+     "Concubine Lane & Street Art",
+     "Bunte Altstadtgasse mit Eis & dim sum."
+    ],
+    [
+     "Tong Sui Kai („Dessert Street“)",
+     "Abendliche Garküchen-Straße in Ipoh."
+    ]
+   ],
+   "why": "Liegt direkt auf dem Weg von den Highlands Richtung Penang oder zurück nach KL.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Ipoh Kek Lok Dong (8366358711).jpg",
+    "by": "Marufish",
+    "lic": "CC BY-SA 2.0",
+    "note": "Kek Lok Tong, Ipoh"
+   }
+  },
+  {
+   "id": "ipoh-tambun",
+   "title": "Lost World of Tambun",
+   "stop": "ipoh",
+   "lat": 4.635,
+   "lon": 101.155,
+   "cat": "optional",
+   "tag": "Pool-Option 1,5 Std.",
+   "travel": "1,5 Std. (bei Ipoh)",
+   "kids": "Riesen-Highlight für 4 & 7 J.",
+   "budget": "€€€",
+   "pros": "Wellenbad, Kinder-Wasserspielplatz, Streichelzoo & warme Thermalbecken vor steilen Kalksteinfelsen.",
+   "cons": "Ganztages-Eintritt etwas teurer; am Wochenende voll.",
+   "subs": [
+    [
+     "Water Park & Kids Explorabay",
+     "Flache Rutschen & Wasserspielplatz."
+    ],
+    [
+     "Hot Springs & Night Park",
+     "Abends beleuchtete Thermalbecken."
+    ]
+   ],
+   "why": "Perfekter Bade- & Pool-Ausgleich, falls den Kindern in den kühlen Highlands das Wasser fehlt.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Lost Word of Tambun Main Entrance.JPG",
+    "by": "Shafika Tahir",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "penang-georgetown",
+   "title": "George Town: Wandbilder & Altstadt",
+   "stop": "penang",
+   "lat": 5.414,
+   "lon": 100.333,
+   "cat": "optional",
+   "tag": "Weggelassene Top-Alternative",
+   "travel": "3 Std. ab Highlands (oder 1 Std. Flug ab KL)",
+   "kids": "Super · Street-Art-Jagd & Standseilbahn",
+   "budget": "€€",
+   "pros": "Berühmte Wandbilder zum Suchen, Pfahlbauten am Meer (Clan Jetties) & steile Standseilbahn auf den Penang Hill.",
+   "cons": "Benötigt 2 zusätzliche Nächte, die sonst bei Borneo oder am Strand fehlen.",
+   "subs": [
+    [
+     "Street Art Schnitzeljagd (Armenian Street)",
+     "Kinder lieben es, die echten Fahrräder & Schaukeln in den Wandbildern zu suchen."
+    ],
+    [
+     "Penang Hill & The Habitat",
+     "Standseilbahn + Baumwipfelpfad mit Affen."
+    ],
+    [
+     "Clan Jetties (Chew Jetty)",
+     "Historische Holzdörfer auf Stelzen im Meer."
+    ]
+   ],
+   "why": "Bewusst weggelassen für ein ruhigeres Tempo – aber eure Top-Option für mehr Stadt, Kultur & Essen.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Penang - Little Children on a Bicycle.JPG",
+    "by": "Azreey",
+    "lic": "CC BY-SA 3.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "penang-mkt-chulia",
+   "title": "George Town: Chulia & Kimberley Street",
+   "stop": "penang",
+   "lat": 5.417,
+   "lon": 100.336,
+   "cat": "market",
+   "tag": "Nachtmarkt · Penang (Streetfood-Olymp)",
+   "travel": "In George Town (fußläufig in der Altstadt)",
+   "kids": "Legendär · Lok Lok Spieße & Pfannkuchen",
+   "budget": "€",
+   "pros": "Penang gilt als die Streetfood-Hauptstadt Asiens: Char Kway Teow aus dem Wok, Wan Tan Mee, Lok Lok Spieße & frische Säfte.",
+   "cons": "Nur relevant, wenn ihr Penang als Zwischenstopp aktiviert.",
+   "subs": [
+    [
+     "Chulia Street Night Hawkers",
+     "Lebendige Garküchen ab 18:00 Uhr."
+    ],
+    [
+     "Kimberley Street Food Night Market",
+     "Berühmt für Ente, Suppen & süße Desserts."
+    ],
+    [
+     "Red Garden Food Paradise",
+     "Überdachtes Hawker-Center mit Live-Musik (auch bei Regen super!)."
+    ]
+   ],
+   "why": "Falls ihr Penang wählt, sind diese beiden Straßen abends euer kulinarisches Wohnzimmer.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Char Kway Teow, Georgetown, Penang, Malaysia.JPG",
+    "by": "Shoestring (Wikivoyage)",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "taman-negara",
+   "title": "Taman Negara (Nationalpark)",
+   "stop": null,
+   "lat": 4.38,
+   "lon": 102.4,
+   "cat": "optional",
+   "tag": "Weggelassene Alternative",
+   "travel": "3,5–4 Std. ab KL / Highlands + Langboot",
+   "kids": "Mittel · Lange Anreise",
+   "budget": "€€",
+   "pros": "Uralter Tieflandregenwald mit langer Hängebrücke in 40 m Höhe und Langboot-Fahrten.",
+   "cons": "Deutlich weniger Wildtiere als in Borneo; lange Transferzeit.",
+   "subs": [
+    [
+     "Canopy Walkway & Bukit Teresek",
+     "Hängebrücke & Aussichtspunkt."
+    ],
+    [
+     "Lata Berkoh Bootstour",
+     "Flussfahrt durch Stromschnellen."
+    ]
+   ],
+   "why": "Weggelassen, weil ihr nach Borneo fliegt und dort viel mehr wilde Tiere seht.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Taman Negara Canopy Walkway.JPG",
+    "by": "RoB",
+    "lic": "CC BY-SA 3.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-sepilok",
+   "title": "Orang-Utan-Zentrum Sepilok",
+   "stop": "sepilok",
+   "lat": 5.865,
+   "lon": 117.95,
+   "cat": "draft",
+   "tag": "Im Entwurf · Herzstück",
+   "travel": "2,5 Std. Flug KL → Sandakan + 25 Min. Taxi",
+   "kids": "Absolutes Highlight · Flache Holzstege",
+   "budget": "€€",
+   "pros": "Fütterungsplattform im Regenwald (10 & 15 Uhr) + verglaste Kinderstube (Outdoor Nursery) mit turnenden Orang-Utan-Babys.",
+   "cons": "Feste Fütterungszeiten; Kameragebühr für große Kameras.",
+   "subs": [
+    [
+     "Outdoor Nursery (Kinderstube)",
+     "Jungtiere turnen an Seilen – für 4- & 7-Jährige faszinierend."
+    ],
+    [
+     "Feeding Platform (10:00 & 15:00 Uhr)",
+     "Halbwilde Orang-Utans kommen aus den Baumkronen."
+    ],
+    [
+     "Bornean Sun Bear Centre (gegenüber)",
+     "Kleinste Bärenart der Welt direkt auf der anderen Straßenseite."
+    ]
+   ],
+   "why": "Kernroute: Euer Hauptwunsch – komplett barrierefrei über Holzstege und unvergesslich.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Sandakan Sabah Sepilok-Orangutan-Rehabilitation-Centre-02a.jpg",
+    "by": "CEphoto, Uwe Aranas",
+    "lic": "CC BY-SA 3.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-sunbear",
+   "title": "Malaienbären-Zentrum",
+   "stop": "sepilok",
+   "lat": 5.864,
+   "lon": 117.948,
+   "cat": "draft",
+   "tag": "Im Entwurf",
+   "travel": "2 Min. Fußweg (direkt gegenüber von Sepilok)",
+   "kids": "Super · Hochstege durch die Baumkronen",
+   "budget": "€€",
+   "pros": "Malaienbären (Sonnenbären) mit ihrer typischen gelben Brustzeichnung beim Klettern & Nesterbauen beobachten.",
+   "cons": "Mittags dösen sie oft hoch oben in den Ästen – vormittags am aktivsten.",
+   "subs": [
+    [
+     "Observation Platforms",
+     "Holzstege auf Baumkronenhöhe mit Ferngläsern der Ranger."
+    ]
+   ],
+   "why": "Kernroute: Perfekte Ergänzung zwischen der 10-Uhr- und 15-Uhr-Fütterung in Sepilok.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Sepilok Sabah Bornean-Sun-Bear-Conservation-Centre-03.jpg",
+    "by": "CEphoto, Uwe Aranas",
+    "lic": "CC BY-SA 3.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-rdc",
+   "title": "Rainforest Discovery Centre",
+   "stop": "sepilok",
+   "lat": 5.875,
+   "lon": 117.935,
+   "cat": "draft",
+   "tag": "Im Entwurf",
+   "travel": "5 Min. (Grab / Taxi ab Sepilok)",
+   "kids": "Top · Stabiler Stahl-Skywalk + Gleithörnchen!",
+   "budget": "€",
+   "pros": "Breiter, sicherer Baumwipfelpfad in 28 m Höhe; bei Dämmerungs-Touren segeln Riesengleithörnchen über die Köpfe!",
+   "cons": "Nachttour 1–2 Tage vorher am Schalter reservieren.",
+   "subs": [
+    [
+     "Canopy Walkway & Aussichtstürme",
+     "Nashornvögel & wilde Orang-Utans in den Baumkronen."
+    ],
+    [
+     "Night Walk (18:00–20:00 Uhr)",
+     "Riesengleithörnchen, Koboldmakis & schlafende Vögel."
+    ]
+   ],
+   "why": "Kernroute: Knüpft direkt an eure Hängebrücken- und Nachttour-Erlebnisse in Costa Rica an.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Sepilok Sabah Rainforest-Discovery-Centre-02.jpg",
+    "by": "CEphoto, Uwe Aranas",
+    "lic": "CC BY-SA 3.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-kinabatangan",
+   "title": "Bootssafaris am Kinabatangan",
+   "stop": "kina",
+   "lat": 5.51,
+   "lon": 118.2,
+   "cat": "draft",
+   "tag": "Im Entwurf · Herzstück",
+   "travel": "1,5–2 Std. Van-Transfer ab Sepilok (Sukau / Bilit)",
+   "kids": "Perfekt für Kinder · Tiere direkt vom Boot!",
+   "budget": "€€ (Lodge-Pakete inkl. Essen & Boot)",
+   "pros": "Wilde Orang-Utans, Nasenaffen, Makaken, Nashornvögel, Krokodile & mit Glück Zwergelefanten bequem vom Flussboot aus.",
+   "cons": "Einfache Lodges ohne Pool; frühes Aufstehen für die 06:00-Uhr-Bootstour.",
+   "subs": [
+    [
+     "Sunrise & Sunset River Cruise",
+     "Die aktivsten Stunden für Nasenaffen & wilde Orang-Utans."
+    ],
+    [
+     "Night Cruise",
+     "Krokodil-Augen im Scheinwerferlicht & schlafende Eisvögel auf den Ästen."
+    ]
+   ],
+   "why": "Kernroute: Kein schweißtreibendes Trekking nötig – danach folgt bewusst euer Pool-Upgrade!",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Bilit Sabah Sungai-Kinabatangan-at-Kg-Bilit-01.jpg",
+    "by": "CEphoto, Uwe Aranas",
+    "lic": "CC BY-SA 3.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-labuk",
+   "title": "Nasenaffen in Labuk Bay",
+   "stop": "sepilok",
+   "lat": 6.03,
+   "lon": 117.68,
+   "cat": "optional",
+   "tag": "Spontan-Ausflug 45 Min.",
+   "travel": "45 Min. ab Sepilok",
+   "kids": "Sehr einfach · Holzplattformen",
+   "budget": "€€",
+   "pros": "Garantierte Nahaufnahmen von Nasenaffen & Silberblattaffen auf Holzstegen.",
+   "cons": "Liegt inmitten von Palmölplantagen; Zufütterung.",
+   "subs": [
+    [
+     "Platform A & B",
+     "Fütterung der Nasenaffen-Gruppen."
+    ]
+   ],
+   "why": "Backup-Option: Am Kinabatangan seht ihr Nasenaffen komplett wild – Labuk Bay nur bei Bedarf.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Proboscis monkey (Nasalis larvatus) male Labuk Bay.jpg",
+    "by": "Charles J. Sharp",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-gomantong",
+   "title": "Gomantong-Höhle",
+   "stop": "kina",
+   "lat": 5.53,
+   "lon": 118.07,
+   "cat": "optional",
+   "tag": "Spontan-Stopp 30 Min.",
+   "travel": "30 Min. (direkt auf dem Transfer Sepilok ↔ Fluss)",
+   "kids": "Abenteuerlich · Starker Geruch innen",
+   "budget": "€€",
+   "pros": "Gegen 17:30 Uhr schießen Millionen Fledermäuse als riesige Wolke aus dem Höhlendach; oft wilde Orang-Utans vor der Höhle.",
+   "cons": "Innen riecht es streng nach Guano und auf den Geländern krabbeln Käfer.",
+   "subs": [
+    [
+     "Bat Exodus (ca. 17:30 Uhr)",
+     "Spektakulärer Ausflug der Fledermäuse außen vor dem Höhleneingang."
+    ]
+   ],
+   "why": "Spontaner Zwischenstopp auf dem Rückweg vom Kinabatangan.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "GomantongCaves.Lauras512.jpg",
+    "by": "Laura (Genf)",
+    "lic": "CC BY 2.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-danum",
+   "title": "Danum Valley",
+   "stop": "kina",
+   "lat": 4.96,
+   "lon": 117.8,
+   "cat": "optional",
+   "tag": "Weggelassene Premium-Option",
+   "travel": "3,5–4 Std. ab Lahad Datu (2 Std. Schotterpiste)",
+   "kids": "Eher für ältere Kinder · Lange Wanderungen",
+   "budget": "€€€€",
+   "pros": "Unberührter Primärregenwald mit höchster Wildtierdichte Borneos.",
+   "cons": "Extrem teuer (oft 500+ €/Nacht für 4 Pers.) & holprige 2h-Anfahrt.",
+   "subs": [
+    [
+     "Borneo Rainforest Lodge",
+     "Geführte Urwald-Wanderungen."
+    ]
+   ],
+   "why": "Bewusst weggelassen wegen Budget & langer Schotterpiste.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Sunrise in Danum Valley, Borneo.jpg",
+    "by": "Rob and Stephanie Levy",
+    "lic": "CC BY 2.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-kk-resort",
+   "title": "Pool-Hotel & Tanjung Aru, Kota Kinabalu",
+   "stop": "kk",
+   "lat": 5.95,
+   "lon": 116.05,
+   "cat": "draft",
+   "tag": "Im Entwurf · Pool-Puffer",
+   "travel": "45 Min. Flug Sandakan → KK + 15 Min. Transfer",
+   "kids": "Perfekt · Großer Pool + Strand-Sonnenuntergang",
+   "budget": "€€€ (Gezieltes Komfort-Upgrade)",
+   "pros": "Große Poollandschaft zum Erholen nach den einfachen Dschungellodges; abends berühmter Sonnenuntergang am Tanjung Aru.",
+   "cons": "Stadtrand-Strand von KK selbst nicht zum Schnorcheln geeignet (dafür nimmt man das Boot zu den Inseln).",
+   "subs": [
+    [
+     "Tanjung Aru Beach Sunset",
+     "Legendärer Sonnenuntergang mit Streetfood-Ständen direkt am Strand."
+    ],
+    [
+     "Gaya Street Sunday Market (sonntags)",
+     "Bunter Straßenmarkt mitten in Kota Kinabalu."
+    ],
+    [
+     "Signal Hill Observatory",
+     "Kurzer Aussichtspunkt über die Stadt und die vorgelagerten Inseln."
+    ]
+   ],
+   "why": "Kernroute: Genau euer 5–7-Tage-Pool-Rhythmus nach dem Dschungel!",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Sunset At Tanjung Aru Beach.jpg",
+    "by": "Irvine Isaac",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-mkt-kkwaterfront",
+   "title": "Nachtmarkt an der Waterfront, KK",
+   "stop": "kk",
+   "lat": 5.983,
+   "lon": 116.071,
+   "cat": "market",
+   "tag": "Nachtmarkt · KK Waterfront Seafood",
+   "travel": "5 Min. (Zentrum Kota Kinabalu / am Meer)",
+   "kids": "Super · Fangfrischer Fisch & Garnelen vom Grill",
+   "budget": "€–€€",
+   "pros": "Direkt am Wasser suchen euch die Kinder an den Eis-Auslagen fangfrischen Fisch, Riesengarnelen, Krabben oder Hähnchenflügel aus, die sofort gegrillt werden.",
+   "cons": "Sehr lebendig und rauchig vom Holzkohlegrill – genau das macht den Charme aus!",
+   "subs": [
+    [
+     "Filipino Market / Night Food Market",
+     "Holzkohlegrill-Stände + tropische Früchte (Mangos, Durian, Rambutan)."
+    ],
+    [
+     "Todak Waterfront Hawker Centre",
+     "Direkt daneben mit überdachten Tischen am Hafen."
+    ]
+   ],
+   "why": "Erinnert an euer Fisch-Essen in Trincomalee (Sri Lanka) – ein echtes Abend-Highlight in KK!",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Filipino market Kota Kinabalu, 2024 (04).jpg",
+    "by": "Bahnfrend",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-mkt-apiapi",
+   "title": "Gaya Street: Abendmarkt & Sonntagsmarkt",
+   "stop": "kk",
+   "lat": 5.984,
+   "lon": 116.077,
+   "cat": "market",
+   "tag": "Nachtmarkt (Fr/Sa), Sonntagsmarkt vormittags",
+   "travel": "Zentrum Kota Kinabalu (Gaya Street)",
+   "kids": "Sehr entspannt · Gesperrte Fußgängerzone",
+   "budget": "€",
+   "pros": "Freitag- & Samstagabend wird die komplette Gaya Street zur gemütlichen Streetfood-Meile mit Satay, Laksa, Pfannkuchen & Live-Musik.",
+   "cons": "Abendmarkt nur Fr/Sa, Sonntagsmarkt nur So vormittags. Öffnungstage vor Ort prüfen (Annahme).",
+   "subs": [
+    [
+     "Api Api Night Food Market",
+     "Bunte Stände, Mango-Shakes, gegrillte Spieße & Kunsthandwerk."
+    ],
+    [
+     "Yee Fung Laksa (tagsüber)",
+     "Legendäre Suppenküche direkt an der Gaya Street."
+    ],
+    [
+     "Gaya Street Sunday Market",
+     "Sonntags ab ca. 6 Uhr: Obst, Snacks, Kunsthandwerk. Im Tag-für-Tag-Plan am So 29.08."
+    ]
+   ],
+   "why": "Super aufgeräumt und entspannt zum Schlendern mit 4- & 7-Jährigen.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Gaya Street Sunday Market, 2024 (15).jpg",
+    "by": "Bahnfrend",
+    "lic": "CC BY-SA 4.0",
+    "note": "Zeigt den Sonntagsmarkt in der Gaya Street"
+   },
+   "days": [
+    5,
+    6,
+    0
+   ]
+  },
+  {
+   "id": "sabah-kundasang",
+   "title": "Kundasang & Kinabalu-Park",
+   "stop": "kundasang",
+   "lat": 5.99,
+   "lon": 116.58,
+   "cat": "optional",
+   "tag": "Tagesausflug 2 Std.",
+   "travel": "2 Std. ab Kota Kinabalu (Mietwagen / Fahrer)",
+   "kids": "Riesen-Hit · Kälber füttern & 20 °C Bergluft",
+   "budget": "€€",
+   "pros": "Freier Blick auf den 4.095 m hohen Mount Kinabalu, Kälber mit Milchflaschen füttern & frisches Gelato auf der Desa Dairy Farm.",
+   "cons": "Früh losfahren (07:30 Uhr), da der Gipfel ab Mittag oft in Wolken liegt.",
+   "subs": [
+    [
+     "Desa Cattle Dairy Farm",
+     "Kälber & Ziegen füttern vor Alpen-Kulisse."
+    ],
+    [
+     "Sosodikon Hill",
+     "15-Min.-Spaziergang zu einem tollen Panorama-Hügel."
+    ]
+   ],
+   "why": "Toller Tagesausflug ab Kota Kinabalu für Bergpanorama & Abkühlung.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Kinabalu Sabah Borneo Kampong Kundasang 2.jpg",
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-poring",
+   "title": "Poring: heiße Quellen & Baumkronenweg",
+   "stop": "kundasang",
+   "lat": 6.05,
+   "lon": 116.7,
+   "cat": "optional",
+   "tag": "Tagesausflug 2,5 Std.",
+   "travel": "2,5 Std. ab KK (40 Min. hinter Kundasang)",
+   "kids": "Gut · Hängebrücken + warme Badebecken",
+   "budget": "€",
+   "pros": "Schmale Hängebrücken hoch im Urwald, Schmetterlingsgarten, Wasserfall & warme Schwefel-Becken.",
+   "cons": "Canopy Walkway ist relativ schmal (4-Jährige an die Hand nehmen).",
+   "subs": [
+    [
+     "Poring Canopy Walkway",
+     "41 m hohe Hängebrücken im Regenwald."
+    ],
+    [
+     "Hot Springs & Kipungit Wasserfall",
+     "Abkühlung & Thermalbecken."
+    ]
+   ],
+   "why": "Ideal kombinierbar mit Kundasang als ganzer Berg- & Naturtag.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Poring Hot Springs- overview (11966998755).jpg",
+    "by": "shankar s.",
+    "lic": "CC BY 2.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-marimari",
+   "title": "Mari Mari Kulturdorf",
+   "stop": "kk",
+   "lat": 6.0,
+   "lon": 116.2,
+   "cat": "optional",
+   "tag": "Spontan-Ausflug 30 Min.",
+   "travel": "30 Min. (Grab / Transfer ab Kota Kinabalu)",
+   "kids": "Sehr kurzweilig · Mitmach-Stationen für Kids",
+   "budget": "€€",
+   "pros": "Über eine Hängebrücke ins Dschungeldorf, Blasrohrschießen testen, Bambus-Snacks probieren & Tanzshow.",
+   "cons": "Nur im Rahmen geführter Touren (10:00 oder 14:00 Uhr) besuchbar.",
+   "subs": [
+    [
+     "5 traditionelle Stammeshäuser",
+     "Mitmachen, Probieren & Blasrohr-Test."
+    ]
+   ],
+   "why": "Super 3,5-Stunden-Programm nahe KK, falls mal ein Vormittag bewölkt ist.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Mari Mari Cultural Village - 9.jpg",
+    "by": "Eugene Alvin Villar",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-kudat",
+   "title": "Kudat & Tip of Borneo",
+   "stop": "badeA",
+   "lat": 7.03,
+   "lon": 116.74,
+   "cat": "optional",
+   "tag": "Spontan-Ausflug 3 Std.",
+   "travel": "3 Std. nördlich von KK (Mietwagen)",
+   "kids": "Schöne Strände · Eher mit 1 Übernachtung",
+   "budget": "€€",
+   "pros": "Spektakuläre Nordspitze Borneos, wo Südchinesisches Meer und Sulusee aufeinandertreffen, plus einsame weiße Buchten.",
+   "cons": "6 Std. Hin- und Rückfahrt sind als reiner Tagesausflug für die Kids zu lang.",
+   "subs": [
+    [
+     "Tanjung Simpang Mengayau",
+     "Das geografische Nordkap Borneos."
+    ],
+    [
+     "Kalampunian Beach",
+     "Langer, flacher Sandstrand direkt daneben."
+    ]
+   ],
+   "why": "Nur einplanen, falls ihr in Sabah einen Mietwagen nehmt und 1 Nacht dort schlaft.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Kudat Sabah Tanjung Simpang Mengayau-01.jpg",
+    "by": "CEphoto, Uwe Aranas",
+    "lic": "CC BY-SA 3.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "beach-perhentian",
+   "title": "Perhentian Besar",
+   "stop": "badeB",
+   "lat": 5.9,
+   "lon": 102.755,
+   "cat": "draft",
+   "tag": "Im Entwurf · Favorit",
+   "travel": "Flug KK → KL → Kota Bharu + 30 Min. Schnellboot",
+   "kids": "Perfekt (4 & 7 J.) · Ruhig, flach & ohne Strömung",
+   "budget": "€€€ (Pool-Resort früh buchen)",
+   "pros": "Glasklares, badewannenwarmes Wasser im Aug./Sept.; Clownfische & Schildkröten im hüfttiefen Wasser direkt ab Strand, während ein Elternteil vormittags 2 Tauchgänge macht.",
+   "cons": "Zusätzlicher Inlandsflug nötig; nur wenige Resorts haben einen Pool (z. B. Perhentian Island Resort).",
+   "subs": [
+    [
+     "Teluk Pauh / Tuna Bay (Perhentian Besar)",
+     "Flacher Einstieg ohne Strömung für 4- & 7-Jährige."
+    ],
+    [
+     "Tauchbasen vor Ort (z. B. Universal Diver / Tuna Bay)",
+     "2-Tank-Tauchgänge am Vormittag (mittags zurück bei der Familie)."
+    ],
+    [
+     "Wassertaxi nach Perhentian Kecil (10 Min.)",
+     "Abstecher zur Coral Bay zum Sonnenuntergang."
+    ]
+   ],
+   "why": "Kernroute: Bester Ort in ganz Malaysia für euren Tauch-/Schnorchel-Split mit Kindern.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Perhentian Besar, Malaysia, Beach.jpg",
+    "by": "Vyacheslav Argenberg",
+    "lic": "CC BY 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "beach-tarp",
+   "title": "Inseln Sapi & Manukan",
+   "stop": "kk",
+   "lat": 6.01,
+   "lon": 116.01,
+   "cat": "draft",
+   "tag": "Im Entwurf · Borneo-Option",
+   "travel": "15–20 Min. Schnellboot ab Kota Kinabalu",
+   "kids": "Super · Flache Badebuchten + Resort-Pool abends",
+   "budget": "€€",
+   "pros": "Geschützte Sandbuchten auf Sapi & Manukan mit bunten Fischen direkt am Ufer + Tauchboote direkt nebenan.",
+   "cons": "Sichtweite unter Wasser etwas geringer als auf den Perhentians; tagsüber Ausflugsboote.",
+   "subs": [
+    [
+     "Pulau Sapi & Pulau Manukan",
+     "Flache Schnorchelbuchten mit Rettungsschwimmern & Picknicktischen."
+    ],
+    [
+     "Gaya Island Resorts",
+     "Schöne Dschungel-Strandresorts mit Pool."
+    ]
+   ],
+   "why": "Ermöglicht euch, den gesamten Bade- & Tauchblock bequem auf Borneo zu lassen (ohne Ostküsten-Flug).",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Sapi Island 1.jpg",
+    "by": "Mx. Granger",
+    "lic": "CC0",
+    "note": ""
+   }
+  },
+  {
+   "id": "beach-redang",
+   "title": "Redang Island",
+   "stop": "badeB",
+   "lat": 5.78,
+   "lon": 103.01,
+   "cat": "optional",
+   "tag": "Weggelassene Alternative",
+   "travel": "Flug nach Kuala Terengganu + 45 Min. Fähre",
+   "kids": "Gut · Größere Strandresorts mit Pool",
+   "budget": "€€€",
+   "pros": "Puderzuckerstrand, größere Resorts mit Pool & Schildkröten-Spots.",
+   "cons": "Meist Vollpensions-Pakete (weniger Garküchen/Abwechslung) & Schnorcheln oft per Boot statt direkt vom Strand.",
+   "subs": [
+    [
+     "Long Beach (Pasir Panjang)",
+     "Breiter weißer Strand & Marine Park."
+    ]
+   ],
+   "why": "Weggelassen, weil Perhentian Besar flexibler für Familien und flaches Strandschnorcheln ist.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Pulau Redang - White sandy beach.jpg",
+    "by": "Azreey",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "beach-semporna",
+   "title": "Semporna & Mabul",
+   "stop": "badeC",
+   "lat": 4.25,
+   "lon": 118.63,
+   "cat": "optional",
+   "tag": "Weggelassene Tauch-Alternative",
+   "travel": "50 Min. Flug nach Tawau + 1 Std. Van + 45 Min. Boot",
+   "kids": "Eingeschränkt · Stelzenhütten statt Sandstrand",
+   "budget": "€€€€",
+   "pros": "Legendäre Tauchplätze (Sipadan/Mabul) mit Dutzenden Schildkröten, Riffhaien & Barrakudas.",
+   "cons": "Man wohnt meist auf Holzstegen über dem Wasser – kaum flacher Sandstrand oder Pool zum freien Spielen für 4- & 7-Jährige.",
+   "subs": [
+    [
+     "Mabul & Kapalai",
+     "Weltklasse-Makro- & Schildkrötentauchen."
+    ]
+   ],
+   "why": "Bewusst weggelassen: Für reine Taucher ein Traum, aber mit kleinen Kindern weniger entspannt als Perhentian Besar.",
+   "src": "Gemini-Planer",
+   "photo": {
+    "file": "Mabul island view 2.jpg",
+    "by": "Cerevisae",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "ch-lata",
+   "title": "Wasserfall Lata Iskandar",
+   "stop": "ch",
+   "lat": 4.32,
+   "lon": 101.32,
+   "cat": "optional",
+   "tag": "Stopp auf der Anfahrt",
+   "travel": "direkt an der Bergstraße von KL in die Highlands",
+   "kids": "Gut, kurzer Halt, Füße ins Wasser",
+   "budget": "gratis",
+   "pros": "Bequemer Fotostopp mit Obst- und Snackständen, teilt die kurvige Fahrt.",
+   "cons": "Glatte Felsen, Kinder an die Hand.",
+   "subs": [],
+   "why": "Aus dem Tag-für-Tag-Plan (Fahrt am 18.08.).",
+   "src": "Tag-für-Tag-Plan",
+   "photo": {
+    "file": "Lata Iskandar Waterfall.jpg",
+    "by": "Ghaydaa Sayed",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "ch-strawberry",
+   "title": "Erdbeerfarm & Schmetterlingsgarten",
+   "stop": "ch",
+   "lat": 4.52,
+   "lon": 101.39,
+   "cat": "draft",
+   "tag": "Nachmittag",
+   "travel": "10–15 Min. ab Brinchang",
+   "kids": "Top, selbst pflücken",
+   "budget": "€",
+   "pros": "Erdbeeren selbst pflücken, Erdbeer-Shakes, Schmetterlinge und Insekten zum Anschauen.",
+   "cons": "Teils sehr touristisch.",
+   "subs": [],
+   "why": "Aus dem Tag-für-Tag-Plan (19.08. nachmittags).",
+   "src": "Tag-für-Tag-Plan",
+   "photo": {
+    "file": "Strawberries on a Stick - Raaju's Hill Strawberry Farm - Cameron Highlands - Malaysia (35435782151).jpg",
+    "by": "Adam Jones",
+    "lic": "CC BY-SA 2.0",
+    "note": ""
+   }
+  },
+  {
+   "id": "sabah-desa",
+   "title": "Desa-Milchfarm Kundasang",
+   "stop": "kundasang",
+   "lat": 5.97,
+   "lon": 116.63,
+   "cat": "draft",
+   "tag": "Kinder-Highlight",
+   "travel": "15 Min. ab Kundasang",
+   "kids": "Top, Kälber füttern, Eis",
+   "budget": "€",
+   "pros": "Kühe vor dem Mount Kinabalu, Kälber füttern, frisches Milcheis. Kühl auf 1.500 m.",
+   "cons": "Am Wochenende voll, Wolken ab Mittag.",
+   "subs": [],
+   "why": "Aus dem Tag-für-Tag-Plan (26.08.).",
+   "src": "Tag-für-Tag-Plan",
+   "photo": {
+    "file": "Cows in Desa Cattle Dairy Farm 20250129 05.jpg",
+    "by": "Taufik",
+    "lic": "CC BY-SA 4.0",
+    "note": ""
+   }
+  }
+ ]
+}
