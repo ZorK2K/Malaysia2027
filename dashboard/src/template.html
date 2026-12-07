@@ -94,8 +94,8 @@ textarea{width:100%;border:1px solid var(--line);border-radius:10px;background:v
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
 .card.ja{border-color:var(--yes);box-shadow:inset 0 0 0 1px var(--yes)}
 .card.nein{opacity:.62}
-.card figure{margin:0;position:relative;aspect-ratio:16/10;background:var(--land)}
-.card figure img{width:100%;height:100%;object-fit:cover;display:block}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;background:var(--land);overflow:hidden;flex:none}
+.card figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .card figure .ph{position:absolute;inset:0}
 .card figcaption{position:absolute;right:6px;bottom:6px;font-size:12px;background:rgba(0,0,0,.55);color:#fff;padding:2px 7px;border-radius:6px;max-width:92%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card figcaption a{color:#fff}
