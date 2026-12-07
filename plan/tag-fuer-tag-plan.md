@@ -6,7 +6,9 @@
 > **Zeichen im Text**
 > ⚠️ **Annahme** = von mir geschätzt oder nicht belegt, bitte prüfen.
 > 💶 = Preis gefunden (Quelle unten), kann sich bis zur Buchung ändern.
-> Umrechnung: rund **5 RM = 1 €** (⚠️ Annahme, Kurs vor der Buchung prüfen).
+> Umrechnung: rund **4,9 RM = 1 €** (⚠️ grob, Kurs vor der Buchung prüfen).
+>
+> **Passt zu den anderen Ergebnissen im Projekt:** Badefinale-Vergleich (`vergleiche/badefinale-vergleich.md`, Empfehlung Perhentian Besar) und Unterkünfte Sepilok/Kinabatangan (`unterkuenfte/sepilok-kinabatangan.md`).
 
 ---
 
@@ -16,7 +18,7 @@
 |---|---|---|---|
 | 3 | Kuala Lumpur | So 15.08. – Mi 18.08. | ja (Dachpool) |
 | 3 | Cameron Highlands | Mi 18.08. – Sa 21.08. | nein (kühl, 18–24 °C) |
-| 2 | Sepilok | Sa 21.08. – Mo 23.08. | ja ⚠️ |
+| 2 | Sepilok | Sa 21.08. – Mo 23.08. | nein (Sepilok B&B) |
 | 2 | Kinabatangan-Fluss | Mo 23.08. – Mi 25.08. | nein |
 | 2 + 2 | Kundasang, dann Kota Kinabalu | Mi 25.08. – So 29.08. | ja in KK |
 | 7 | **Badefinale** (3 Varianten, siehe Abschnitt 4) | So 29.08. – So 05.09. | ja |
@@ -28,6 +30,7 @@ Alles andere fahrt ihr mit Auto oder Boot.
 **Feiertage auf der Reise:**
 - So 15.08.2027: Geburtstag des Propheten (Maulidur Rasul), landesweit frei.
 - Di 31.08.2027: Nationalfeiertag (Merdeka). Strände und Inseln sind an diesem langen Wochenende voller.
+- **Sicherheit:** Das Auswärtige Amt rät von nicht notwendigen Reisen an die Ostküste Sabahs ab (Sandakan genannt, Kinabatangan liegt in der Sicherheitszone ESSZone), von den Inseln vor der Ostküste sogar dringend. Vor dem Buchen mit der Reiseversicherung klären, ob Sepilok und Kinabatangan abgedeckt sind.
 - ⚠️ Die malaysischen Schulferien für 2027 sind noch nicht veröffentlicht. Ende August lagen in den letzten Jahren oft Ferien. Sobald das Ministerium den Kalender nennt, prüfen; dann Inseln früh buchen.
 
 ---
@@ -71,7 +74,7 @@ Alles andere fahrt ihr mit Auto oder Boot.
 - **Flug:** Malaysia Airlines **MH2668, KUL 14:50 → Sandakan 17:45**. 💶 **292 €** für alle 4, mit Aufgabegepäck.
   Früher geht MH2710 um 10:25, dann müsstet ihr aber um 5 Uhr in den Highlands los.
 - Taxi Flughafen Sandakan → Sepilok, ca. 30 Minuten. 💶 ca. 45–60 RM (Stand 2022).
-- Unterkunft in Sepilok mit Pool, z. B. Sepilok Jungle Resort. ⚠️ Annahme, Pool und Preis prüfen.
+- Unterkunft: **Sepilok B&B**, Familienzimmer, ca. 154 € für 2 Nächte mit Frühstück, kostenlos stornierbar (Empfehlung aus dem Unterkunfts-Vergleich). Wer einen Pool will: Sepilok Jungle Resort.
 
 ### So 22.08. – Orang-Utans
 - 10:00 Fütterung im **Sepilok Orang-Utan-Zentrum**. 💶 Eintritt 30 RM Erwachsene, 15 RM Kinder (Stand 2025, ⚠️ kann gestiegen sein).
@@ -81,7 +84,7 @@ Alles andere fahrt ihr mit Auto oder Boot.
 
 ### Mo 23.08. – Weiter an den Kinabatangan
 - Vormittag: Nasenaffen in **Labuk Bay** oder noch einmal die Orang-Utans.
-- Mittags Abholung durch die Lodge, ca. 2 Stunden Fahrt nach Bilit oder Sukau.
+- Mittags Abholung durch die Lodge, ca. 2 Stunden Fahrt nach Bilit. Empfehlung: **Borneo Natural Sukau Bilit Resort**, 3 Tage / 2 Nächte, Familienzimmer, ca. **580 €** für alle 4 mit Essen, Bootstouren und Transfer.
 - 16:00 erste **Bootstour** auf dem Fluss (Nasenaffen, Nashornvögel, mit Glück Zwergelefanten).
 
 ### Di 24.08. – Tiere vom Boot
@@ -91,7 +94,8 @@ Alles andere fahrt ihr mit Auto oder Boot.
 
 ### Mi 25.08. – Fahrt nach Kundasang
 - Früh noch eine kurze Bootstour, gegen 09:00 Abfahrt.
-- **Transfer:** privates Auto Kinabatangan → Kundasang, ca. 4,5–5 Stunden. ⚠️ ca. 600–800 RM (120–160 €), kein fester Preis gefunden; bei der Lodge anfragen.
+- **Weg A (empfohlen):** privates Auto Kinabatangan → Kundasang, ca. 4,5–5 Stunden. ⚠️ ca. 600–800 RM (120–160 €), kein fester Preis gefunden; bei der Lodge anfragen.
+- **Weg B:** Lodge-Transfer zurück zum Flughafen Sandakan (ca. 2 Stunden, meist im Paket), Flug **AirAsia AK6491 Sandakan 13:35 → Kota Kinabalu 14:20**, 💶 **99–102 €** für alle 4 ohne Aufgabegepäck, dann 2 Stunden Auto nach Kundasang. Nicht schneller, aber weniger Kurven. Dann besser die Reihenfolge tauschen: erst 2 Nächte KK, dann 2 Nächte Kundasang.
 - Unterkunft in Kundasang mit Blick auf den Mount Kinabalu (kühl, ca. 15–22 °C).
 
 ### Do 26.08. – Kinabalu-Park
@@ -140,7 +144,7 @@ Ein eigener Thread vergleicht gerade die Badeorte im Detail. Hier geht es darum,
 - **Plus:** kein zusätzlicher Flug, am wenigsten Reisestress.
 - **Minus:** Schnorcheln und Tauchen deutlich schwächer als bei den Perhentians oder in Semporna. ⚠️ Gute Strand-Resorts bei KK sind eher teuer.
 
-### Variante B – Perhentian Besar (Ostküste West-Malaysia)
+### Variante B – Perhentian Besar (Ostküste West-Malaysia) ⭐ Empfehlung aus dem Badefinale-Vergleich
 - **So 29.08.:** Flug **Kota Kinabalu 10:10 → KL 12:50 → Kota Bharu 17:45** (Firefly FY2531 + MH1396). 💶 **540 €** für alle 4. Übernachtung in Kota Bharu, abends großer Nachtmarkt.
   Günstiger (483 €) gibt es nur mit Nachtflug und 5 Stunden Wartezeit in KL, mit Kindern nicht zu empfehlen.
 - **Mo 30.08.:** Taxi Kota Bharu → Kuala Besut, ca. 1 Stunde (⚠️ ca. 80–100 RM). Schnellboot ca. 30–45 Minuten. 💶 ca. 12–13 € pro Erwachsenem, Kinder 3–10 J. 40 % günstiger.
@@ -151,6 +155,8 @@ Ein eigener Thread vergleicht gerade die Badeorte im Detail. Hier geht es darum,
 - **Flugkosten zusammen:** 292 + 540 + 223 = **ca. 1.055 €**.
 
 ### Variante C – Semporna (Mabul oder Nachbarinseln), mit anderer Reihenfolge auf Borneo
+> Der Badefinale-Vergleich rät von Semporna ab (AA rät dringend von den Inseln ab, dazu die teuerste Option). Steht hier nur der Vollständigkeit halber.
+
 Damit ihr nicht hin und her fahrt, dreht sich die Borneo-Runde um:
 - **Sa 21.08.:** Flug **KL → Kota Kinabalu** statt Sandakan (AirAsia, viele Zeiten). 💶 **297 €** für alle 4, **ohne** Aufgabegepäck (⚠️ mit Gepäck ca. 80–120 € mehr).
 - **21.08. – 25.08.:** 2 Nächte Kota Kinabalu, 2 Nächte Kundasang.
@@ -159,7 +165,7 @@ Damit ihr nicht hin und her fahrt, dreht sich die Borneo-Runde um:
 - **29.08. – 05.09.:** 7 Nächte Semporna-Inseln. Für Tauchgänge in **Sipadan** gibt es nur wenige Genehmigungen pro Tag, über das Resort früh anfragen.
 - **So 05.09.:** Boot und Fahrt zum Flughafen Tawau (ca. 1,5 Stunden), Flug **MH2661 Tawau 11:00 → KL 13:50**. 💶 499 €. Abends **MH4463 20:05 → 23:00** für 375 €.
 - **Plus:** Weltklasse-Tauchen, alles auf Borneo, keine Doppelstrecken.
-- **Minus:** Unterkünfte auf den Inseln oft teuer oder sehr einfach. ⚠️ Die Gegend um Semporna hat eine Sicherheitswarnung des Auswärtigen Amts (Ostküste Sabah); vor der Buchung den aktuellen Stand lesen.
+- **Minus:** Unterkünfte auf den Inseln oft teuer oder sehr einfach. Das Auswärtige Amt rät **dringend** von Reisen auf die Inseln vor der Ostküste Sabahs ab; nachts gilt dort ein Bootsfahrverbot.
 - **Flugkosten zusammen:** ca. 297 (+ Gepäck) + 375 bis 499 = **ca. 750–900 €**.
 
 ### Flugkosten im Vergleich (Inland, alle 4 Personen)
@@ -175,7 +181,7 @@ Damit ihr nicht hin und her fahrt, dreht sich die Borneo-Runde um:
 
 ## 5. Was als Nächstes zu tun ist
 
-1. **Badefinale entscheiden** (A, B oder C). Davon hängen die Flüge ab.
+1. **Badefinale entscheiden** (Empfehlung: B, Perhentian Besar). Davon hängen die Flüge ab.
 2. **Oman-Air-Flüge** prüfen: Ist die Buchung schon fest?
 3. **Inlandsflüge buchen**, sobald das Badefinale steht. Direkt bei Malaysia Airlines oder AirAsia ist es oft günstiger als über Kiwi.com. Bei AirAsia Gepäck gleich mitbuchen.
 4. **Kinabatangan-Lodge** anfragen (Hochsaison bis 31.08.).
