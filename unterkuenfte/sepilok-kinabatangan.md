@@ -6,6 +6,15 @@ Termine laut Planer: Sepilok 21.–23.08.2027 (2 Nächte), Kinabatangan 23.–25
 
 Umrechnung grob: 1 € ≈ 4,9 RM. Alle Preise sind Richtwerte. Viele Lodges haben die Preise für August 2027 noch nicht veröffentlicht; die Zahlen unten sind meist die Preise für 2026, 2027 wird etwas teurer.
 
+## Wichtig vorab: Hinweis des Auswärtigen Amts
+
+Das Auswärtige Amt rät (Stand 06.12.2026) von nicht notwendigen Reisen an die Ostküste von Sabah ab, ausdrücklich **inklusive Sandakan**. Kinabatangan liegt in der Sicherheitszone ESSZone. Sepilok und Kinabatangan selbst werden nicht eigens genannt; das größte Risiko sieht das AA nachts an der Küste und auf den Inseln. Es ist ein "Abraten", keine Reisewarnung.
+
+Folgen für die Planung:
+- Vor dem Buchen klären, ob Reise- und Auslandskrankenversicherung in diesem Gebiet gelten.
+- Nur mit kostenloser Stornierung oder klaren Stornobedingungen buchen.
+- Kurz vor der Reise den [AA-Hinweis](https://www.auswaertiges-amt.de/de/service/laender/malaysia-node/malaysiasicherheit-223616) erneut prüfen.
+
 ## Empfehlung kurz
 
 - **Sepilok:** Sepilok B&B, Familienzimmer. Günstig, kostenlos stornierbar, wenige Minuten zum Orang-Utan-Zentrum.
