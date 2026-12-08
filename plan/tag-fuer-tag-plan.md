@@ -8,7 +8,7 @@
 > 💶 = Preis gefunden (Quelle unten), kann sich bis zur Buchung ändern.
 > Umrechnung: rund **4,9 RM = 1 €** (⚠️ grob, Kurs vor der Buchung prüfen).
 >
-> **Passt zu den anderen Ergebnissen im Projekt:** Badefinale-Vergleich (`vergleiche/badefinale-vergleich.md`, Empfehlung Perhentian Besar) und Unterkünfte Sepilok/Kinabatangan (`unterkuenfte/sepilok-kinabatangan.md`).
+> **Passt zu den anderen Ergebnissen im Projekt:** Badefinale-Vergleich (`recherche/badefinale-vergleich.md`, Empfehlung Perhentian Besar) und Unterkünfte Sepilok/Kinabatangan (`recherche/unterkuenfte-sepilok-kinabatangan.md`).
 
 ---
 

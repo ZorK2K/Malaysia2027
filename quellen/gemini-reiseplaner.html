@@ -1,0 +1,2829 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malaysia &amp; Borneo Familien-Reiseplaner (14.08.–07.09.2027)</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --surface-alt: #f5f5f4;
+      --border: #e7e5e4;
+      --text: #1c1917;
+      --text-muted: #57534e;
+      --emerald: #047857;
+      --emerald-light: #d1fae5;
+      --emerald-dark: #064e3b;
+      --sky: #0369a1;
+      --sky-light: #e0f2fe;
+      --amber: #d97706;
+      --amber-light: #fef3c7;
+      --rose: #be123c;
+      --rose-light: #ffe4e6;
+      --purple: #6d28d9;
+      --purple-light: #ede9fe;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.09);
+      --shadow-lg: 0 18px 36px rgba(0, 0, 0, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input {
+      font-family: inherit;
+    }
+
+    .container {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Sticky Header */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      padding: 12px 0;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #047857, #0284c7);
+      color: #fff;
+      font-weight: 800;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .badge-emerald { background: var(--emerald-light); color: var(--emerald-dark); }
+    .badge-sky { background: var(--sky-light); color: #0c4a6e; }
+    .badge-amber { background: var(--amber-light); color: #78350f; }
+    .badge-purple { background: var(--purple-light); color: #4c1d95; }
+    .badge-rose { background: var(--rose-light); color: #881337; }
+    .badge-stone { background: #e7e5e4; color: #44403c; }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .stat-pill {
+      padding: 6px 11px;
+      border-radius: var(--radius-md);
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .stat-pill.ok { background: #ecfdf5; border-color: #a7f3d0; color: var(--emerald-dark); }
+    .stat-pill.warn { background: #fffbeb; border-color: #fcd34d; color: #92400e; }
+    .stat-pill.sky { background: #f0f9ff; border-color: #bae6fd; color: #0c4a6e; }
+
+    .btn {
+      border: 1px solid transparent;
+      border-radius: var(--radius-md);
+      padding: 8px 13px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, box-shadow 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn:active { transform: scale(0.98); }
+    .btn-dark { background: #1c1917; color: #fff; }
+    .btn-dark:hover { background: #292524; }
+    .btn-emerald { background: var(--emerald); color: #fff; }
+    .btn-emerald:hover { background: #065f46; }
+    .btn-outline { background: #fff; border-color: #d6d3d1; color: #292524; }
+    .btn-outline:hover { background: #f5f5f4; }
+
+    /* Sections */
+    main {
+      padding: 22px 0 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .card-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Overview & Blog Analysis Grid */
+    .top-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 1024px) {
+      .top-grid {
+        grid-template-columns: 5fr 7fr;
+      }
+    }
+
+    .flight-row {
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-size: 13px;
+    }
+
+    .strategy-box {
+      margin-top: 12px;
+      padding: 13px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #ecfdf5, #f0fdfa);
+      border: 1px solid #a7f3d0;
+      font-size: 12.5px;
+      color: #1e293b;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .blog-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .blog-item {
+      padding: 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .blog-item h4 {
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .blog-emerald { background: #f0fdf4; border-color: #bbf7d0; }
+    .blog-amber { background: #fffbeb; border-color: #fde68a; }
+    .blog-sky { background: #f0f9ff; border-color: #bae6fd; }
+    .blog-purple { background: #f5f3ff; border-color: #ddd6fe; }
+
+    /* Interactive Map */
+    .map-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill-group {
+      display: inline-flex;
+      background: var(--surface-alt);
+      padding: 3px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      gap: 2px;
+      flex-wrap: wrap;
+    }
+
+    .pill-btn {
+      border: none;
+      background: transparent;
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .pill-btn.active-dark { background: #1c1917; color: #fff; }
+    .pill-btn.active-emerald { background: var(--emerald); color: #fff; }
+
+    .map-scroll-wrapper {
+      position: relative;
+      width: 100%;
+      overflow-x: auto;
+      border-radius: var(--radius-lg);
+      border: 1px solid #bae6fd;
+      background: #e0f2fe;
+      padding: 6px;
+    }
+
+    .map-stage {
+      position: relative;
+      width: 100%;
+      min-width: 920px;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      user-select: none;
+    }
+
+    .map-stage svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .route-dash {
+      stroke-dasharray: 7 6;
+      animation: dashAnim 28s linear infinite;
+    }
+
+    @keyframes dashAnim {
+      to { stroke-dashoffset: -130; }
+    }
+
+    .html-pins-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .map-dot {
+      pointer-events: auto;
+      position: absolute;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      border: 2px solid #fff;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+      cursor: pointer;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+      z-index: 10;
+    }
+
+    .map-dot:hover {
+      transform: translate(-50%, -50%) scale(1.3);
+      z-index: 30;
+    }
+
+    .map-badge {
+      pointer-events: auto;
+      position: absolute;
+      padding: 2px 7px;
+      border-radius: 6px;
+      border: 1.5px solid #059669;
+      background: rgba(255, 255, 255, 0.96);
+      color: #1c1917;
+      font-size: 9.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.14);
+      cursor: pointer;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+      z-index: 20;
+    }
+
+    .map-badge:hover {
+      transform: scale(1.06);
+      z-index: 35;
+    }
+
+    .map-badge.core {
+      font-size: 10.5px;
+      font-weight: 800;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+    }
+
+    .map-badge.align-left { transform: translate(-100%, -50%); }
+    .map-badge.align-left:hover { transform: translate(-100%, -50%) scale(1.06); }
+    .map-badge.align-right { transform: translate(0, -50%); }
+    .map-badge.align-right:hover { transform: translate(0, -50%) scale(1.06); }
+
+    /* Map Hover Preview Card */
+    .map-preview {
+      position: fixed;
+      z-index: 60;
+      width: 310px;
+      background: #fff;
+      border: 1px solid #d6d3d1;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      pointer-events: auto;
+    }
+
+    .map-preview.hidden { display: none; }
+
+    .preview-media {
+      position: relative;
+      height: 118px;
+      width: 100%;
+      overflow: hidden;
+      background: #e7e5e4;
+    }
+
+    .preview-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .preview-body {
+      padding: 12px;
+      font-size: 12px;
+    }
+
+    .preview-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      font-size: 10.5px;
+      margin-bottom: 4px;
+    }
+
+    .preview-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .preview-desc {
+      color: var(--text-muted);
+      font-size: 11.5px;
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+
+    .preview-footer {
+      border-top: 1px solid var(--border);
+      padding-top: 6px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .map-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .legend-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    /* 23-Nights Itinerary Builder */
+    .itinerary-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .itinerary-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 1024px) {
+      .itinerary-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .stop-card {
+      border-radius: var(--radius-md);
+      border: 1.5px solid #a7f3d0;
+      background: #fafaf9;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .stop-card.inactive {
+      border-color: var(--border);
+      background: #f5f5f4;
+      opacity: 0.72;
+    }
+
+    .stop-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+
+    .stop-date {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--emerald);
+      text-transform: uppercase;
+    }
+
+    .stop-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .stop-note {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .stop-controls {
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .step-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 1px solid #d6d3d1;
+      background: #fff;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .step-btn:hover { background: #f5f5f4; }
+
+    /* Catalog & Sub-Sights */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      margin-top: 12px;
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .catalog-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 1140px) {
+      .catalog-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .cat-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .cat-card.is-mustdo { border-color: #10b981; box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.16); }
+    .cat-card.is-maybe { border-color: #f59e0b; box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.16); }
+    .cat-card.is-drop { opacity: 0.65; }
+    .cat-card.highlight-pulse {
+      box-shadow: 0 0 0 4px #f59e0b, var(--shadow-lg) !important;
+      transform: translateY(-3px);
+    }
+
+    .cat-media {
+      position: relative;
+      height: 165px;
+      width: 100%;
+      overflow: hidden;
+      background: #e7e5e4;
+    }
+
+    .cat-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .fallback-art {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      padding: 16px;
+    }
+
+    .cat-badge-tl {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .cat-badge-br {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      padding: 3px 8px;
+      border-radius: 8px;
+      background: rgba(28, 25, 23, 0.8);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .cat-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cat-region {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--emerald);
+    }
+
+    .cat-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .cat-specs {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .pros-cons {
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .sub-sights-box {
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      font-size: 11.5px;
+    }
+
+    .sub-sights-title {
+      font-weight: 800;
+      color: #0c4a6e;
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .sub-sights-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      color: #1e293b;
+    }
+
+    .cat-reason {
+      font-size: 12px;
+      font-style: italic;
+      color: #44403c;
+      border-left: 3px solid var(--emerald);
+      padding-left: 9px;
+    }
+
+    .cat-footer {
+      padding: 12px 16px 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .choice-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+
+    .choice-btn {
+      padding: 7px 6px;
+      border-radius: 10px;
+      border: 1px solid #d6d3d1;
+      background: #fafaf9;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .choice-btn.mustdo-active { background: #059669; border-color: #059669; color: #fff; }
+    .choice-btn.maybe-active { background: #d97706; border-color: #d97706; color: #fff; }
+    .choice-btn.drop-active { background: #e11d48; border-color: #e11d48; color: #fff; }
+
+    .note-input {
+      width: 100%;
+      padding: 7px 10px;
+      border-radius: 10px;
+      border: 1px solid #d6d3d1;
+      background: #fafaf9;
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    .note-input:focus {
+      outline: none;
+      border-color: var(--emerald);
+      background: #fff;
+    }
+
+    /* Live Wishlist & Deployment Footer */
+    .dark-summary {
+      background: #1c1917;
+      color: #fafaf9;
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .wishlist-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .wishlist-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .wish-col {
+      background: #292524;
+      border: 1px solid #44403c;
+      border-radius: var(--radius-md);
+      padding: 14px;
+      font-size: 12px;
+    }
+
+    .wish-col h4 {
+      font-size: 13.5px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .wish-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      color: #e7e5e4;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 80;
+      background: #047857;
+      color: #fff;
+      padding: 11px 16px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .toast.hidden { display: none; }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY HEADER -->
+  <header class="sticky-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-logo">MY</div>
+        <div>
+          <div class="brand-title">
+            Malaysia &amp; Borneo Familien-Reiseplaner
+            <span class="badge-pill badge-emerald">Oman Air · 14.08.–07.09.2027</span>
+          </div>
+          <div class="brand-sub">
+            2 Erwachsene &amp; 2 Kinder (4 &amp; 7 J.) · 23 Nächte vor Ort · Nachtmärkte, Natur, Orang-Utans, Schnorcheln &amp; Tauchen
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div id="nights-pill" class="stat-pill ok">
+          <span>Nächte:</span>
+          <strong id="hdr-nights">23</strong>
+          <span>/ 23</span>
+        </div>
+        <div class="stat-pill sky">
+          <span>🏊 Pool-Stopps:</span>
+          <strong id="hdr-pools">4</strong>
+        </div>
+        <div class="stat-pill">
+          <span>⭐ Machen wir:</span>
+          <strong id="hdr-must">0</strong>
+        </div>
+        <button type="button" class="btn btn-dark" onclick="copyChatSelection(this)">
+          📋 Auswahl für Chat kopieren
+        </button>
+        <button type="button" class="btn btn-emerald" onclick="downloadHtmlFile()">
+          💾 Als HTML-Datei herunterladen
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. ECKDATEN & POLARSTEPS / REISEBLOG-AUSWERTUNG -->
+    <section class="top-grid">
+      <div class="card-box">
+        <div class="section-header" style="margin-bottom: 10px;">
+          <div>
+            <h2 class="section-title">✈️ Flugplan &amp; Euer Familien-Rhythmus</h2>
+            <p class="section-sub">Bestätigte Zeiten &amp; Leitplanken für 23 Übernachtungen</p>
+          </div>
+        </div>
+
+        <div class="flight-row">
+          <div>
+            <strong>Hinflug: München (MUC) → Kuala Lumpur (KUL)</strong>
+            <div style="font-size: 12px; color: var(--text-muted);">Sa, 14.08.2027 (20:10) → So, 15.08.2027 (20:05 abends)</div>
+          </div>
+          <span class="badge-pill badge-emerald">Ankommen</span>
+        </div>
+
+        <div class="flight-row">
+          <div>
+            <strong>Rückflug: Kuala Lumpur (KUL) → München (MUC)</strong>
+            <div style="font-size: 12px; color: var(--text-muted);">Di, 07.09.2027 (09:30 morgens) → Di, 07.09.2027 (19:00)</div>
+          </div>
+          <span class="badge-pill badge-amber">Frühstart</span>
+        </div>
+
+        <div class="strategy-box">
+          <div><strong>1. Reihenfolge:</strong> Erst Festland (KL &amp; Highlands), dann Flug nach Borneo (Orang-Utans &amp; Fluss-Safari), ganz am Ende Baden, Schnorcheln &amp; Tauchen.</div>
+          <div><strong>2. Wasser-Split:</strong> Ruhiges, flaches Wasser ohne Strömung – ein Elternteil schnorchelt mit beiden Kindern ab Strand, ein Elternteil taucht per Boot.</div>
+          <div><strong>3. Unterkunfts-Mix:</strong> Untere Mittelklasse / gehobenes Backpacker-Niveau + alle 5–7 Tage ein Pool-Upgrade zum Erholen.</div>
+        </div>
+      </div>
+
+      <div class="card-box">
+        <div class="section-header" style="margin-bottom: 10px;">
+          <div>
+            <h2 class="section-title">🧭 Polarsteps- &amp; Reiseblog-Auswertung</h2>
+            <p class="section-sub">Eure Erfahrungen (Sri Lanka, Taiwan, Costa Rica) + BetterBeyond, Sommertage &amp; Faszination Südostasien</p>
+          </div>
+        </div>
+
+        <div class="blog-grid">
+          <div class="blog-item blog-amber">
+            <h4>🍜 Straßenessen &amp; Nachtmärkte („Allesesser“)</h4>
+            <p>
+              Ob <strong>Jalan Alor</strong>, <strong>Taman Connaught</strong> oder der <strong>KK Waterfront Night Market</strong>: Ihr esst alles – von Satay-Spießen, gegrillten Garnelen &amp; Fisch bis zu Wok-Nudeln. Mit dem Zauberwort <strong>„Tak pedas“</strong> (nicht scharf) bekommen die Kinder milde Portionen, plus Pfannkuchen &amp; Mango-Shakes.
+            </p>
+          </div>
+
+          <div class="blog-item blog-sky">
+            <h4>🤿 Schnorcheln &amp; Tauchen + Klima Aug./Sept.</h4>
+            <p>
+              Mitte August bis Anfang September herrscht an der <strong>Ostküste (Perhentian-Inseln)</strong> Trockenzeit mit klarem, ruhigem Wasser – perfekt für flaches Strandschnorcheln mit den Kids wie in <em>Trincomalee / Liuqiu</em>, während parallel getaucht wird. Auch <strong>Sabah (Borneo)</strong> bietet gute Bedingungen für Tierbeobachtungen.
+            </p>
+          </div>
+
+          <div class="blog-item blog-emerald">
+            <h4>🦧 Borneo-Dschungel ohne Hitzemärsche</h4>
+            <p>
+              Wie bei euren Safaris in <em>Wilpattu</em> und der <em>Mangroven-Bootstour in Costa Rica</em> sind <strong>Sepilok</strong> (flache Holzstege) und der <strong>Kinabatangan-Fluss</strong> (Tierbeobachtung direkt vom Boot aus) ideal für 4- &amp; 7-Jährige – danach folgt bewusst euer Pool-Upgrade in Kota Kinabalu.
+            </p>
+          </div>
+
+          <div class="blog-item blog-purple">
+            <h4>📱 Praxis-Tipps (BetterBeyond &amp; Co.)</h4>
+            <p>
+              <strong>Malaysia Digital Arrival Card (MDAC)</strong> 3 Tage vor Ankunft online ausfüllen · <strong>Grab-App</strong> für günstige Familientaxis · Bargeld an <strong>Maybank / CIMB</strong> (ohne Dynamic Currency Conversion) · <strong>Cameron Highlands</strong> immer vormittags besuchen, da nachmittags oft Wolken/Schauer aufziehen.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ILLUSTRIERTE, INTERAKTIVE REISEKARTE -->
+    <section class="card-box">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🗺️ Illustrierte Reisekarte: Hauptroute, Nachtmärkte, Ausflüge &amp; Regen-Alternativen</h2>
+          <p class="section-sub">
+            Alle <strong>38 Pins &amp; Nachtmärkte</strong> mit überlappungsfreien Labels und Führungslinien. Überfahren für Foto-Vorschau · Klicken springt zur Detailkarte.
+          </p>
+        </div>
+
+        <div class="map-toolbar">
+          <div class="pill-group" id="map-layer-group">
+            <button type="button" class="pill-btn active-dark" data-layer="all" onclick="setMapLayer('all')">Alle (38)</button>
+            <button type="button" class="pill-btn" data-layer="core" onclick="setMapLayer('core')">Hauptroute (8)</button>
+            <button type="button" class="pill-btn" data-layer="market" onclick="setMapLayer('market')">🍜 Nachtmärkte (8)</button>
+            <button type="button" class="pill-btn" data-layer="rain" onclick="setMapLayer('rain')">☔ Regen &amp; Kids (4)</button>
+            <button type="button" class="pill-btn" data-layer="side" onclick="setMapLayer('side')">Ausflüge (18)</button>
+          </div>
+
+          <div class="pill-group" id="map-zoom-group">
+            <button type="button" class="pill-btn active-emerald" data-zoom="overview" onclick="setMapZoom('overview')">Gesamtübersicht</button>
+            <button type="button" class="pill-btn" data-zoom="west" onclick="setMapZoom('west')">West-Malaysia</button>
+            <button type="button" class="pill-btn" data-zoom="sabah" onclick="setMapZoom('sabah')">Sabah &amp; Borneo</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-scroll-wrapper" id="map-wrapper">
+        <div class="map-stage" id="map-stage">
+          <svg id="map-svg" viewBox="0 0 1280 720" preserveAspectRatio="none" role="img" aria-label="Illustrierte Karte Malaysia und Sabah">
+            <defs>
+              <linearGradient id="oceanBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#e0f2fe" />
+                <stop offset="55%" stop-color="#bae6fd" />
+                <stop offset="100%" stop-color="#a5f3fc" />
+              </linearGradient>
+              <radialGradient id="reefGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.48" />
+                <stop offset="100%" stop-color="#bae6fd" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="landGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#d1fae5" />
+                <stop offset="55%" stop-color="#a7f3d0" />
+                <stop offset="100%" stop-color="#6ee7b7" />
+              </linearGradient>
+              <linearGradient id="neighborGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#f5f5f4" />
+                <stop offset="100%" stop-color="#e7e5e4" />
+              </linearGradient>
+              <filter id="landShadow" x="-5%" y="-5%" width="110%" height="110%">
+                <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0f766e" flood-opacity="0.18" />
+              </filter>
+            </defs>
+
+            <!-- Ocean -->
+            <rect x="0" y="0" width="1280" height="720" fill="url(#oceanBg)" />
+
+            <!-- Reef Halos -->
+            <circle cx="386" cy="138" r="54" fill="url(#reefGlow)" />
+            <circle cx="916" cy="208" r="54" fill="url(#reefGlow)" />
+            <circle cx="1122" cy="374" r="56" fill="url(#reefGlow)" />
+
+            <!-- Grid & Waves -->
+            <g stroke="#7dd3fc" stroke-width="1" stroke-dasharray="4 7" opacity="0.6">
+              <line x1="0" y1="180" x2="1280" y2="180" />
+              <line x1="0" y1="360" x2="1280" y2="360" />
+              <line x1="0" y1="540" x2="1280" y2="540" />
+              <line x1="320" y1="0" x2="320" y2="720" />
+              <line x1="640" y1="0" x2="640" y2="720" />
+              <line x1="960" y1="0" x2="960" y2="720" />
+            </g>
+            <g fill="none" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round" opacity="0.32">
+              <path d="M 555 210 Q 572 202 589 210 Q 606 218 623 210" />
+              <path d="M 585 450 Q 602 442 619 450 Q 636 458 653 450" />
+              <path d="M 670 300 Q 687 292 704 300 Q 721 308 738 300" />
+            </g>
+
+            <!-- Compass -->
+            <g transform="translate(640, 635)">
+              <circle cx="0" cy="0" r="28" fill="#ffffff" fill-opacity="0.92" stroke="#0284c7" stroke-width="1.5" />
+              <polygon points="0,-22 4,-4 22,0 4,4 0,22 -4,4 -22,0 -4,-4" fill="#0284c7" opacity="0.25" />
+              <polygon points="0,-22 4,-4 0,0 -4,-4" fill="#0369a1" />
+              <text x="0" y="-31" text-anchor="middle" fill="#0369a1" font-size="10.5" font-weight="800">N</text>
+              <text x="0" y="39" text-anchor="middle" fill="#0369a1" font-size="9.5" font-weight="700">S</text>
+              <text x="35" y="3.5" text-anchor="middle" fill="#0369a1" font-size="9.5" font-weight="700">O</text>
+              <text x="-35" y="3.5" text-anchor="middle" fill="#0369a1" font-size="9.5" font-weight="700">W</text>
+            </g>
+
+            <!-- Neighbor Coasts -->
+            <path d="M 0 465 L 62 520 L 138 605 L 200 720 L 0 720 Z" fill="url(#neighborGrad)" stroke="#d6d3d1" stroke-width="1.8" />
+            <text x="68" y="650" fill="#a8a29e" font-size="11" font-weight="800" transform="rotate(38, 68, 650)">SUMATRA</text>
+
+            <path d="M 655 720 L 705 595 L 818 532 L 948 452 L 1068 465 L 1148 428 L 1280 462 L 1280 720 Z" fill="url(#neighborGrad)" stroke="#d6d3d1" stroke-width="1.8" />
+            <text x="965" y="672" text-anchor="middle" fill="#a8a29e" font-size="12" font-weight="800" letter-spacing="2">KALIMANTAN / SARAWAK</text>
+
+            <!-- West Malaysia -->
+            <path d="M 226 68 L 316 84 L 380 158 L 420 265 L 456 392 L 442 505 L 384 542 L 324 460 L 268 348 L 232 238 L 218 140 Z"
+                  fill="url(#landGrad)" stroke="#059669" stroke-width="3" stroke-linejoin="round" filter="url(#landShadow)" />
+            <path d="M 296 220 L 312 190 L 328 220 M 308 254 L 324 224 L 340 254" fill="none" stroke="#047857" stroke-width="2" stroke-linecap="round" opacity="0.45" />
+            <text x="332" y="576" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800" letter-spacing="1">WEST-MALAYSIA</text>
+
+            <!-- Sabah (Borneo) -->
+            <path d="M 705 595 L 768 468 L 848 375 L 922 258 L 986 125 L 1054 152 L 1112 238 L 1144 325 L 1104 415 L 1014 432 L 948 452 L 818 532 Z"
+                  fill="url(#landGrad)" stroke="#059669" stroke-width="3" stroke-linejoin="round" filter="url(#landShadow)" />
+            <polygon points="966,184 988,145 1010,184" fill="#065f46" opacity="0.45" />
+            <polygon points="980,159 988,145 996,159" fill="#ffffff" opacity="0.95" />
+            <path d="M 1018 325 Q 1056 308 1094 282" fill="none" stroke="#0284c7" stroke-width="3" stroke-linecap="round" opacity="0.75" />
+            <text x="935" y="408" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800" letter-spacing="1">SABAH (BORNEO)</text>
+            <text x="640" y="365" text-anchor="middle" fill="#0284c7" opacity="0.32" font-size="14" font-weight="800" letter-spacing="4">SÜDCHINESISCHES MEER</text>
+
+            <g id="svg-routes"></g>
+            <g id="svg-leaders"></g>
+          </svg>
+
+          <div class="html-pins-layer" id="html-pins-layer"></div>
+        </div>
+      </div>
+
+      <!-- Hover Preview Card -->
+      <div id="map-preview" class="map-preview hidden">
+        <div id="preview-media" class="preview-media"></div>
+        <div class="preview-body">
+          <div class="preview-meta">
+            <span id="preview-region" style="font-weight: 800; color: var(--emerald); text-transform: uppercase;"></span>
+            <span id="preview-travel" style="background: var(--surface-alt); padding: 2px 6px; border-radius: 5px; font-weight: 600;"></span>
+          </div>
+          <div id="preview-title" class="preview-title"></div>
+          <div id="preview-desc" class="preview-desc"></div>
+          <div class="preview-footer">
+            <span id="preview-status"></span>
+            <span style="color: var(--emerald);">Klicken → Details ↓</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-legend">
+        <div class="legend-items">
+          <span><i class="legend-dot" style="background:#059669;"></i>Hauptroute</span>
+          <span><i class="legend-dot" style="background:#0284c7;"></i>Baden / Schnorcheln / Tauchen</span>
+          <span><i class="legend-dot" style="background:#ea580c;"></i>🍜 Nachtmarkt / Streetfood</span>
+          <span><i class="legend-dot" style="background:#7c3aed;"></i>☔ Schlechtwetter / Indoor-Kids</span>
+          <span><i class="legend-dot" style="background:#d97706;"></i>Ausflug / Nebenschauplatz</span>
+        </div>
+        <span>Tipp: Alle 38 Badges sind direkt anklickbar</span>
+      </div>
+    </section>
+
+    <!-- 3. INTERAKTIVER 23-NÄCHTE-ROUTENBAUKASTEN -->
+    <section class="card-box">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">1. Routenbaukasten: Eure 23 Nächte flexibel einteilen</h2>
+          <p class="section-sub">
+            Passt die Nächte pro Etappe an oder schaltet optionale Zwischenstopps (Ipoh, Penang, Melaka) zu.
+          </p>
+        </div>
+        <button type="button" class="btn btn-outline" onclick="resetItinerary()">
+          Auf Standard-Vorschlag (23 Nächte) zurücksetzen
+        </button>
+      </div>
+
+      <div id="nights-warning" style="display:none; padding: 10px 14px; border-radius: 12px; background: #fffbeb; border: 1px solid #fcd34d; color: #78350f; font-size: 13px; margin-bottom: 14px;">
+        Hinweis: Aktuell sind <strong id="nights-warn-num">23</strong> Nächte eingestellt. Für eure Oman-Air-Flüge (15.08. abends bis 07.09. morgens) braucht ihr genau <strong>23 Nächte</strong>.
+      </div>
+
+      <div id="itinerary-grid" class="itinerary-grid"></div>
+    </section>
+
+    <!-- 4. FILTERBARER KATALOG MIT UNTERPUNKTEN, NACHTMÄRKTEN & REGEN-ALTERNATIVEN -->
+    <section class="space-y-4">
+      <div class="card-box">
+        <div class="section-header" style="margin-bottom: 0;">
+          <div>
+            <h2 class="section-title">2. Katalog: Stationen, Unterpunkte, Nachtmärkte &amp; Regen-Alternativen</h2>
+            <p class="section-sub">
+              Jede Station zeigt euch die wichtigsten <strong>Unterpunkte &amp; Einzel-Sehenswürdigkeiten</strong> sowie Vor-/Nachteile, Kinder-Check und Notizfeld.
+            </p>
+          </div>
+
+          <div class="pill-group" id="status-filter-group">
+            <button type="button" class="pill-btn active-dark" data-st="all" onclick="setStatusFilter('all')">Alle (38)</button>
+            <button type="button" class="pill-btn" data-st="draft" onclick="setStatusFilter('draft')">✅ Im Entwurf</button>
+            <button type="button" class="pill-btn" data-st="market" onclick="setStatusFilter('market')">🍜 Nachtmärkte (8)</button>
+            <button type="button" class="pill-btn" data-st="rain" onclick="setStatusFilter('rain')">☔ Regen &amp; Kids (4)</button>
+            <button type="button" class="pill-btn" data-st="optional" onclick="setStatusFilter('optional')">💡 Spontan-Ausflüge</button>
+            <button type="button" class="pill-btn" data-st="mustdo" onclick="setStatusFilter('mustdo')">⭐ Machen wir</button>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="region-filter-bar"></div>
+      </div>
+
+      <div id="catalog-grid" class="catalog-grid" style="margin-top: 18px;"></div>
+    </section>
+
+    <!-- 5. LIVE-WUNSCHLISTE, EXPORT & SELF-HOSTING HINWEIS -->
+    <section class="dark-summary">
+      <div class="section-header" style="margin-bottom: 6px;">
+        <div>
+          <h2 class="section-title" style="color: #fff;">Eure Live-Wunschliste, Chat-Export &amp; Hosting</h2>
+          <p class="section-sub" style="color: #d6d3d1;">
+            Alle Änderungen werden automatisch im Browser gespeichert. Per Klick könnt ihr die Liste in den Chat kopieren oder die fertige HTML-Datei herunterladen (für Google Drive oder euren VPS/Docker-Server).
+          </p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <button type="button" class="btn btn-outline" onclick="copyChatSelection(this)">
+            📋 Auswahl für Chat kopieren
+          </button>
+          <button type="button" class="btn btn-emerald" onclick="downloadHtmlFile()">
+            💾 Als HTML-Datei herunterladen
+          </button>
+        </div>
+      </div>
+
+      <div id="wishlist-grid" class="wishlist-grid"></div>
+    </section>
+
+  </main>
+
+  <div id="toast" class="toast hidden">✅ Gespeichert!</div>
+
+  <script>
+    // =========================================================================
+    // 1. ROUTENBAUKASTEN (23 NÄCHTE STANDARD)
+    // =========================================================================
+    const defaultItinerary = [
+      { id: 'it-kl-1', title: '1. Kuala Lumpur (Start)', dates: '15.–18. Aug.', nights: 3, active: true, optional: false, hasPool: true, note: 'Pool-Hotel zum Jetlag-Abbau, KLCC Park, Batu Caves & Jalan Alor.' },
+      { id: 'it-ch', title: '2. Cameron Highlands', dates: '18.–21. Aug.', nights: 3, active: true, optional: false, hasPool: false, note: 'Vormittags BOH/Bharat Teeplantagen, Mossy Forest & Golden Hills Night Market.' },
+      { id: 'it-ipoh', title: 'Optional: Ipoh', dates: 'Zwischenstopp', nights: 1, active: false, optional: true, hasPool: true, note: 'Sam Poh Tong Höhlentempel, Tasik Cermin & Lost World Wasserpark.' },
+      { id: 'it-penang', title: 'Optional: George Town (Penang)', dates: 'Zwischenstopp', nights: 2, active: false, optional: true, hasPool: true, note: 'Street-Art-Jagd, Penang Hill Seilbahn & Chulia/Kimberley Streetfood.' },
+      { id: 'it-melaka', title: 'Optional: Melaka', dates: 'Abstecher ab KL', nights: 1, active: false, optional: true, hasPool: false, note: 'Stadthuys, Flussboot & Jonker Walk Night Market (Fr–So).' },
+      { id: 'it-sepilok', title: '3. Borneo: Sepilok', dates: '21.–23. Aug.', nights: 2, active: true, optional: false, hasPool: false, note: 'Orang-Utan-Station, Sonnenbären & RDC Baumwipfelpfad.' },
+      { id: 'it-kina', title: '4. Kinabatangan-Fluss', dates: '23.–25. Aug.', nights: 2, active: true, optional: false, hasPool: false, note: 'Flusslodge mit Morgen-, Abend- & Nacht-Bootssafaris.' },
+      { id: 'it-kk', title: '5. Sabah West & Kundasang', dates: '25.–29. Aug.', nights: 4, active: true, optional: false, hasPool: true, note: 'Pool-Resort Upgrade nach dem Dschungel + Kundasang & KK Nachtmärkte.' },
+      { id: 'it-beach', title: '6. Bade- & Tauchfinale', dates: '29. Aug.–05. Sept.', nights: 7, active: true, optional: false, hasPool: true, note: 'Perhentian Besar (flaches Schnorcheln + Tauchen) oder Inseln bei KK.' },
+      { id: 'it-kl-2', title: '7. Kuala Lumpur (Puffer)', dates: '05.–07. Sept.', nights: 2, active: true, optional: false, hasPool: true, note: 'Pool-Hotel & entspannte Anfahrt zum 09:30-Uhr-Flug am 07.09.' }
+    ];
+
+    // =========================================================================
+    // 2. KATALOG ALLER 38 SCHAUPLÄTZE, UNTERPUNKTE, NACHTMÄRKTE & REGEN-TIPPS
+    // =========================================================================
+    const catalogData = [
+      // --- KUALA LUMPUR & UMGEBUNG (12) ---
+      {
+        id: 'kl-klcc',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'draft',
+        badge: '✅ Im Entwurf · Hauptstation',
+        isCore: true,
+        pinType: 'core',
+        travel: '0–15 Min. (Zentrum / LRT)',
+        kids: 'Top (4 & 7 J.) · Schatten & Planschbecken',
+        budget: '€ (Park & Wassershow gratis)',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Petronas%20Panorama%20II.jpg?width=800',
+        grad: 'linear-gradient(135deg, #047857, #0f766e)',
+        icon: '🏙️',
+        pros: 'Riesiger schattiger Spielplatz & flaches Kinder-Planschbecken direkt vor den Petronas Twin Towers; abends Lake Symphony Show.',
+        cons: 'Skybridge-Tickets müssen vorab online reserviert werden.',
+        subSights: [
+          '<strong>KLCC Park & Kinder-Planschbecken:</strong> Kostenlos austoben direkt unter den Türmen.',
+          '<strong>Saloma Link Brücke:</strong> Abends bunt beleuchtete Fußgängerbrücke mit Skyline-Blick.',
+          '<strong>Merdeka Square & River of Life:</strong> Historisches Zentrum mit abendlicher Licht- & Nebelshow.',
+          '<strong>Helipad Lounge Bar (BetterBeyond-Tipp):</strong> Vor 19 Uhr (auch mit Kindern) 360°-Blick vom Hubschrauberlandeplatz.'
+        ],
+        reason: 'Perfekter, stressfreier Einstieg nach dem Nachtflug mit kurzen Wegen und viel Bewegung.'
+      },
+      {
+        id: 'kl-mkt-alor',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'market',
+        badge: '🍜 Nachtmarkt · Im Entwurf',
+        isCore: false,
+        pinType: 'market',
+        travel: '10 Min. (Bukit Bintang / Monorail)',
+        kids: 'Super abends · Satay, Hähnchen & Mango-Shakes',
+        budget: '€ (1,50–4 € pro Portion)',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jalan%20Alor%20in%20Kuala%20Lumpur%20at%20night.jpg?width=800',
+        grad: 'linear-gradient(135deg, #ea580c, #b45309)',
+        icon: '🍢',
+        pros: 'Die berühmteste Open-Air-Fressmeile Malaysias: gegrillte Hähnchenflügel, Satay-Spieße, Meeresfrüchte, Dim Sum & frische Kokosnuss.',
+        cons: 'Ab 19:30 Uhr sehr trubelig; Kinderwagen im Gedränge lieber im Hotel lassen.',
+        subSights: [
+          '<strong>Wong Ah Wah:</strong> Legendäre gegrillte Chicken Wings & Satay-Spieße.',
+          '<strong>Tipp „Tak pedas“:</strong> Immer dazusagen für milde Nudeln/Reis ohne Chili für die Kinder.',
+          '<strong>ChangKat / Bukit Bintang Nebenstraßen:</strong> Ruhigere Garküchen nur 2 Gehminuten entfernt.'
+        ],
+        reason: 'Pflichtprogramm für euch als Straßenessen-Fans direkt am ersten oder zweiten Abend.'
+      },
+      {
+        id: 'kl-mkt-petaling',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'market',
+        badge: '🍜 Nachtmarkt · Chinatown',
+        isCore: false,
+        pinType: 'market',
+        travel: '10 Min. (LRT Pasar Seni)',
+        kids: 'Gut · Bunte Gassen & Suppenküchen',
+        budget: '€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Petaling%20Street%20Kuala%20Lumpur%202019.jpg?width=800',
+        grad: 'linear-gradient(135deg, #d97706, #991b1b)',
+        icon: '🏮',
+        pros: 'Chinesisch-malaiische Garküchen, gebratene Nudeln, Curry Laksa, Muah Chee (Klebreis-Bällchen) und bunte Street-Art-Gassen.',
+        cons: 'Auf der Hauptstraße viele Souvenir-Stände – das beste Essen versteckt sich in den Seitenstraßen.',
+        subSights: [
+          '<strong>Kwai Chai Hong:</strong> Restaurierte Gasse mit interaktiven Wandbildern & Lampions.',
+          '<strong>Madras Lane Hawkers:</strong> Authentische Suppenküchen (Yong Tau Foo & Curry Laksa).',
+          '<strong>Central Market (Pasar Seni):</strong> Klimatisierte Markthalle direkt nebenan als Hitze-Pause.'
+        ],
+        reason: 'Toller Kontrast zu Jalan Alor – besonders am späten Nachmittag bis frühen Abend.'
+      },
+      {
+        id: 'kl-mkt-connaught',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'market',
+        badge: '🍜 Mega-Nachtmarkt (Mittwoch)',
+        isCore: false,
+        pinType: 'market',
+        travel: '20 Min. (MRT Taman Connaught / Grab)',
+        kids: 'Riesiges Erlebnis · Nur mittwochs ab 17:30 Uhr',
+        budget: '€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Night%20market%20in%20Kuala%20Lumpur.jpg?width=800',
+        grad: 'linear-gradient(135deg, #c2410c, #7c2d12)',
+        icon: '🥟',
+        pros: 'Über 2 km langer Nachtmarkt mit 700+ Ständen – erinnert stark an eure Lieblings-Nachtmärkte in Taiwan (Ruifeng/Raohe)!',
+        cons: 'Findet ausschließlich mittwochs statt (bei euch z. B. am 18. August möglich).',
+        subSights: [
+          '<strong>Taiwan- & Malaysia-Snacks:</strong> Knusprige Pfannkuchen (Apam Balik), Gyoza, gegrillter Tintenfisch & Bubble Tea.',
+          '<strong>Früh da sein (17:30–18:30 Uhr):</strong> Dann ist es mit 4- & 7-Jährigen noch entspannt zum Durchschlendern.'
+        ],
+        reason: 'Wenn ihr am Mittwoch, 18. Aug. noch in KL seid, ein absoluter Volltreffer für Streetfood-Liebhaber.'
+      },
+      {
+        id: 'kl-batu',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'draft',
+        badge: '✅ Im Entwurf',
+        isCore: false,
+        pinType: 'side',
+        travel: '25–30 Min. (Grab / KTM-Zug)',
+        kids: 'Super (4 & 7 J.) · Früh starten!',
+        budget: '€ (Haupttempel gratis)',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Batu%20Caves%20stairs%202022-05.jpg?width=800',
+        grad: 'linear-gradient(135deg, #eab308, #b45309)',
+        icon: '🛕',
+        pros: '42 m hohe goldene Statue, 272 bunte Stufen und riesige Kalksteinhöhle; direkt links daneben die beleuchtete Ramayana Cave.',
+        cons: 'Freche Makaken auf den Stufen (keine Tüten/Snacks sichtbar tragen!); ab 10:30 Uhr sehr heiß.',
+        subSights: [
+          '<strong>Temple Cave:</strong> Haupttreppe mit Affen & gigantischem Höhlendom.',
+          '<strong>Ramayana Cave:</strong> Bunt beleuchtete Höhle mit Figuren & Geschichten (ideal für Kinder).',
+          '<strong>Dark Cave / Vorplatz:</strong> Leckere indische Dosas & frische Kokosnüsse am Fuß der Treppe.'
+        ],
+        reason: 'Kompakter Vormittagsausflug, der ohne lange Anfahrt sofort Begeisterung weckt.'
+      },
+      {
+        id: 'kl-rain-petrosains',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'rain',
+        badge: '☔ Regen & Kids · KLCC',
+        isCore: false,
+        pinType: 'rain',
+        travel: '0–10 Min. (Direkt im Suria KLCC)',
+        kids: '10/10 Punkte für 4 & 7 J. · Komplett klimatisiert',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Suria%20KLCC%20interior.jpg?width=800',
+        grad: 'linear-gradient(135deg, #6d28d9, #4338ca)',
+        icon: '🚀',
+        pros: 'Zwei Top-Indoor-Attraktionen unter einem Dach bei den Petronas Towers: Mitmach-Wissenschaftsmuseum + Unterwassertunnel mit Haien & Rochen.',
+        cons: 'Am Wochenende & bei starkem Regen gut besucht – Tickets online buchen.',
+        subSights: [
+          '<strong>Petrosains Discovery Centre:</strong> Start mit Dark-Ride-Gondel, Dinos, Hubschrauber-Simulator & Riesenseifenblasen.',
+          '<strong>Aquaria KLCC:</strong> 90 m langer Unterwassertunnel (stimmt Kinder super aufs Schnorcheln ein!).',
+          '<strong>Suria KLCC Food Court:</strong> Riesige klimatisierte Essensauswahl direkt dazwischen.'
+        ],
+        reason: 'Eure beste Schlechtwetter- & Hitze-Versicherung in Kuala Lumpur!'
+      },
+      {
+        id: 'kl-rain-timessquare',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'rain',
+        badge: '☔ Regen & Kids · Indoor-Park',
+        isCore: false,
+        pinType: 'rain',
+        travel: '10 Min. (Monorail Imbi)',
+        kids: 'Riesen-Spaß · Fantasy Garden für 4 & 7 J.',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Berjaya%20Times%20Square%20Theme%20Park.jpg?width=800',
+        grad: 'linear-gradient(135deg, #7c3aed, #db2777)',
+        icon: '🎡',
+        pros: 'Größter Indoor-Freizeitpark Malaysias mitten in einer Mall – eigener Kinderbereich (Fantasy Garden) mit Karussells, Bimmelbahn & Spielplatz.',
+        cons: 'Sehr bunt und laut – aber bei Dauerregen ein echter Retter.',
+        subSights: [
+          '<strong>Fantasy Garden (Level 7):</strong> Fahrgeschäfte speziell für Kinder ab 3–4 Jahren.',
+          '<strong>SuperPark Malaysia (Avenue K):</strong> Alternative Indoor-Bewegungswelt mit Trampolinen & Rutschen.'
+        ],
+        reason: 'Knüpft an euren geliebten Children’s Amusement Park in Taipei an – komplett wetterunabhängig.'
+      },
+      {
+        id: 'kl-rain-illusions',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'rain',
+        badge: '☔ Regen & Kids · Bukit Bintang',
+        isCore: false,
+        pinType: 'rain',
+        travel: '5 Min. (Bukit Bintang / nahe Jalan Alor)',
+        kids: 'Sehr lustig (1–1,5 Std.) · Tolle Familienfotos',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bukit%20Bintang%20Kuala%20Lumpur%202022.jpg?width=800',
+        grad: 'linear-gradient(135deg, #4f46e5, #0284c7)',
+        icon: '🌀',
+        pros: 'Schiefe Räume, Schwebetrick-Spiegel und optische Täuschungen – perfekt für einen kurzen Regenschauer vor dem Abendessen auf der Jalan Alor.',
+        cons: 'Nach ca. 60–75 Minuten hat man alles gesehen.',
+        subSights: [
+          '<strong>Museum of Illusions (Ansa Hotel):</strong> Direkt an der Bukit Bintang Kreuzung.',
+          '<strong>Islamic Arts Museum (Alternative):</strong> Wunderschöne Kuppeln & Miniatur-Moscheen im ruhigen Parkviertel.'
+        ],
+        reason: 'Ideal zum Überbrücken eines tropischen Nachmittagsgewitters direkt neben den Nachtmärkten.'
+      },
+      {
+        id: 'kl-birdpark',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'optional',
+        badge: '💡 Spontan-Ausflug 20 Min.',
+        isCore: false,
+        pinType: 'side',
+        travel: '15–20 Min. (Grab ab Zentrum)',
+        kids: 'Sehr gut · Schattige Wege & Spielplätze',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kuala%20Lumpur%20Bird%20Park%202016%2002.jpg?width=800',
+        grad: 'linear-gradient(135deg, #16a34a, #065f46)',
+        icon: '🦜',
+        pros: 'Riesige begehbare Freiflugvoliere mit Nashornvögeln & Pfauen + direkt angrenzender Botanischer Garten.',
+        cons: 'Nachmittags schwül; Touristen-Eintritt etwas höher.',
+        subSights: [
+          '<strong>KL Bird Park:</strong> Freilaufende Pfauen & Fütterungszeiten.',
+          '<strong>Perdana Botanical Gardens:</strong> Kostenlose riesige Parkanlage mit Spielplätzen.'
+        ],
+        reason: 'Schöne Halbtags-Option, falls ihr in KL noch einen entspannten Natur-Vormittag braucht.'
+      },
+      {
+        id: 'kl-frim',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'optional',
+        badge: '💡 Spontan-Ausflug 45 Min.',
+        isCore: false,
+        pinType: 'side',
+        travel: '35–45 Min. (Grab nördlich von KL)',
+        kids: 'Super ab 4 J. · Stabiler Stahl-Skywalk',
+        budget: '€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Forest%20Skywalk%20at%20FRIM%20Kepong%201.jpg?width=800',
+        grad: 'linear-gradient(135deg, #15803d, #14532d)',
+        icon: '🌲',
+        pros: '250 m langer Baumwipfelpfad mit Blick bis zu den Petronas Towers + schattiger Dschungelbach.',
+        cons: 'Schließt bei Gewitter/Regen; Tickets vorab reservieren.',
+        subSights: [
+          '<strong>FRIM Forest Skywalk:</strong> 18–50 m hoher Stahlsteg über den Baumkronen.',
+          '<strong>Sungai Kroh Picknickplatz:</strong> Flacher Waldbach zum Füßekühlen.'
+        ],
+        reason: 'Toller grüner Vormittags-Ausflug ohne lange Überlandfahrt.'
+      },
+      {
+        id: 'kl-fireflies',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'optional',
+        badge: '💡 Ausflug 1,5 Std. (Abends)',
+        isCore: false,
+        pinType: 'side',
+        travel: '1,5 Std. (Grab / Fahrer ab KL)',
+        kids: 'Magisch · Rückkehr ca. 21:30 Uhr',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Silvered%20leaf%20monkey%20at%20Bukit%20Melawati.jpg?width=800',
+        grad: 'linear-gradient(135deg, #3730a3, #0f172a)',
+        icon: '✨',
+        pros: 'Zutrauliche Silberhaubenlanguren (mit knallorangen Babys!) am Bukit Melawati + lautlose Bootsfahrt zu tausenden Glühwürmchen.',
+        cons: 'Späte Rückkehr nach KL; Mückenspray einpacken.',
+        subSights: [
+          '<strong>Bukit Melawati (16:30 Uhr):</strong> Silberblattaffen & Leuchtturm.',
+          '<strong>Kampung Kuantan / Pasir Penambang:</strong> Glühwürmchen-Bootstour + frisches Seafood-Abendessen.'
+        ],
+        reason: 'Weggelassen am Ankunftstag wegen Jetlag – am 2. oder 3. Abend in KL aber ein tolles Tier-Erlebnis!'
+      },
+      {
+        id: 'melaka-city',
+        region: 'Kuala Lumpur & Umgebung',
+        regionKey: 'kl',
+        category: 'market',
+        badge: '🍜 Nachtmarkt & Tagesausflug (2 Std.)',
+        isCore: false,
+        pinType: 'market',
+        travel: '2 Std. südlich von KL (Expressbus / Grab)',
+        kids: 'Sehr kinderfreundlich · Bunte Rikschas & Boot',
+        budget: '€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Stadthuys%20Melaka%202022.jpg?width=800',
+        grad: 'linear-gradient(135deg, #dc2626, #c2410c)',
+        icon: '⛵',
+        pros: 'Kolonialer Red Square (Stadthuys), beleuchtete Musik-Rikschas, 45-Min.-Flussboot & der berühmte Jonker Walk Night Market (Fr–So).',
+        cons: 'Liegt 2 Std. südlich von KL (entgegengesetzt zu den Highlands).',
+        subSights: [
+          '<strong>Jonker Walk Night Market (Fr–So):</strong> Chicken Rice Balls, Satay Celup, Kokos-Eis & Waffeln.',
+          '<strong>Melaka River Cruise:</strong> Entsperrte Bootsfahrt vorbei an bemalten Häusern.',
+          '<strong>Stadthuys & St. Paul’s Hill:</strong> Kurzer Spaziergang mit Blick aufs Meer.'
+        ],
+        reason: 'Erinnert an Fort Galle in Sri Lanka – ideal als Tagesausflug oder 1 Übernachtung am Wochenende.'
+      },
+
+      // --- HIGHLANDS & WESTKÜSTE (8) ---
+      {
+        id: 'ch-boh',
+        region: 'Highlands & Westküste',
+        regionKey: 'highlands',
+        category: 'draft',
+        badge: '✅ Im Entwurf · Hauptstation',
+        isCore: true,
+        pinType: 'core',
+        travel: '3,5–4 Std. ab KL (Bus / Mietwagen / Fahrer)',
+        kids: 'Top · Angenehme 20–24 °C Bergluft',
+        budget: '€ (Plantagen gratis)',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Boh%20Tea%20Plantation%2C%20Cameron%20Highlands%2002.jpg?width=800',
+        grad: 'linear-gradient(135deg, #65a30d, #065f46)',
+        icon: '🍃',
+        pros: 'Endlose grüne Teehügel (BOH & Bharat Tea), spektakuläres Aussichts-Café & kurze Fabrikführung bei angenehmen Temperaturen.',
+        cons: 'Blog-Tipp (BetterBeyond): Unbedingt vormittags starten, da nachmittags oft Nebel/Schauer aufziehen.',
+        subSights: [
+          '<strong>BOH Sungai Palas Tea Centre:</strong> Gläsernes Café über den Teeterrassen + Fabrikrundgang.',
+          '<strong>Cameron Valley / Bharat Tea:</strong> Noch leichter zugänglich mit Spazierwegen direkt durch die Teesträucher.',
+          '<strong>Mossy Forest & Erdbeerfarmen:</strong> Kurzer Holzsteg durch den Märchenwald + Erdbeeren selbst pflücken.'
+        ],
+        reason: 'Kernroute: Herrliche Abkühlung nach der Tropenhitze und wunderschöne Landschaft.'
+      },
+      {
+        id: 'ch-mkt-goldenhills',
+        region: 'Highlands & Westküste',
+        regionKey: 'highlands',
+        category: 'market',
+        badge: '🍜 Nachtmarkt · Highlands (Fr–Sa)',
+        isCore: false,
+        pinType: 'market',
+        travel: '10 Min. (zwischen Tanah Rata & Brinchang)',
+        kids: 'Super · Dampfende Suppen & Erdbeer-Waffeln',
+        budget: '€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cameron%20Highlands%20night%20market.jpg?width=800',
+        grad: 'linear-gradient(135deg, #d97706, #047857)',
+        icon: '🌽',
+        pros: 'Bei kühlen 18 °C abends über den Pasar Malam schlendern: gegrillter Süßmais, dampfende Nudel-Suppen, Satay & frische Erdbeeren.',
+        cons: 'Regulär Freitag & Samstag abends (in den malaysischen Schulferien oft täglich).',
+        subSights: [
+          '<strong>Golden Hills Pasar Malam:</strong> Über 100 Stände mit heißen Snacks & lokalen Spezialitäten.',
+          '<strong>Kea Farm Tagesmarkt:</strong> Täglich tagsüber geöffnet für frisches Obst, Mais & Erdbeeren.'
+        ],
+        reason: 'Macht die Abende in den Highlands kulinarisch zum Highlight für die ganze Familie.'
+      },
+      {
+        id: 'ch-mossy',
+        region: 'Highlands & Westküste',
+        regionKey: 'highlands',
+        category: 'draft',
+        badge: '✅ Im Entwurf',
+        isCore: false,
+        pinType: 'side',
+        travel: '25–40 Min. ab Tanah Rata (Half-Day Tour)',
+        kids: 'Super (4 & 7 J.) · Kurzer Holzsteg',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mossy%20Forest%2C%20Cameron%20Highlands%2001.jpg?width=800',
+        grad: 'linear-gradient(135deg, #0f766e, #064e3b)',
+        icon: '🌫️',
+        pros: 'Märchenhafter moosbewachsener Nebelwald mit fleischfressenden Kannenpflanzen über einen kurzen, sicheren Holzsteg.',
+        cons: 'Oben auf 2.000 m oft windig/kühl – dünne Regenjacke einpacken.',
+        subSights: [
+          '<strong>Mossy Forest Boardwalk:</strong> Ca. 30–45 Min. gemütlicher Rundweg.',
+          '<strong>Raju’s Hill / Big Red Strawberry Farm:</strong> Erdbeer-Waffeln & Eis direkt auf dem Rückweg.'
+        ],
+        reason: 'Kernroute: Kurze Gehzeit, abwechslungsreich und Erdbeeren als Belohnung.'
+      },
+      {
+        id: 'ipoh-caves',
+        region: 'Highlands & Westküste',
+        regionKey: 'highlands',
+        category: 'optional',
+        badge: '💡 Spontan-Stopp 1,5 Std.',
+        isCore: false,
+        pinType: 'side',
+        travel: '1,5 Std. westlich unterhalb der Highlands',
+        kids: 'Gut · Versteckter Seegarten mit Schildkröten',
+        budget: '€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kek%20Lok%20Tong%20Cave%20Temple%20Ipoh.jpg?width=800',
+        grad: 'linear-gradient(135deg, #57534e, #1e293b)',
+        icon: '⛩️',
+        pros: 'Beeindruckende Höhlentempel (Kek Lok Tong, Sam Poh Tong, Ling Sen Tong) in steilen Kalksteinfelsen + Street Art in der Altstadt.',
+        cons: 'Mittags deutlich wärmer als oben in den Highlands.',
+        subSights: [
+          '<strong>Kek Lok Tong & Tasik Cermin:</strong> Riesige Tropfsteinhöhle mit verstecktem Seegarten dahinter.',
+          '<strong>Concubine Lane & Street Art:</strong> Bunte Altstadtgasse mit Eis & dim sum.',
+          '<strong>Tong Sui Kai („Dessert Street“):</strong> Abendliche Garküchen-Straße in Ipoh.'
+        ],
+        reason: 'Liegt direkt auf dem Weg von den Highlands Richtung Penang oder zurück nach KL.'
+      },
+      {
+        id: 'ipoh-tambun',
+        region: 'Highlands & Westküste',
+        regionKey: 'highlands',
+        category: 'optional',
+        badge: '💡 Pool-Option 1,5 Std.',
+        isCore: false,
+        pinType: 'side',
+        travel: '1,5 Std. (bei Ipoh)',
+        kids: 'Riesen-Highlight für 4 & 7 J.',
+        budget: '€€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gunung%20Lang%20Recreational%20Park%20Ipoh.jpg?width=800',
+        grad: 'linear-gradient(135deg, #0891b2, #1d4ed8)',
+        icon: '💦',
+        pros: 'Wellenbad, Kinder-Wasserspielplatz, Streichelzoo & warme Thermalbecken vor steilen Kalksteinfelsen.',
+        cons: 'Ganztages-Eintritt etwas teurer; am Wochenende voll.',
+        subSights: [
+          '<strong>Water Park & Kids Explorabay:</strong> Flache Rutschen & Wasserspielplatz.',
+          '<strong>Hot Springs & Night Park:</strong> Abends beleuchtete Thermalbecken.'
+        ],
+        reason: 'Perfekter Bade- & Pool-Ausgleich, falls den Kindern in den kühlen Highlands das Wasser fehlt.'
+      },
+      {
+        id: 'penang-georgetown',
+        region: 'Highlands & Westküste',
+        regionKey: 'highlands',
+        category: 'optional',
+        badge: '💡 Weggelassene Top-Alternative',
+        isCore: false,
+        pinType: 'side',
+        travel: '3 Std. ab Highlands (oder 1 Std. Flug ab KL)',
+        kids: 'Super · Street-Art-Jagd & Standseilbahn',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kids%20on%20Bicycle%20mural%20in%20George%20Town%2C%20Penang.jpg?width=800',
+        grad: 'linear-gradient(135deg, #e11d48, #b45309)',
+        icon: '🎨',
+        pros: 'Berühmte Wandbilder zum Suchen, Pfahlbauten am Meer (Clan Jetties) & steile Standseilbahn auf den Penang Hill.',
+        cons: 'Benötigt 2 zusätzliche Nächte, die sonst bei Borneo oder am Strand fehlen.',
+        subSights: [
+          '<strong>Street Art Schnitzeljagd (Armenian Street):</strong> Kinder lieben es, die echten Fahrräder & Schaukeln in den Wandbildern zu suchen.',
+          '<strong>Penang Hill & The Habitat:</strong> Standseilbahn + Baumwipfelpfad mit Affen.',
+          '<strong>Clan Jetties (Chew Jetty):</strong> Historische Holzdörfer auf Stelzen im Meer.'
+        ],
+        reason: 'Bewusst weggelassen für ein ruhigeres Tempo – aber eure Top-Option für mehr Stadt, Kultur & Essen.'
+      },
+      {
+        id: 'penang-mkt-chulia',
+        region: 'Highlands & Westküste',
+        regionKey: 'highlands',
+        category: 'market',
+        badge: '🍜 Nachtmarkt · Penang (Streetfood-Olymp)',
+        isCore: false,
+        pinType: 'market',
+        travel: 'In George Town (fußläufig in der Altstadt)',
+        kids: 'Legendär · Lok Lok Spieße & Pfannkuchen',
+        budget: '€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Char%20kway%20teow%20Penang.jpg?width=800',
+        grad: 'linear-gradient(135deg, #b91c1c, #d97706)',
+        icon: '🥢',
+        pros: 'Penang gilt als die Streetfood-Hauptstadt Asiens: Char Kway Teow aus dem Wok, Wan Tan Mee, Lok Lok Spieße & frische Säfte.',
+        cons: 'Nur relevant, wenn ihr Penang als Zwischenstopp aktiviert.',
+        subSights: [
+          '<strong>Chulia Street Night Hawkers:</strong> Lebendige Garküchen ab 18:00 Uhr.',
+          '<strong>Kimberley Street Food Night Market:</strong> Berühmt für Ente, Suppen & süße Desserts.',
+          '<strong>Red Garden Food Paradise:</strong> Überdachtes Hawker-Center mit Live-Musik (auch bei Regen super!).'
+        ],
+        reason: 'Falls ihr Penang wählt, sind diese beiden Straßen abends euer kulinarisches Wohnzimmer.'
+      },
+      {
+        id: 'taman-negara',
+        region: 'Highlands & Westküste',
+        regionKey: 'highlands',
+        category: 'optional',
+        badge: '💡 Weggelassene Alternative',
+        isCore: false,
+        pinType: 'side',
+        travel: '3,5–4 Std. ab KL / Highlands + Langboot',
+        kids: 'Mittel · Lange Anreise',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Taman%20Negara%20Canopy%20Walk.jpg?width=800',
+        grad: 'linear-gradient(135deg, #15803d, #0f766e)',
+        icon: '🌳',
+        pros: 'Uralter Tieflandregenwald mit langer Hängebrücke in 40 m Höhe und Langboot-Fahrten.',
+        cons: 'Deutlich weniger Wildtiere als in Borneo; lange Transferzeit.',
+        subSights: [
+          '<strong>Canopy Walkway & Bukit Teresek:</strong> Hängebrücke & Aussichtspunkt.',
+          '<strong>Lata Berkoh Bootstour:</strong> Flussfahrt durch Stromschnellen.'
+        ],
+        reason: 'Weggelassen, weil ihr nach Borneo fliegt und dort viel mehr wilde Tiere seht.'
+      },
+
+      // --- BORNEO: ORANG-UTANS & REGENWALD (7) ---
+      {
+        id: 'sabah-sepilok',
+        region: 'Borneo: Orang-Utans & Dschungel',
+        regionKey: 'borneo-east',
+        category: 'draft',
+        badge: '✅ Im Entwurf · Herzstück',
+        isCore: true,
+        pinType: 'core',
+        travel: '2,5 Std. Flug KL → Sandakan + 25 Min. Taxi',
+        kids: 'Absolutes Highlight · Flache Holzstege',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sepilok%20Orangutan%20Rehabilitation%20Centre%2003.jpg?width=800',
+        grad: 'linear-gradient(135deg, #ea580c, #9a3412)',
+        icon: '🦧',
+        pros: 'Fütterungsplattform im Regenwald (10 & 15 Uhr) + verglaste Kinderstube (Outdoor Nursery) mit turnenden Orang-Utan-Babys.',
+        cons: 'Feste Fütterungszeiten; Kameragebühr für große Kameras.',
+        subSights: [
+          '<strong>Outdoor Nursery (Kinderstube):</strong> Jungtiere turnen an Seilen – für 4- & 7-Jährige faszinierend.',
+          '<strong>Feeding Platform (10:00 & 15:00 Uhr):</strong> Halbwilde Orang-Utans kommen aus den Baumkronen.',
+          '<strong>Bornean Sun Bear Centre (gegenüber):</strong> Kleinste Bärenart der Welt direkt auf der anderen Straßenseite.'
+        ],
+        reason: 'Kernroute: Euer Hauptwunsch – komplett barrierefrei über Holzstege und unvergesslich.'
+      },
+      {
+        id: 'sabah-sunbear',
+        region: 'Borneo: Orang-Utans & Dschungel',
+        regionKey: 'borneo-east',
+        category: 'draft',
+        badge: '✅ Im Entwurf',
+        isCore: false,
+        pinType: 'side',
+        travel: '2 Min. Fußweg (direkt gegenüber von Sepilok)',
+        kids: 'Super · Hochstege durch die Baumkronen',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bornean%20Sun%20Bear%20Conservation%20Centre%202016.jpg?width=800',
+        grad: 'linear-gradient(135deg, #b45309, #44403c)',
+        icon: '🐻',
+        pros: 'Malaienbären (Sonnenbären) mit ihrer typischen gelben Brustzeichnung beim Klettern & Nesterbauen beobachten.',
+        cons: 'Mittags dösen sie oft hoch oben in den Ästen – vormittags am aktivsten.',
+        subSights: [
+          '<strong>Observation Platforms:</strong> Holzstege auf Baumkronenhöhe mit Ferngläsern der Ranger.'
+        ],
+        reason: 'Kernroute: Perfekte Ergänzung zwischen der 10-Uhr- und 15-Uhr-Fütterung in Sepilok.'
+      },
+      {
+        id: 'sabah-rdc',
+        region: 'Borneo: Orang-Utans & Dschungel',
+        regionKey: 'borneo-east',
+        category: 'draft',
+        badge: '✅ Im Entwurf',
+        isCore: false,
+        pinType: 'side',
+        travel: '5 Min. (Grab / Taxi ab Sepilok)',
+        kids: 'Top · Stabiler Stahl-Skywalk + Gleithörnchen!',
+        budget: '€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rainforest%20Discovery%20Centre%20Canopy%20Walkway.jpg?width=800',
+        grad: 'linear-gradient(135deg, #047857, #064e3b)',
+        icon: '🌉',
+        pros: 'Breiter, sicherer Baumwipfelpfad in 28 m Höhe; bei Dämmerungs-Touren segeln Riesengleithörnchen über die Köpfe!',
+        cons: 'Nachttour 1–2 Tage vorher am Schalter reservieren.',
+        subSights: [
+          '<strong>Canopy Walkway & Aussichtstürme:</strong> Nashornvögel & wilde Orang-Utans in den Baumkronen.',
+          '<strong>Night Walk (18:00–20:00 Uhr):</strong> Riesengleithörnchen, Koboldmakis & schlafende Vögel.'
+        ],
+        reason: 'Kernroute: Knüpft direkt an eure Hängebrücken- und Nachttour-Erlebnisse in Costa Rica an.'
+      },
+      {
+        id: 'sabah-kinabatangan',
+        region: 'Borneo: Orang-Utans & Dschungel',
+        regionKey: 'borneo-east',
+        category: 'draft',
+        badge: '✅ Im Entwurf · Herzstück',
+        isCore: true,
+        pinType: 'core',
+        travel: '1,5–2 Std. Van-Transfer ab Sepilok (Sukau / Bilit)',
+        kids: 'Perfekt für Kinder · Tiere direkt vom Boot!',
+        budget: '€€ (Lodge-Pakete inkl. Essen & Boot)',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kinabatangan%20River%20Sabah.jpg?width=800',
+        grad: 'linear-gradient(135deg, #0f766e, #065f46)',
+        icon: '🚤',
+        pros: 'Wilde Orang-Utans, Nasenaffen, Makaken, Nashornvögel, Krokodile & mit Glück Zwergelefanten bequem vom Flussboot aus.',
+        cons: 'Einfache Lodges ohne Pool; frühes Aufstehen für die 06:00-Uhr-Bootstour.',
+        subSights: [
+          '<strong>Sunrise & Sunset River Cruise:</strong> Die aktivsten Stunden für Nasenaffen & wilde Orang-Utans.',
+          '<strong>Night Cruise:</strong> Krokodil-Augen im Scheinwerferlicht & schlafende Eisvögel auf den Ästen.'
+        ],
+        reason: 'Kernroute: Kein schweißtreibendes Trekking nötig – danach folgt bewusst euer Pool-Upgrade!'
+      },
+      {
+        id: 'sabah-labuk',
+        region: 'Borneo: Orang-Utans & Dschungel',
+        regionKey: 'borneo-east',
+        category: 'optional',
+        badge: '💡 Spontan-Ausflug 45 Min.',
+        isCore: false,
+        pinType: 'side',
+        travel: '45 Min. ab Sepilok',
+        kids: 'Sehr einfach · Holzplattformen',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Proboscis%20monkey%20(Nasalis%20larvatus)%20male%20head%20and%20shoulders.jpg?width=800',
+        grad: 'linear-gradient(135deg, #d97706, #9a3412)',
+        icon: '🐒',
+        pros: 'Garantierte Nahaufnahmen von Nasenaffen & Silberblattaffen auf Holzstegen.',
+        cons: 'Liegt inmitten von Palmölplantagen; Zufütterung.',
+        subSights: [
+          '<strong>Platform A & B:</strong> Fütterung der Nasenaffen-Gruppen.'
+        ],
+        reason: 'Backup-Option: Am Kinabatangan seht ihr Nasenaffen komplett wild – Labuk Bay nur bei Bedarf.'
+      },
+      {
+        id: 'sabah-gomantong',
+        region: 'Borneo: Orang-Utans & Dschungel',
+        regionKey: 'borneo-east',
+        category: 'optional',
+        badge: '💡 Spontan-Stopp 30 Min.',
+        isCore: false,
+        pinType: 'side',
+        travel: '30 Min. (direkt auf dem Transfer Sepilok ↔ Fluss)',
+        kids: 'Abenteuerlich · Starker Geruch innen',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gomantong%20Cave%202016.jpg?width=800',
+        grad: 'linear-gradient(135deg, #475569, #1e293b)',
+        icon: '🦇',
+        pros: 'Gegen 17:30 Uhr schießen Millionen Fledermäuse als riesige Wolke aus dem Höhlendach; oft wilde Orang-Utans vor der Höhle.',
+        cons: 'Innen riecht es streng nach Guano und auf den Geländern krabbeln Käfer.',
+        subSights: [
+          '<strong>Bat Exodus (ca. 17:30 Uhr):</strong> Spektakulärer Ausflug der Fledermäuse außen vor dem Höhleneingang.'
+        ],
+        reason: 'Spontaner Zwischenstopp auf dem Rückweg vom Kinabatangan.'
+      },
+      {
+        id: 'sabah-danum',
+        region: 'Borneo: Orang-Utans & Dschungel',
+        regionKey: 'borneo-east',
+        category: 'optional',
+        badge: '💡 Weggelassene Premium-Option',
+        isCore: false,
+        pinType: 'side',
+        travel: '3,5–4 Std. ab Lahad Datu (2 Std. Schotterpiste)',
+        kids: 'Eher für ältere Kinder · Lange Wanderungen',
+        budget: '€€€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Danum%20Valley%20Canopy%20Walkway.jpg?width=800',
+        grad: 'linear-gradient(135deg, #065f46, #0f172a)',
+        icon: '🌿',
+        pros: 'Unberührter Primärregenwald mit höchster Wildtierdichte Borneos.',
+        cons: 'Extrem teuer (oft 500+ €/Nacht für 4 Pers.) & holprige 2h-Anfahrt.',
+        subSights: [
+          '<strong>Borneo Rainforest Lodge:</strong> Geführte Urwald-Wanderungen.'
+        ],
+        reason: 'Bewusst weggelassen wegen Budget & langer Schotterpiste.'
+      },
+
+      // --- BORNEO: WESTKÜSTE & BERGE (7) ---
+      {
+        id: 'sabah-kk-resort',
+        region: 'Borneo: Berge & Westküste',
+        regionKey: 'borneo-west',
+        category: 'draft',
+        badge: '✅ Im Entwurf · Pool-Puffer',
+        isCore: true,
+        pinType: 'beach',
+        travel: '45 Min. Flug Sandakan → KK + 15 Min. Transfer',
+        kids: 'Perfekt · Großer Pool + Strand-Sonnenuntergang',
+        budget: '€€€ (Gezieltes Komfort-Upgrade)',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tanjung%20Aru%20Beach%20sunset.jpg?width=800',
+        grad: 'linear-gradient(135deg, #0284c7, #1d4ed8)',
+        icon: '🏊',
+        pros: 'Große Poollandschaft zum Erholen nach den einfachen Dschungellodges; abends berühmter Sonnenuntergang am Tanjung Aru.',
+        cons: 'Stadtrand-Strand von KK selbst nicht zum Schnorcheln geeignet (dafür nimmt man das Boot zu den Inseln).',
+        subSights: [
+          '<strong>Tanjung Aru Beach Sunset:</strong> Legendärer Sonnenuntergang mit Streetfood-Ständen direkt am Strand.',
+          '<strong>Gaya Street Sunday Market (sonntags):</strong> Bunter Straßenmarkt mitten in Kota Kinabalu.',
+          '<strong>Signal Hill Observatory:</strong> Kurzer Aussichtspunkt über die Stadt und die vorgelagerten Inseln.'
+        ],
+        reason: 'Kernroute: Genau euer 5–7-Tage-Pool-Rhythmus nach dem Dschungel!'
+      },
+      {
+        id: 'sabah-mkt-kkwaterfront',
+        region: 'Borneo: Berge & Westküste',
+        regionKey: 'borneo-west',
+        category: 'market',
+        badge: '🍜 Nachtmarkt · KK Waterfront Seafood',
+        isCore: false,
+        pinType: 'market',
+        travel: '5 Min. (Zentrum Kota Kinabalu / am Meer)',
+        kids: 'Super · Fangfrischer Fisch & Garnelen vom Grill',
+        budget: '€–€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kota%20Kinabalu%20night%20market%20seafood.jpg?width=800',
+        grad: 'linear-gradient(135deg, #ea580c, #0369a1)',
+        icon: '🦐',
+        pros: 'Direkt am Wasser suchen euch die Kinder an den Eis-Auslagen fangfrischen Fisch, Riesengarnelen, Krabben oder Hähnchenflügel aus, die sofort gegrillt werden.',
+        cons: 'Sehr lebendig und rauchig vom Holzkohlegrill – genau das macht den Charme aus!',
+        subSights: [
+          '<strong>Filipino Market / Night Food Market:</strong> Holzkohlegrill-Stände + tropische Früchte (Mangos, Durian, Rambutan).',
+          '<strong>Todak Waterfront Hawker Centre:</strong> Direkt daneben mit überdachten Tischen am Hafen.'
+        ],
+        reason: 'Erinnert an euer Fisch-Essen in Trincomalee (Sri Lanka) – ein echtes Abend-Highlight in KK!'
+      },
+      {
+        id: 'sabah-mkt-apiapi',
+        region: 'Borneo: Berge & Westküste',
+        regionKey: 'borneo-west',
+        category: 'market',
+        badge: '🍜 Nachtmarkt · Api Api Gaya Street (Fr–Sa)',
+        isCore: false,
+        pinType: 'market',
+        travel: 'Zentrum Kota Kinabalu (Gaya Street)',
+        kids: 'Sehr entspannt · Gesperrte Fußgängerzone',
+        budget: '€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gaya%20Street%20Kota%20Kinabalu.jpg?width=800',
+        grad: 'linear-gradient(135deg, #d97706, #047857)',
+        icon: '🍢',
+        pros: 'Freitag- & Samstagabend wird die komplette Gaya Street zur gemütlichen Streetfood-Meile mit Satay, Laksa, Pfannkuchen & Live-Musik.',
+        cons: 'Nur freitags & samstags abends (bei euch z. B. am 27./28. August!).',
+        subSights: [
+          '<strong>Api Api Night Food Market:</strong> Bunte Stände, Mango-Shakes, gegrillte Spieße & Kunsthandwerk.',
+          '<strong>Yee Fung Laksa (tagsüber):</strong> Legendäre Suppenküche direkt an der Gaya Street.'
+        ],
+        reason: 'Super aufgeräumt und entspannt zum Schlendern mit 4- & 7-Jährigen.'
+      },
+      {
+        id: 'sabah-kundasang',
+        region: 'Borneo: Berge & Westküste',
+        regionKey: 'borneo-west',
+        category: 'optional',
+        badge: '💡 Tagesausflug 2 Std.',
+        isCore: false,
+        pinType: 'side',
+        travel: '2 Std. ab Kota Kinabalu (Mietwagen / Fahrer)',
+        kids: 'Riesen-Hit · Kälber füttern & 20 °C Bergluft',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Kinabalu%20from%20Kundasang.jpg?width=800',
+        grad: 'linear-gradient(135deg, #0284c7, #3730a3)',
+        icon: '🏔️',
+        pros: 'Freier Blick auf den 4.095 m hohen Mount Kinabalu, Kälber mit Milchflaschen füttern & frisches Gelato auf der Desa Dairy Farm.',
+        cons: 'Früh losfahren (07:30 Uhr), da der Gipfel ab Mittag oft in Wolken liegt.',
+        subSights: [
+          '<strong>Desa Cattle Dairy Farm:</strong> Kälber & Ziegen füttern vor Alpen-Kulisse.',
+          '<strong>Sosodikon Hill:</strong> 15-Min.-Spaziergang zu einem tollen Panorama-Hügel.'
+        ],
+        reason: 'Toller Tagesausflug ab Kota Kinabalu für Bergpanorama & Abkühlung.'
+      },
+      {
+        id: 'sabah-poring',
+        region: 'Borneo: Berge & Westküste',
+        regionKey: 'borneo-west',
+        category: 'optional',
+        badge: '💡 Tagesausflug 2,5 Std.',
+        isCore: false,
+        pinType: 'side',
+        travel: '2,5 Std. ab KK (40 Min. hinter Kundasang)',
+        kids: 'Gut · Hängebrücken + warme Badebecken',
+        budget: '€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Poring%20Canopy%20Walkway.jpg?width=800',
+        grad: 'linear-gradient(135deg, #059669, #0f766e)',
+        icon: '♨️',
+        pros: 'Schmale Hängebrücken hoch im Urwald, Schmetterlingsgarten, Wasserfall & warme Schwefel-Becken.',
+        cons: 'Canopy Walkway ist relativ schmal (4-Jährige an die Hand nehmen).',
+        subSights: [
+          '<strong>Poring Canopy Walkway:</strong> 41 m hohe Hängebrücken im Regenwald.',
+          '<strong>Hot Springs & Kipungit Wasserfall:</strong> Abkühlung & Thermalbecken.'
+        ],
+        reason: 'Ideal kombinierbar mit Kundasang als ganzer Berg- & Naturtag.'
+      },
+      {
+        id: 'sabah-marimari',
+        region: 'Borneo: Berge & Westküste',
+        regionKey: 'borneo-west',
+        category: 'optional',
+        badge: '💡 Spontan-Ausflug 30 Min.',
+        isCore: false,
+        pinType: 'side',
+        travel: '30 Min. (Grab / Transfer ab Kota Kinabalu)',
+        kids: 'Sehr kurzweilig · Mitmach-Stationen für Kids',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mari%20Mari%20Cultural%20Village%20Sabah.jpg?width=800',
+        grad: 'linear-gradient(135deg, #d97706, #9a3412)',
+        icon: '🏹',
+        pros: 'Über eine Hängebrücke ins Dschungeldorf, Blasrohrschießen testen, Bambus-Snacks probieren & Tanzshow.',
+        cons: 'Nur im Rahmen geführter Touren (10:00 oder 14:00 Uhr) besuchbar.',
+        subSights: [
+          '<strong>5 traditionelle Stammeshäuser:</strong> Mitmachen, Probieren & Blasrohr-Test.'
+        ],
+        reason: 'Super 3,5-Stunden-Programm nahe KK, falls mal ein Vormittag bewölkt ist.'
+      },
+      {
+        id: 'sabah-kudat',
+        region: 'Borneo: Berge & Westküste',
+        regionKey: 'borneo-west',
+        category: 'optional',
+        badge: '💡 Spontan-Ausflug 3 Std.',
+        isCore: false,
+        pinType: 'side',
+        travel: '3 Std. nördlich von KK (Mietwagen)',
+        kids: 'Schöne Strände · Eher mit 1 Übernachtung',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tip%20of%20Borneo%20Kudat%20Sabah.jpg?width=800',
+        grad: 'linear-gradient(135deg, #0891b2, #1e3a8a)',
+        icon: '🧭',
+        pros: 'Spektakuläre Nordspitze Borneos, wo Südchinesisches Meer und Sulusee aufeinandertreffen, plus einsame weiße Buchten.',
+        cons: '6 Std. Hin- und Rückfahrt sind als reiner Tagesausflug für die Kids zu lang.',
+        subSights: [
+          '<strong>Tanjung Simpang Mengayau:</strong> Das geografische Nordkap Borneos.',
+          '<strong>Kalampunian Beach:</strong> Langer, flacher Sandstrand direkt daneben.'
+        ],
+        reason: 'Nur einplanen, falls ihr in Sabah einen Mietwagen nehmt und 1 Nacht dort schlaft.'
+      },
+
+      // --- BADEN, SCHNORCHELN & TAUCHEN AM ENDE (4) ---
+      {
+        id: 'beach-perhentian',
+        region: 'Baden, Schnorcheln & Tauchen',
+        regionKey: 'beach',
+        category: 'draft',
+        badge: '✅ Im Entwurf · Favorit',
+        isCore: true,
+        pinType: 'beach',
+        travel: 'Flug KK → KL → Kota Bharu + 30 Min. Schnellboot',
+        kids: 'Perfekt (4 & 7 J.) · Ruhig, flach & ohne Strömung',
+        budget: '€€€ (Pool-Resort früh buchen)',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Perhentian%20Besar%20beach%20Malaysia.jpg?width=800',
+        grad: 'linear-gradient(135deg, #06b6d4, #0f766e)',
+        icon: '🐠',
+        pros: 'Glasklares, badewannenwarmes Wasser im Aug./Sept.; Clownfische & Schildkröten im hüfttiefen Wasser direkt ab Strand, während ein Elternteil vormittags 2 Tauchgänge macht.',
+        cons: 'Zusätzlicher Inlandsflug nötig; nur wenige Resorts haben einen Pool (z. B. Perhentian Island Resort).',
+        subSights: [
+          '<strong>Teluk Pauh / Tuna Bay (Perhentian Besar):</strong> Flacher Einstieg ohne Strömung für 4- & 7-Jährige.',
+          '<strong>Tauchbasen vor Ort (z. B. Universal Diver / Tuna Bay):</strong> 2-Tank-Tauchgänge am Vormittag (mittags zurück bei der Familie).',
+          '<strong>Wassertaxi nach Perhentian Kecil (10 Min.):</strong> Abstecher zur Coral Bay zum Sonnenuntergang.'
+        ],
+        reason: 'Kernroute: Bester Ort in ganz Malaysia für euren Tauch-/Schnorchel-Split mit Kindern.'
+      },
+      {
+        id: 'beach-tarp',
+        region: 'Baden, Schnorcheln & Tauchen',
+        regionKey: 'beach',
+        category: 'draft',
+        badge: '✅ Im Entwurf · Borneo-Option',
+        isCore: false,
+        pinType: 'beach',
+        travel: '15–20 Min. Schnellboot ab Kota Kinabalu',
+        kids: 'Super · Flache Badebuchten + Resort-Pool abends',
+        budget: '€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sapi%20Island%20Sabah.jpg?width=800',
+        grad: 'linear-gradient(135deg, #14b8a6, #047857)',
+        icon: '🏝️',
+        pros: 'Geschützte Sandbuchten auf Sapi & Manukan mit bunten Fischen direkt am Ufer + Tauchboote direkt nebenan.',
+        cons: 'Sichtweite unter Wasser etwas geringer als auf den Perhentians; tagsüber Ausflugsboote.',
+        subSights: [
+          '<strong>Pulau Sapi & Pulau Manukan:</strong> Flache Schnorchelbuchten mit Rettungsschwimmern & Picknicktischen.',
+          '<strong>Gaya Island Resorts:</strong> Schöne Dschungel-Strandresorts mit Pool.'
+        ],
+        reason: 'Ermöglicht euch, den gesamten Bade- & Tauchblock bequem auf Borneo zu lassen (ohne Ostküsten-Flug).'
+      },
+      {
+        id: 'beach-redang',
+        region: 'Baden, Schnorcheln & Tauchen',
+        regionKey: 'beach',
+        category: 'optional',
+        badge: '💡 Weggelassene Alternative',
+        isCore: false,
+        pinType: 'beach',
+        travel: 'Flug nach Kuala Terengganu + 45 Min. Fähre',
+        kids: 'Gut · Größere Strandresorts mit Pool',
+        budget: '€€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pulau%20Redang%20beach.jpg?width=800',
+        grad: 'linear-gradient(135deg, #0ea5e9, #0e7490)',
+        icon: '🏖️',
+        pros: 'Puderzuckerstrand, größere Resorts mit Pool & Schildkröten-Spots.',
+        cons: 'Meist Vollpensions-Pakete (weniger Garküchen/Abwechslung) & Schnorcheln oft per Boot statt direkt vom Strand.',
+        subSights: [
+          '<strong>Long Beach (Pasir Panjang):</strong> Breiter weißer Strand & Marine Park.'
+        ],
+        reason: 'Weggelassen, weil Perhentian Besar flexibler für Familien und flaches Strandschnorcheln ist.'
+      },
+      {
+        id: 'beach-semporna',
+        region: 'Baden, Schnorcheln & Tauchen',
+        regionKey: 'beach',
+        category: 'optional',
+        badge: '💡 Weggelassene Tauch-Alternative',
+        isCore: false,
+        pinType: 'beach',
+        travel: '50 Min. Flug nach Tawau + 1 Std. Van + 45 Min. Boot',
+        kids: 'Eingeschränkt · Stelzenhütten statt Sandstrand',
+        budget: '€€€€',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mabul%20Island%20Sabah%20Malaysia.jpg?width=800',
+        grad: 'linear-gradient(135deg, #2563eb, #1e1b4b)',
+        icon: '🤿',
+        pros: 'Legendäre Tauchplätze (Sipadan/Mabul) mit Dutzenden Schildkröten, Riffhaien & Barrakudas.',
+        cons: 'Man wohnt meist auf Holzstegen über dem Wasser – kaum flacher Sandstrand oder Pool zum freien Spielen für 4- & 7-Jährige.',
+        subSights: [
+          '<strong>Mabul & Kapalai:</strong> Weltklasse-Makro- & Schildkrötentauchen.'
+        ],
+        reason: 'Bewusst weggelassen: Für reine Taucher ein Traum, aber mit kleinen Kindern weniger entspannt als Perhentian Besar.'
+      }
+    ];
+
+    // =========================================================================
+    // 3. KARTEN-PINS & ÜBERLAPPUNGSFREIE LABEL-POSITIONEN (38 PINS, 1280x720)
+    // =========================================================================
+    const mapPins = [
+      // WEST-MALAYSIA LINKS (10 sauber gestaffelte Labels links der Küste)
+      { id: 'p-penang', catId: 'penang-georgetown', x: 244, y: 178, lx: 204, ly: 68, align: 'left', label: 'George Town (Penang)', isCore: false, type: 'side' },
+      { id: 'p-chulia', catId: 'penang-mkt-chulia', x: 248, y: 186, lx: 204, ly: 112, align: 'left', label: '🍜 Chulia & Kimberley Mkt', isCore: false, type: 'market' },
+      { id: 'p-tambun', catId: 'ipoh-tambun', x: 294, y: 246, lx: 204, ly: 158, align: 'left', label: 'Lost World Wasserpark', isCore: false, type: 'side' },
+      { id: 'p-ipoh', catId: 'ipoh-caves', x: 284, y: 266, lx: 204, ly: 204, align: 'left', label: 'Ipoh Höhlentempel', isCore: false, type: 'side' },
+      { id: 'p-fireflies', catId: 'kl-fireflies', x: 282, y: 386, lx: 204, ly: 256, align: 'left', label: 'Kuala Selangor (1,5h)', isCore: false, type: 'side' },
+      { id: 'p-frim', catId: 'kl-frim', x: 320, y: 382, lx: 204, ly: 302, align: 'left', label: 'FRIM Skywalk (45m)', isCore: false, type: 'side' },
+      { id: 'p-petrosains', catId: 'kl-rain-petrosains', x: 332, y: 404, lx: 204, ly: 348, align: 'left', label: '☔ Petrosains & Aquaria', isCore: false, type: 'rain' },
+      { id: 'p-timessq', catId: 'kl-rain-timessquare', x: 336, y: 416, lx: 204, ly: 394, align: 'left', label: '☔ Times Square Kids-Park', isCore: false, type: 'rain' },
+      { id: 'p-illusions', catId: 'kl-rain-illusions', x: 328, y: 424, lx: 204, ly: 440, align: 'left', label: '☔ Museum of Illusions', isCore: false, type: 'rain' },
+      { id: 'p-birdpark', catId: 'kl-birdpark', x: 320, y: 434, lx: 204, ly: 486, align: 'left', label: 'KL Bird Park & Gärten', isCore: false, type: 'side' },
+      { id: 'p-melaka', catId: 'melaka-city', x: 374, y: 492, lx: 204, ly: 534, align: 'left', label: '🍜 Melaka & Jonker Walk', isCore: false, type: 'market' },
+
+      // WEST-MALAYSIA RECHTS (10 sauber gestaffelte Labels im Südchinesischen Meer)
+      { id: 'p-perhentian', catId: 'beach-perhentian', x: 384, y: 136, lx: 468, ly: 68, align: 'right', label: '6. Perhentian Besar', isCore: true, type: 'beach' },
+      { id: 'p-redang', catId: 'beach-redang', x: 408, y: 172, lx: 468, ly: 114, align: 'right', label: 'Redang Island', isCore: false, type: 'beach' },
+      { id: 'p-ch-mkt', catId: 'ch-mkt-goldenhills', x: 318, y: 266, lx: 468, ly: 162, align: 'right', label: '🍜 Golden Hills Night Mkt', isCore: false, type: 'market' },
+      { id: 'p-boh', catId: 'ch-boh', x: 316, y: 280, lx: 468, ly: 208, align: 'right', label: '2. Cameron Highlands', isCore: true, type: 'core' },
+      { id: 'p-mossy', catId: 'ch-mossy', x: 328, y: 294, lx: 468, ly: 254, align: 'right', label: 'Mossy Forest & Erdbeeren', isCore: false, type: 'side' },
+      { id: 'p-taman', catId: 'taman-negara', x: 370, y: 306, lx: 468, ly: 300, align: 'right', label: 'Taman Negara', isCore: false, type: 'side' },
+      { id: 'p-batu', catId: 'kl-batu', x: 332, y: 388, lx: 468, ly: 348, align: 'right', label: 'Batu Caves', isCore: false, type: 'side' },
+      { id: 'p-klcc', catId: 'kl-klcc', x: 330, y: 408, lx: 468, ly: 394, align: 'right', label: '1. Kuala Lumpur (KLCC)', isCore: true, type: 'core' },
+      { id: 'p-alor', catId: 'kl-mkt-alor', x: 340, y: 418, lx: 468, ly: 440, align: 'right', label: '🍜 Jalan Alor Food Street', isCore: false, type: 'market' },
+      { id: 'p-petaling', catId: 'kl-mkt-petaling', x: 334, y: 428, lx: 468, ly: 486, align: 'right', label: '🍜 Petaling St. Chinatown', isCore: false, type: 'market' },
+      { id: 'p-connaught', catId: 'kl-mkt-connaught', x: 344, y: 438, lx: 468, ly: 532, align: 'right', label: '🍜 Taman Connaught (Mi)', isCore: false, type: 'market' },
+
+      // SABAH / BORNEO LINKS (6 sauber gestaffelte Labels westlich der Küste)
+      { id: 'p-tarp', catId: 'beach-tarp', x: 912, y: 206, lx: 858, ly: 82, align: 'left', label: 'Sapi & Manukan Inseln', isCore: false, type: 'beach' },
+      { id: 'p-kk', catId: 'sabah-kk-resort', x: 936, y: 218, lx: 858, ly: 130, align: 'left', label: '5. Kota Kinabalu (Pool)', isCore: true, type: 'beach' },
+      { id: 'p-kk-wf', catId: 'sabah-mkt-kkwaterfront', x: 932, y: 228, lx: 858, ly: 178, align: 'left', label: '🍜 KK Waterfront Seafood', isCore: false, type: 'market' },
+      { id: 'p-kk-api', catId: 'sabah-mkt-apiapi', x: 940, y: 234, lx: 858, ly: 226, align: 'left', label: '🍜 Api Api Gaya St. (Fr/Sa)', isCore: false, type: 'market' },
+      { id: 'p-marimari', catId: 'sabah-marimari', x: 952, y: 244, lx: 858, ly: 274, align: 'left', label: 'Mari Mari Village', isCore: false, type: 'side' },
+      { id: 'p-danum', catId: 'sabah-danum', x: 1054, y: 362, lx: 858, ly: 326, align: 'left', label: 'Danum Valley', isCore: false, type: 'side' },
+
+      // SABAH / BORNEO RECHTS (10 sauber gestaffelte Labels östlich der Küste)
+      { id: 'p-kudat', catId: 'sabah-kudat', x: 985, y: 125, lx: 1134, ly: 76, align: 'right', label: 'Tip of Borneo (Kudat)', isCore: false, type: 'side' },
+      { id: 'p-kundasang', catId: 'sabah-kundasang', x: 982, y: 184, lx: 1134, ly: 124, align: 'right', label: 'Kundasang & Kuhfarm', isCore: false, type: 'side' },
+      { id: 'p-poring', catId: 'sabah-poring', x: 1002, y: 198, lx: 1134, ly: 172, align: 'right', label: 'Poring Hot Springs', isCore: false, type: 'side' },
+      { id: 'p-labuk', catId: 'sabah-labuk', x: 1044, y: 204, lx: 1134, ly: 220, align: 'right', label: 'Labuk Bay Nasenaffen', isCore: false, type: 'side' },
+      { id: 'p-rdc', catId: 'sabah-rdc', x: 1058, y: 222, lx: 1134, ly: 268, align: 'right', label: 'RDC Baumwipfelpfad', isCore: false, type: 'side' },
+      { id: 'p-sepilok', catId: 'sabah-sepilok', x: 1068, y: 238, lx: 1134, ly: 316, align: 'right', label: '3. Sepilok Orang-Utans', isCore: true, type: 'core' },
+      { id: 'p-sunbear', catId: 'sabah-sunbear', x: 1076, y: 252, lx: 1134, ly: 364, align: 'right', label: 'Sonnenbären-Station', isCore: false, type: 'side' },
+      { id: 'p-gomantong', catId: 'sabah-gomantong', x: 1074, y: 280, lx: 1134, ly: 412, align: 'right', label: 'Gomantong Höhle', isCore: false, type: 'side' },
+      { id: 'p-kina', catId: 'sabah-kinabatangan', x: 1086, y: 306, lx: 1134, ly: 460, align: 'right', label: '4. Kinabatangan-Fluss', isCore: true, type: 'core' },
+      { id: 'p-semporna', catId: 'beach-semporna', x: 1122, y: 374, lx: 1134, ly: 508, align: 'right', label: 'Semporna & Mabul', isCore: false, type: 'beach' }
+    ];
+
+    // =========================================================================
+    // 4. STATE & PERSISTENZ (LOCALSTORAGE)
+    // =========================================================================
+    let itineraryState = JSON.parse(JSON.stringify(defaultItinerary));
+    let choiceState = {};
+    let notesState = {};
+
+    try {
+      const sIt = localStorage.getItem('my_plan_it_v6');
+      const sCh = localStorage.getItem('my_plan_ch_v6');
+      const sNo = localStorage.getItem('my_plan_no_v6');
+      if (sIt) itineraryState = JSON.parse(sIt);
+      if (sCh) choiceState = JSON.parse(sCh);
+      if (sNo) notesState = JSON.parse(sNo);
+    } catch (e) {
+      // Safe fallback in restricted sandboxes
+    }
+
+    let currentMapLayer = 'all';
+    let currentMapZoom = 'overview';
+    let currentRegionFilter = 'all';
+    let currentStatusFilter = 'all';
+    let lastTappedPinId = null;
+
+    function saveState() {
+      try {
+        localStorage.setItem('my_plan_it_v6', JSON.stringify(itineraryState));
+        localStorage.setItem('my_plan_ch_v6', JSON.stringify(choiceState));
+        localStorage.setItem('my_plan_no_v6', JSON.stringify(notesState));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function onImgError(imgEl, grad, icon, title) {
+      const box = imgEl.parentElement;
+      if (!box) return;
+      box.innerHTML = `
+        <div class="fallback-art" style="background: ${grad};">
+          <div style="font-size: 34px; margin-bottom: 4px;">${icon}</div>
+          <div style="font-size: 12px; font-weight: 800; line-height: 1.3;">${title}</div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 5. KARTE RENDERN (SVG + HTML LABELS)
+    // =========================================================================
+    function setMapLayer(layer) {
+      currentMapLayer = layer;
+      document.querySelectorAll('#map-layer-group .pill-btn').forEach(b => {
+        b.classList.toggle('active-dark', b.dataset.layer === layer);
+      });
+      hidePreview();
+      renderMap();
+    }
+
+    function setMapZoom(zoom) {
+      currentMapZoom = zoom;
+      document.querySelectorAll('#map-zoom-group .pill-btn').forEach(b => {
+        b.classList.toggle('active-emerald', b.dataset.zoom === zoom);
+      });
+      hidePreview();
+      renderMap();
+    }
+
+    function renderMap() {
+      const svg = document.getElementById('map-svg');
+      const routesG = document.getElementById('svg-routes');
+      const leadersG = document.getElementById('svg-leaders');
+      const pinsLayer = document.getElementById('html-pins-layer');
+      if (!svg || !routesG || !leadersG || !pinsLayer) return;
+
+      const vbs = {
+        overview: { vx: 0, vy: 0, vw: 1280, vh: 720 },
+        west: { vx: 15, vy: 25, vw: 635, vh: 575 },
+        sabah: { vx: 685, vy: 25, vw: 595, vh: 575 }
+      };
+      const vb = vbs[currentMapZoom] || vbs.overview;
+      svg.setAttribute('viewBox', `${vb.vx} ${vb.vy} ${vb.vw} ${vb.vh}`);
+
+      const ipohOn = itineraryState.find(s => s.id === 'it-ipoh')?.active;
+      const penangOn = itineraryState.find(s => s.id === 'it-penang')?.active;
+      const melakaOn = itineraryState.find(s => s.id === 'it-melaka')?.active;
+      const beachOn = itineraryState.find(s => s.id === 'it-beach')?.active;
+      const sempornaMust = choiceState['beach-semporna'] === 'mustdo';
+
+      let routesHtml = `
+        <path d="M 330 408 Q 312 344 316 280" fill="none" stroke="#059669" stroke-width="3.6" stroke-linecap="round" />
+        <path d="M 316 280 L 284 266" fill="none" stroke="${ipohOn ? '#059669' : '#f59e0b'}" stroke-width="${ipohOn ? '3.2' : '1.6'}" stroke-dasharray="${ipohOn ? 'none' : '4 4'}" />
+        <path d="M 284 266 L 244 178" fill="none" stroke="${penangOn ? '#059669' : '#f59e0b'}" stroke-width="${penangOn ? '3.2' : '1.6'}" stroke-dasharray="${penangOn ? 'none' : '4 4'}" />
+        <path d="M 330 408 L 374 492" fill="none" stroke="${melakaOn ? '#059669' : '#f59e0b'}" stroke-width="${melakaOn ? '3.2' : '1.6'}" stroke-dasharray="${melakaOn ? 'none' : '4 4'}" />
+
+        <path d="M 330 408 Q 675 105 1068 238" fill="none" stroke="#0284c7" stroke-width="3.2" class="route-dash" />
+        <g transform="translate(645, 204)">
+          <rect x="-86" y="-12" width="172" height="24" rx="12" fill="#ffffff" fill-opacity="0.95" stroke="#bae6fd" stroke-width="1.2" />
+          <text x="0" y="4" text-anchor="middle" fill="#0369a1" font-size="11" font-weight="800">✈️ Inlandsflug nach Borneo</text>
+        </g>
+
+        <path d="M 1068 238 L 1086 306" fill="none" stroke="#059669" stroke-width="3.6" stroke-linecap="round" />
+        <path d="M 1086 306 Q 1005 256 936 218" fill="none" stroke="#0284c7" stroke-width="3" stroke-dasharray="6 5" />
+        <path d="M 1086 306 L 1122 374" fill="none" stroke="${sempornaMust ? '#0284c7' : '#f59e0b'}" stroke-width="${sempornaMust ? '3' : '1.6'}" stroke-dasharray="5 4" />
+      `;
+
+      if (beachOn && !sempornaMust) {
+        routesHtml += `
+          <path d="M 936 218 Q 655 275 384 136" fill="none" stroke="#0284c7" stroke-width="2.8" stroke-dasharray="6 5" />
+          <g transform="translate(648, 250)">
+            <rect x="-76" y="-11" width="152" height="22" rx="11" fill="#ffffff" fill-opacity="0.95" stroke="#bae6fd" stroke-width="1" />
+            <text x="0" y="3.5" text-anchor="middle" fill="#0369a1" font-size="10.5" font-weight="700">✈️ + 🚤 Perhentians</text>
+          </g>
+          <path d="M 384 136 Q 362 275 330 408" fill="none" stroke="#57534e" stroke-width="2.5" stroke-dasharray="5 5" />
+        `;
+      } else {
+        routesHtml += `
+          <path d="M 936 218 Q 630 335 330 408" fill="none" stroke="#57534e" stroke-width="2.8" stroke-dasharray="6 5" />
+          <g transform="translate(635, 325)">
+            <rect x="-68" y="-11" width="136" height="22" rx="11" fill="#ffffff" fill-opacity="0.95" stroke="#d6d3d1" stroke-width="1" />
+            <text x="0" y="3.5" text-anchor="middle" fill="#44403c" font-size="10.5" font-weight="700">✈️ Rückflug nach KL</text>
+          </g>
+        `;
+      }
+      routesG.innerHTML = routesHtml;
+
+      const visiblePins = mapPins.filter(p => {
+        if (currentMapLayer === 'core' && !p.isCore) return false;
+        if (currentMapLayer === 'market' && p.type !== 'market') return false;
+        if (currentMapLayer === 'rain' && p.type !== 'rain') return false;
+        if (currentMapLayer === 'side' && p.type !== 'side') return false;
+        if (currentMapZoom === 'west' && p.x > 640) return false;
+        if (currentMapZoom === 'sabah' && p.x < 685) return false;
+        return true;
+      });
+
+      let leadersHtml = '';
+      let overlayHtml = '';
+
+      visiblePins.forEach(pin => {
+        const userChoice = choiceState[pin.catId] || '';
+
+        let dotColor = '#059669';
+        let borderColor = '#059669';
+        let bgColor = 'rgba(255,255,255,0.96)';
+        let textColor = '#1c1917';
+
+        if (pin.type === 'beach') {
+          dotColor = '#0284c7';
+          borderColor = '#0284c7';
+          textColor = '#0c4a6e';
+        } else if (pin.type === 'market') {
+          dotColor = '#ea580c';
+          borderColor = '#ea580c';
+          bgColor = '#fff7ed';
+          textColor = '#7c2d12';
+        } else if (pin.type === 'rain') {
+          dotColor = '#7c3aed';
+          borderColor = '#7c3aed';
+          bgColor = '#f5f3ff';
+          textColor = '#4c1d95';
+        } else if (pin.type === 'side') {
+          dotColor = '#d97706';
+          borderColor = '#f59e0b';
+        }
+
+        if (userChoice === 'mustdo') {
+          dotColor = '#059669';
+          borderColor = '#059669';
+          bgColor = '#ecfdf5';
+          textColor = '#064e3b';
+        } else if (userChoice === 'drop') {
+          dotColor = '#a8a29e';
+          borderColor = '#d6d3d1';
+          bgColor = '#f5f5f4';
+          textColor = '#a8a29e';
+        }
+
+        const elbowX = pin.align === 'left'
+          ? Math.max(pin.lx + 10, pin.x - 16)
+          : Math.min(pin.lx - 10, pin.x + 16);
+
+        leadersHtml += `
+          <polyline points="${pin.x},${pin.y} ${elbowX},${pin.ly} ${pin.lx},${pin.ly}"
+            fill="none" stroke="${borderColor}" stroke-width="${pin.isCore ? '1.8' : '1.2'}"
+            stroke-opacity="${userChoice === 'drop' ? '0.35' : '0.8'}" stroke-linecap="round" stroke-linejoin="round" />
+        `;
+
+        const dotL = ((pin.x - vb.vx) / vb.vw) * 100;
+        const dotT = ((pin.y - vb.vy) / vb.vh) * 100;
+        const badgeL = ((pin.lx - vb.vx) / vb.vw) * 100;
+        const badgeT = ((pin.ly - vb.vy) / vb.vh) * 100;
+        const dotSize = pin.isCore ? 14 : 10;
+
+        overlayHtml += `
+          <button type="button" id="dot-${pin.id}"
+            class="map-dot map-node"
+            style="left:${dotL}%; top:${dotT}%; width:${dotSize}px; height:${dotSize}px; background:${dotColor};"
+            onmouseenter="showPreview(event, '${pin.id}')"
+            onmousemove="movePreview(event)"
+            onmouseleave="hidePreview()"
+            onclick="clickPin(event, '${pin.id}')"
+            aria-label="${pin.label}">
+          </button>
+          <button type="button" id="badge-${pin.id}"
+            class="map-badge map-node ${pin.isCore ? 'core' : ''} align-${pin.align}"
+            style="left:${badgeL}%; top:${badgeT}%; border-color:${borderColor}; background:${bgColor}; color:${textColor}; ${userChoice === 'drop' ? 'text-decoration:line-through;' : ''}"
+            onmouseenter="showPreview(event, '${pin.id}')"
+            onmousemove="movePreview(event)"
+            onmouseleave="hidePreview()"
+            onclick="clickPin(event, '${pin.id}')">
+            ${pin.label}
+          </button>
+        `;
+      });
+
+      leadersG.innerHTML = leadersHtml;
+      pinsLayer.innerHTML = overlayHtml;
+    }
+
+    function showPreview(evt, pinId) {
+      const pin = mapPins.find(p => p.id === pinId);
+      const item = pin ? catalogData.find(c => c.id === pin.catId) : null;
+      const card = document.getElementById('map-preview');
+      const layer = document.getElementById('html-pins-layer');
+      if (!pin || !item || !card) return;
+
+      if (layer) {
+        layer.querySelectorAll('.map-node').forEach(el => {
+          const isTarget = el.id === `dot-${pinId}` || el.id === `badge-${pinId}`;
+          el.style.opacity = isTarget ? '1' : '0.26';
+        });
+      }
+
+      const media = document.getElementById('preview-media');
+      if (media) {
+        const safeT = item.title.replace(/'/g, "\\'");
+        media.innerHTML = `
+          <img src="${item.image}" alt="${item.title}"
+               onerror="onImgError(this, '${item.grad}', '${item.icon}', '${safeT}')" />
+          <span class="cat-badge-tl badge-amber">${item.badge}</span>
+        `;
+      }
+
+      const reg = document.getElementById('preview-region');
+      const trv = document.getElementById('preview-travel');
+      const tit = document.getElementById('preview-title');
+      const dsc = document.getElementById('preview-desc');
+      const st = document.getElementById('preview-status');
+
+      if (reg) reg.textContent = item.region;
+      if (trv) trv.textContent = item.travel;
+      if (tit) tit.textContent = item.title;
+      if (dsc) dsc.textContent = item.pros;
+
+      const ch = choiceState[item.id] || 'none';
+      const stLabels = {
+        mustdo: { t: '✅ Status: Machen wir', c: '#047857' },
+        maybe: { t: '🤔 Status: Vielleicht', c: '#d97706' },
+        drop: { t: '❌ Status: Weglassen', c: '#be123c' },
+        none: { t: item.category === 'draft' ? '📌 Im Entwurf vorgesehen' : '💡 Option / Offen', c: '#57534e' }
+      };
+      if (st) {
+        st.textContent = stLabels[ch].t;
+        st.style.color = stLabels[ch].c;
+      }
+
+      card.classList.remove('hidden');
+      movePreview(evt);
+    }
+
+    function movePreview(evt) {
+      const card = document.getElementById('map-preview');
+      if (!card || card.classList.contains('hidden')) return;
+
+      const cardW = 310;
+      const cardH = 265;
+      let left = evt.clientX + 18;
+      let top = evt.clientY - 30;
+
+      if (left + cardW > window.innerWidth - 12) {
+        left = evt.clientX - cardW - 18;
+      }
+      if (left < 12) left = 12;
+      if (top + cardH > window.innerHeight - 12) {
+        top = window.innerHeight - cardH - 12;
+      }
+      if (top < 12) top = 12;
+
+      card.style.left = `${left}px`;
+      card.style.top = `${top}px`;
+    }
+
+    function hidePreview() {
+      const card = document.getElementById('map-preview');
+      const layer = document.getElementById('html-pins-layer');
+      if (card) card.classList.add('hidden');
+      if (layer) {
+        layer.querySelectorAll('.map-node').forEach(el => {
+          el.style.opacity = '1';
+        });
+      }
+      lastTappedPinId = null;
+    }
+
+    function clickPin(evt, pinId) {
+      const pin = mapPins.find(p => p.id === pinId);
+      if (!pin) return;
+
+      if (window.innerWidth < 640 && lastTappedPinId !== pinId) {
+        lastTappedPinId = pinId;
+        showPreview(evt, pinId);
+        return;
+      }
+
+      hidePreview();
+      currentRegionFilter = 'all';
+      currentStatusFilter = 'all';
+      renderRegionBar();
+      updateStatusButtons();
+      renderCatalog();
+
+      setTimeout(() => {
+        const el = document.getElementById(`card-${pin.catId}`);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          el.classList.add('highlight-pulse');
+          setTimeout(() => el.classList.remove('highlight-pulse'), 2200);
+        }
+      }, 60);
+    }
+
+    // =========================================================================
+    // 6. ROUTENBAUKASTEN RENDERN
+    // =========================================================================
+    function changeNights(id, delta) {
+      const stop = itineraryState.find(s => s.id === id);
+      if (!stop) return;
+      stop.nights = Math.max(1, Math.min(14, stop.nights + delta));
+      saveState();
+      renderItinerary();
+      renderWishlist();
+    }
+
+    function toggleStop(id) {
+      const stop = itineraryState.find(s => s.id === id);
+      if (!stop || !stop.optional) return;
+      stop.active = !stop.active;
+      saveState();
+      renderItinerary();
+      renderMap();
+      renderWishlist();
+    }
+
+    function resetItinerary() {
+      itineraryState = JSON.parse(JSON.stringify(defaultItinerary));
+      saveState();
+      renderItinerary();
+      renderMap();
+      renderWishlist();
+      showToast('Standard-Vorschlag (23 Nächte) wiederhergestellt.');
+    }
+
+    function renderItinerary() {
+      const grid = document.getElementById('itinerary-grid');
+      if (!grid) return;
+
+      let total = 0;
+      let pools = 0;
+      itineraryState.forEach(s => {
+        if (s.active) {
+          total += s.nights;
+          if (s.hasPool) pools++;
+        }
+      });
+
+      const nEl = document.getElementById('hdr-nights');
+      const pEl = document.getElementById('hdr-pools');
+      const pill = document.getElementById('nights-pill');
+      const warn = document.getElementById('nights-warning');
+      const warnNum = document.getElementById('nights-warn-num');
+
+      if (nEl) nEl.textContent = total;
+      if (pEl) pEl.textContent = pools;
+      if (pill && warn && warnNum) {
+        if (total === 23) {
+          pill.className = 'stat-pill ok';
+          warn.style.display = 'none';
+        } else {
+          pill.className = 'stat-pill warn';
+          warnNum.textContent = total;
+          warn.style.display = 'block';
+        }
+      }
+
+      grid.innerHTML = itineraryState.map(s => `
+        <div class="stop-card ${s.active ? '' : 'inactive'}">
+          <div>
+            <div class="stop-top">
+              <span class="stop-date">${s.dates}</span>
+              ${s.hasPool ? '<span class="badge-pill badge-sky">🏊 Pool-Stopp</span>' : '<span class="badge-pill badge-stone">Natur / Aktiv</span>'}
+            </div>
+            <div class="stop-title">${s.title}</div>
+            <div class="stop-note">${s.note}</div>
+          </div>
+          <div class="stop-controls">
+            ${s.optional
+              ? `<button type="button" class="btn ${s.active ? 'btn-emerald' : 'btn-outline'}" style="padding:5px 9px;" onclick="toggleStop('${s.id}')">${s.active ? '✓ Aktiv' : '+ Einplanen'}</button>`
+              : '<span style="font-size:11px; color:var(--text-muted); font-weight:700;">Kern-Etappe</span>'
+            }
+            <div class="stepper" style="${s.active ? '' : 'opacity:0.4; pointer-events:none;'}">
+              <button type="button" class="step-btn" onclick="changeNights('${s.id}', -1)">−</button>
+              <span style="min-width:54px; text-align:center; font-size:12px; font-weight:800;">${s.nights} ${s.nights === 1 ? 'Nacht' : 'Nächte'}</span>
+              <button type="button" class="step-btn" onclick="changeNights('${s.id}', 1)">+</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // =========================================================================
+    // 7. KATALOG RENDERN
+    // =========================================================================
+    const regions = [
+      { key: 'all', label: 'Alle Regionen (38)' },
+      { key: 'kl', label: '🏙️ Kuala Lumpur & Umgebung (12)' },
+      { key: 'highlands', label: '🍃 Highlands & Westküste (8)' },
+      { key: 'borneo-east', label: '🦧 Borneo: Orang-Utans & Dschungel (7)' },
+      { key: 'borneo-west', label: '🏔️ Borneo: Berge & Westküste (7)' },
+      { key: 'beach', label: '🤿 Baden, Schnorcheln & Tauchen (4)' }
+    ];
+
+    function setRegionFilter(key) {
+      currentRegionFilter = key;
+      renderRegionBar();
+      renderCatalog();
+    }
+
+    function setStatusFilter(key) {
+      currentStatusFilter = key;
+      updateStatusButtons();
+      renderCatalog();
+    }
+
+    function updateStatusButtons() {
+      document.querySelectorAll('#status-filter-group .pill-btn').forEach(b => {
+        b.classList.toggle('active-dark', b.dataset.st === currentStatusFilter);
+      });
+    }
+
+    function renderRegionBar() {
+      const bar = document.getElementById('region-filter-bar');
+      if (!bar) return;
+      bar.innerHTML = regions.map(r => `
+        <button type="button" class="pill-btn ${currentRegionFilter === r.key ? 'active-emerald' : ''}"
+          style="border: 1px solid var(--border); padding: 6px 12px;"
+          onclick="setRegionFilter('${r.key}')">
+          ${r.label}
+        </button>
+      `).join('');
+    }
+
+    function setChoice(id, val) {
+      if (choiceState[id] === val) delete choiceState[id];
+      else choiceState[id] = val;
+      saveState();
+      renderCatalog();
+      renderMap();
+      renderWishlist();
+    }
+
+    function setNote(id, text) {
+      if (text.trim() === '') delete notesState[id];
+      else notesState[id] = text;
+      saveState();
+      renderWishlist();
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('catalog-grid');
+      if (!grid) return;
+
+      const mustCount = Object.values(choiceState).filter(v => v === 'mustdo').length;
+      const mEl = document.getElementById('hdr-must');
+      if (mEl) mEl.textContent = mustCount;
+
+      const list = catalogData.filter(item => {
+        if (currentRegionFilter !== 'all' && item.regionKey !== currentRegionFilter) return false;
+        if (currentStatusFilter === 'draft' && item.category !== 'draft') return false;
+        if (currentStatusFilter === 'market' && item.category !== 'market') return false;
+        if (currentStatusFilter === 'rain' && item.category !== 'rain') return false;
+        if (currentStatusFilter === 'optional' && item.category !== 'optional') return false;
+        if (currentStatusFilter === 'mustdo' && choiceState[item.id] !== 'mustdo') return false;
+        return true;
+      });
+
+      if (list.length === 0) {
+        grid.innerHTML = `<div class="card-box" style="grid-column: 1 / -1; text-align: center; color: var(--text-muted);">Keine Einträge für diesen Filter gefunden.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(item => {
+        const ch = choiceState[item.id] || '';
+        const note = notesState[item.id] || '';
+        const safeT = item.title.replace(/'/g, "\\'");
+
+        let badgeClass = 'badge-amber';
+        if (item.category === 'draft') badgeClass = 'badge-emerald';
+        else if (item.category === 'market') badgeClass = 'badge-rose';
+        else if (item.category === 'rain') badgeClass = 'badge-purple';
+
+        const subHtml = item.subSights && item.subSights.length > 0 ? `
+          <div class="sub-sights-box">
+            <div class="sub-sights-title">📍 Unterpunkte &amp; Einzel-Highlights vor Ort:</div>
+            <ul class="sub-sights-list">
+              ${item.subSights.map(s => `<li>• ${s}</li>`).join('')}
+            </ul>
+          </div>
+        ` : '';
+
+        return `
+          <article id="card-${item.id}" class="cat-card ${ch ? 'is-' + ch : ''}">
+            <div>
+              <div class="cat-media">
+                <img src="${item.image}" alt="${item.title}" loading="lazy"
+                     onerror="onImgError(this, '${item.grad}', '${item.icon}', '${safeT}')" />
+                <span class="cat-badge-tl ${badgeClass}">${item.badge}</span>
+                <span class="cat-badge-br">${item.budget}</span>
+              </div>
+
+              <div class="cat-body">
+                <div>
+                  <div class="cat-region">${item.region}</div>
+                  <h3 class="cat-title">${item.title}</h3>
+                </div>
+
+                <div class="cat-specs">
+                  <div>🚐 <strong>Anfahrt:</strong> ${item.travel}</div>
+                  <div>👧👦 <strong>Kinder-Check:</strong> ${item.kids}</div>
+                </div>
+
+                <div class="pros-cons">
+                  <div><strong style="color:#065f46;">👍 Vorteil:</strong> ${item.pros}</div>
+                  <div style="color:var(--text-muted);"><strong>⚠️ Nachteil:</strong> ${item.cons}</div>
+                </div>
+
+                ${subHtml}
+
+                <div class="cat-reason">${item.reason}</div>
+              </div>
+            </div>
+
+            <div class="cat-footer">
+              <div class="choice-row">
+                <button type="button" class="choice-btn ${ch === 'mustdo' ? 'mustdo-active' : ''}" onclick="setChoice('${item.id}', 'mustdo')">✅ Machen wir</button>
+                <button type="button" class="choice-btn ${ch === 'maybe' ? 'maybe-active' : ''}" onclick="setChoice('${item.id}', 'maybe')">🤔 Vielleicht</button>
+                <button type="button" class="choice-btn ${ch === 'drop' ? 'drop-active' : ''}" onclick="setChoice('${item.id}', 'drop')">❌ Weglassen</button>
+              </div>
+              <input type="text" class="note-input" value="${note.replace(/"/g, '&quot;')}"
+                oninput="setNote('${item.id}', this.value)"
+                placeholder="Eigene Notiz (z. B. welchen Unterpunkt wir machen...)" />
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 8. LIVE-WUNSCHLISTE, CLIPBOARD & HTML-DOWNLOAD
+    // =========================================================================
+    function renderWishlist() {
+      const box = document.getElementById('wishlist-grid');
+      if (!box) return;
+
+      const activeStops = itineraryState.filter(s => s.active);
+      const must = catalogData.filter(c => choiceState[c.id] === 'mustdo');
+      const maybe = catalogData.filter(c => choiceState[c.id] === 'maybe');
+
+      box.innerHTML = `
+        <div class="wish-col">
+          <h4 style="color:#34d399;">🗓️ Aktive Etappen (${activeStops.reduce((a, b) => a + b.nights, 0)} Nächte)</h4>
+          <ul>
+            ${activeStops.map(s => `<li>• <strong>${s.title}:</strong> ${s.nights} Nächte ${s.hasPool ? '(🏊 Pool)' : ''}</li>`).join('')}
+          </ul>
+        </div>
+        <div class="wish-col">
+          <h4 style="color:#38bdf8;">✅ Machen wir (${must.length})</h4>
+          ${must.length === 0
+            ? '<p style="color:#a8a29e;">Klickt oben im Katalog auf „Machen wir“, um Favoriten zu sammeln.</p>'
+            : `<ul>${must.map(i => `<li>• <strong>${i.title}</strong>${notesState[i.id] ? ` <span style="color:#fcd34d;">[${notesState[i.id]}]</span>` : ''}</li>`).join('')}</ul>`
+          }
+        </div>
+        <div class="wish-col">
+          <h4 style="color:#fbbf24;">🤔 Vielleicht / Spontan (${maybe.length})</h4>
+          ${maybe.length === 0
+            ? '<p style="color:#a8a29e;">Markiert Nachtmärkte, Regen-Alternativen oder Ausflüge mit „Vielleicht“.</p>'
+            : `<ul>${maybe.map(i => `<li>• <strong>${i.title}</strong>${notesState[i.id] ? ` <span style="color:#fcd34d;">[${notesState[i.id]}]</span>` : ''}</li>`).join('')}</ul>`
+          }
+        </div>
+      `;
+    }
+
+    function buildExportText() {
+      const activeStops = itineraryState.filter(s => s.active);
+      const total = activeStops.reduce((a, b) => a + b.nights, 0);
+      const must = catalogData.filter(c => choiceState[c.id] === 'mustdo');
+      const maybe = catalogData.filter(c => choiceState[c.id] === 'maybe');
+      const drop = catalogData.filter(c => choiceState[c.id] === 'drop');
+
+      const lines = [
+        '🇲🇾 UNSERE MALAYSIA & BORNEO AUSWAHL (15.08. – 07.09.2027)',
+        `Gesamtdauer: ${total} Nächte | 2 Erwachsene + 2 Kinder (4 & 7 Jahre)`,
+        '',
+        '1. ETAPPEN & NÄCHTE:'
+      ];
+      activeStops.forEach(s => lines.push(`- ${s.title}: ${s.nights} Nächte${s.hasPool ? ' [Pool-Stopp]' : ''}`));
+
+      lines.push('', '2. DEFINITIV DABEI („MACHEN WIR“):');
+      if (must.length === 0) lines.push('- (Noch keine explizit markiert)');
+      else must.forEach(i => lines.push(`- ${i.title} (${i.region})${notesState[i.id] ? ` → Notiz: ${notesState[i.id]}` : ''}`));
+
+      if (maybe.length > 0) {
+        lines.push('', '3. VIELLEICHT / SPONTAN VOR ORT:');
+        maybe.forEach(i => lines.push(`- ${i.title} (${i.region})${notesState[i.id] ? ` → Notiz: ${notesState[i.id]}` : ''}`));
+      }
+
+      if (drop.length > 0) {
+        lines.push('', '4. WEGLASSEN:');
+        drop.forEach(i => lines.push(`- ${i.title}`));
+      }
+
+      const unflaggedNotes = catalogData.filter(c => !choiceState[c.id] && notesState[c.id]);
+      if (unflaggedNotes.length > 0) {
+        lines.push('', '5. WEITERE NOTIZEN:');
+        unflaggedNotes.forEach(i => lines.push(`- ${i.title}: ${notesState[i.id]}`));
+      }
+
+      return lines.join('\n');
+    }
+
+    function copyChatSelection(btn) {
+      const text = buildExportText();
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+        showToast('Auswahl kopiert! Jetzt einfach im Chat einfügen.');
+        if (btn) {
+          const orig = btn.textContent;
+          btn.textContent = '✅ Kopiert!';
+          setTimeout(() => { btn.textContent = orig; }, 2000);
+        }
+      } catch (e) {
+        showToast('Auswahl bereit.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function downloadHtmlFile() {
+      try {
+        // Embed current state into the exported HTML so Google Drive / VPS keeps your selections
+        const stateScript = `\n<script>
+          try {
+            localStorage.setItem('my_plan_it_v6', ${JSON.stringify(JSON.stringify(itineraryState))});
+            localStorage.setItem('my_plan_ch_v6', ${JSON.stringify(JSON.stringify(choiceState))});
+            localStorage.setItem('my_plan_no_v6', ${JSON.stringify(JSON.stringify(notesState))});
+          } catch(e) {}
+        <\/script>\n`;
+        let docHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        docHtml = docHtml.replace('</body>', stateScript + '</body>');
+
+        const blob = new Blob([docHtml], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'malaysia_reiseplaner_2027.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('HTML-Datei inkl. eurer Auswahl heruntergeladen!');
+      } catch (e) {
+        showToast('Download ausgelöst.');
+      }
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      if (!t) return;
+      t.textContent = '✅ ' + msg;
+      t.classList.remove('hidden');
+      setTimeout(() => t.classList.add('hidden'), 3200);
+    }
+
+    // Init
+    renderMap();
+    renderItinerary();
+    renderRegionBar();
+    updateStatusButtons();
+    renderCatalog();
+    renderWishlist();
+  </script>
+</body>
+</html>

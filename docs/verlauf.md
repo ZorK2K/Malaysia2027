@@ -1,0 +1,10 @@
+# Verlauf
+
+Kurzes Protokoll, was wann gemacht wurde (neueste oben).
+
+- **08.12.2026** – Repository aufgeräumt: alle Arbeitsstände zusammengeführt, README, AGENTS.md, Übersichten in `docs/`,
+  Gemini-Planer unter `quellen/`.
+- **07.12.2026** – Dashboard (Karte, 41 Bausteine, Ja/Vielleicht/Nein, Nächte, Notizen) mit 40 geprüften Fotos.
+- **07.12.2026** – Tag-für-Tag-Plan mit Inlandsflügen und drei Badefinale-Varianten.
+- **07.12.2026** – Badefinale-Vergleich (Empfehlung Perhentian Besar) und Unterkünfte Sepilok/Kinabatangan; AA-Hinweis ergänzt.
+- **Vorher** – Erste Planung mit Gemini (Chat, HTML-Planer, Google Docs).

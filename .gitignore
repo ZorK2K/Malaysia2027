@@ -1,1 +1,25 @@
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editoren
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node (falls später gebraucht)
 node_modules/
+
+# Private Dateien bitte nie committen
+*.env
+.env*
+private/
+buchungen/
+*.pdf
