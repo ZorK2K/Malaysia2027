@@ -54,7 +54,7 @@ Private Details stehen bewusst nicht hier, weil das Repository öffentlich ist.
 | Fest der hungrigen Geister, 16.08.2027 [5] | Echtes Fest am ersten vollen Tag in Kuala Lumpur | Jetlag |
 | Teluk Keke, Perhentian Besar | Vom Strand erreichbar, geschützt, höchstens etwa 4 m tief [6] | Schildkröten nur mit Glück |
 | Schnuppertauchen für Kinder (PADI Bubblemaker) | Ab 8 Jahren, bis 2 m Tiefe [7] | Anbieter auf den Perhentians noch klären |
-| Cameron Highlands kürzen oder streichen | Teefelder und Hochland gab es gerade erst in Sri Lanka; die Nächte kämen Tieren oder Wasser zugute | Vorschlag, noch nicht entschieden |
+| Cameron Highlands kürzen oder streichen | Teefelder und Hochland gab es gerade erst in Sri Lanka; die Nächte kämen Tieren oder Wasser zugute | Am 24.12.2026 entschieden: gestrichen, dafür George Town |
 | Eine Nacht im Bako-Nationalpark | Nasenaffen früh morgens und spät nachmittags nahe der Unterkunft, geführte Nachtwanderung um 20 Uhr [8] | Zimmer sehr einfach und früh ausgebucht; Eignung für kleine Kinder klären |
 | Froschwanderung im Kubah-Nationalpark bei Kuching | Etwa 1,5 km im Dunkeln, über 50 Froscharten im Park [9] | Mindestalter und Termine beim Anbieter klären |
 | The Habitat, Penang Hill, am Abend | Hängebrücke in den Baumkronen, Brillenlanguren, Sonnenuntergangstour samstags und sonntags ab 17:30 Uhr [10] | Nur bei einem Penang-Aufenthalt am Wochenende |

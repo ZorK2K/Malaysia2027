@@ -542,11 +542,11 @@
    "lon": 101.13,
    "cat": "optional",
    "tag": "Spontan-Stopp 1,5 Std.",
-   "travel": "1,5 Std. westlich unterhalb der Highlands",
+   "travel": "Zwischenstopp auf der Zugfahrt KL – Penang",
    "kids": "Gut · Versteckter Seegarten mit Schildkröten",
    "budget": "€",
    "pros": "Beeindruckende Höhlentempel (Kek Lok Tong, Sam Poh Tong, Ling Sen Tong) in steilen Kalksteinfelsen + Street Art in der Altstadt.",
-   "cons": "Mittags deutlich wärmer als oben in den Highlands.",
+   "cons": "Mittags heiß.",
    "subs": [
     [
      "Kek Lok Tong & Tasik Cermin",
@@ -561,7 +561,7 @@
      "Abendliche Garküchen-Straße in Ipoh."
     ]
    ],
-   "why": "Liegt direkt auf dem Weg von den Highlands Richtung Penang oder zurück nach KL.",
+   "why": "Liegt an der Bahnstrecke von KL nach Penang.",
    "src": "Gemini-Planer",
    "photo": {
     "file": "Ipoh Kek Lok Dong (8366358711).jpg",
@@ -594,7 +594,7 @@
      "Abends beleuchtete Thermalbecken."
     ]
    ],
-   "why": "Perfekter Bade- & Pool-Ausgleich, falls den Kindern in den kühlen Highlands das Wasser fehlt.",
+   "why": "Badetag, falls ihr die Zugfahrt nach Penang in Ipoh unterbrecht.",
    "src": "Gemini-Planer",
    "photo": {
     "file": "Lost Word of Tambun Main Entrance.JPG",
@@ -610,28 +610,36 @@
    "stop": "penang",
    "lat": 5.414,
    "lon": 100.333,
-   "cat": "optional",
-   "tag": "Route Kuching · Kultur",
-   "travel": "3 Std. ab Highlands (oder 1 Std. Flug ab KL)",
-   "kids": "Super · Street-Art-Jagd & Standseilbahn",
+   "cat": "draft",
+   "tag": "In beiden Routen · Street Art",
+   "travel": "Ab KL 4 Std. Zug und Fähre oder 1 Std. Flug",
+   "kids": "Super · Wandbilder suchen",
    "budget": "€€",
-   "pros": "Berühmte Wandbilder zum Suchen, Pfahlbauten am Meer (Clan Jetties) & steile Standseilbahn auf den Penang Hill.",
-   "cons": "Nur in der Route Kuching mit 3 Nächten dabei. In der Route Sabah bräuchte es zwei zusätzliche Nächte.",
+   "pros": "Wandbilder mit echten Fahrrädern und Schaukeln, 52 Eisenfiguren, dazu Häuser auf Stelzen im Hafen.",
+   "cons": "Früh gehen, mittags ist es heiß und vor den bekannten Bildern voll. Manche Bilder sind verblasst. Nicht auf die Fahrräder klettern lassen.",
    "subs": [
     [
-     "Street Art Schnitzeljagd (Armenian Street)",
-     "Kinder lieben es, die echten Fahrräder & Schaukeln in den Wandbildern zu suchen."
+     "Kinder auf dem Fahrrad",
+     "Armenian Street, das bekannteste Bild."
     ],
     [
-     "Penang Hill & The Habitat",
-     "Standseilbahn und Hängebrücke in den Baumkronen, Brillenlanguren. Samstags und sonntags Abendtour ab 17:30 Uhr, passt auf den 21. oder 22.08."
+     "Junge auf dem Motorrad",
+     "Lebuh Ah Quee, ganz in der Nähe."
     ],
     [
-     "Clan Jetties (Chew Jetty)",
-     "Historische Holzdörfer auf Stelzen im Meer."
+     "Kinder auf der Schaukel",
+     "Gat Lebuh Chulia, Richtung Hafen."
+    ],
+    [
+     "Chew Jetty",
+     "Häuser auf Stelzen, dort wohnen Leute, also leise sein."
+    ],
+    [
+     "Hin Bus Depot",
+     "Große Wandbilder in einem alten Busdepot, Mo bis Fr ab 12 Uhr, Sa und So ab 10 Uhr."
     ]
    ],
-   "why": "Stadt, Kultur und Straßenessen an einem Ort.",
+   "why": "Statt der Cameron Highlands: Ihr wolltet lieber Street Art als Teefelder.",
    "src": "Gemini-Planer",
    "photo": {
     "file": "Penang - Little Children on a Bicycle.JPG",
@@ -640,6 +648,25 @@
     "note": ""
    },
    "short": "Wandbilder"
+  },
+  {
+   "id": "penang-hill",
+   "title": "Penang Hill und The Habitat",
+   "stop": "penang",
+   "lat": 5.424,
+   "lon": 100.269,
+   "cat": "optional",
+   "tag": "Route Kuching · Aussicht",
+   "travel": "Ca. 30 Min. ab George Town (Annahme), dann Bergbahn",
+   "kids": "Bergbahn und Hängebrücke",
+   "budget": "€€",
+   "pros": "Bergbahn, Hängebrücke in den Baumkronen und Brillenlanguren. Samstags und sonntags Tour zum Sonnenuntergang ab 17:30 Uhr.",
+   "cons": "In der Route Sabah seid ihr nur Mi bis Fr da, dann ohne diese Tour.",
+   "subs": [],
+   "why": "Passt auf Samstag, 21.08., mit gutem Licht zum Fotografieren.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Penang Hill"
   },
   {
    "id": "penang-mkt-chulia",
@@ -653,7 +680,7 @@
    "kids": "Legendär · Lok Lok Spieße & Pfannkuchen",
    "budget": "€",
    "pros": "Penang gilt als die Streetfood-Hauptstadt Asiens: Char Kway Teow aus dem Wok, Wan Tan Mee, Lok Lok Spieße & frische Säfte.",
-   "cons": "Nur relevant, wenn ihr Penang als Zwischenstopp aktiviert.",
+   "cons": "Abends voll und laut.",
    "subs": [
     [
      "Chulia Street Night Hawkers",
@@ -668,7 +695,7 @@
      "Überdachtes Hawker-Center mit Live-Musik (auch bei Regen super!)."
     ]
    ],
-   "why": "Falls ihr Penang wählt, sind diese beiden Straßen abends euer kulinarisches Wohnzimmer.",
+   "why": "Das Abendessen in George Town, in beiden Routen.",
    "src": "Gemini-Planer",
    "photo": {
     "file": "Char Kway Teow, Georgetown, Penang, Malaysia.JPG",

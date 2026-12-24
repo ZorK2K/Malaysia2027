@@ -21,12 +21,12 @@ Empfohlener Termin für die Wahl: Ende März 2027. Bis 20.08. und ab 29.08. sind
 | Datum | Route Kuching | Route Sabah |
 |---|---|---|
 | 15.–18.08. | Kuala Lumpur (3 Nächte) | Kuala Lumpur (3) |
-| 18.–20.08. | Cameron Highlands (2) | Cameron Highlands (2) |
-| 20.–28.08. | Penang (3), Damai-Strand (2), Kuching (3) | Sepilok (2), Kinabatangan (2), Kundasang (2), Kota Kinabalu (2) |
+| 18.–20.08. | George Town auf Penang (zusammen 4) | George Town auf Penang (2) |
+| 20.–28.08. | George Town bis 22.08., Damai-Strand (2), Kuching (4) | Sepilok (2), Kinabatangan (2), Kundasang (2), Kota Kinabalu (2) |
 | 28.–29.08. | Perhentian Besar | Kota Bharu (1) |
 | 29.08.–05.09. | Perhentian Besar (zusammen 8) | Perhentian Besar (7) |
 | 05.–07.09. | Kuala Lumpur (2) | Kuala Lumpur (2) |
-| Inlandsflüge | rund 1.000 € | rund 1.140 € |
+| Inlandsflüge | rund 1.090 € | rund 1.210 € |
 
 Details: `reiseplan/index.html` und Dashboard. Der ältere Entwurf mit nur einer Route steht noch in `plan/tag-fuer-tag-plan.md`.
 
@@ -47,9 +47,10 @@ Details: `reiseplan/index.html` und Dashboard. Der ältere Entwurf mit nur einer
 
 | Strecke | Datum | Flug | Preis |
 |---|---|---|---|
-| Kuching: Penang → Kuching | Mo 23.08. | AK5432 | 227 €, ⚠️ ca. 270 € mit zwei Koffern |
+| Beide: Kuala Lumpur → Penang | Mi 18.08. | Zug und Fähre, ca. 4 Std. (oder Flug, 146 €) | ca. 78 RM pro Erwachsenem |
+| Kuching: Penang → Kuching | So 22.08. | AK5432, 14:20 | 322 €, ⚠️ ca. 365 € mit zwei Koffern |
 | Kuching: Kuching → Kota Bharu | Sa 28.08. | AK5507 | 575 € mit zwei Koffern |
-| Sabah: Kuala Lumpur → Sandakan | Fr 20.08. | MH2668, 14:50 | 317 € |
+| Sabah: Penang → Sandakan über KL | Fr 20.08. | MH1143 + MH2668, 09:50–17:45 | 385 € mit Koffern |
 | Sabah: Kota Kinabalu → Kota Bharu | Sa 28.08. | AK5345, 17:40–20:15 | 676 € mit zwei Koffern |
 | Beide: Kota Bharu → Subang (KL) | So 05.09. | MH5311 | 146 € |
 

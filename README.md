@@ -32,12 +32,12 @@ kann jederzeit einsteigen und weiterplanen.
 | Datum | Route Kuching | Route Sabah |
 |---|---|---|
 | 15.–18.08. | Kuala Lumpur (3 Nächte) | Kuala Lumpur (3) |
-| 18.–20.08. | Cameron Highlands (2) | Cameron Highlands (2) |
-| 20.–28.08. | Penang (3), Damai-Strand (2), Kuching (3) | Sepilok (2), Kinabatangan (2), Kundasang (2), Kota Kinabalu (2) |
+| 18.–20.08. | George Town auf Penang (zusammen 4) | George Town auf Penang (2) |
+| 20.–28.08. | George Town bis 22.08., Damai-Strand (2), Kuching (4) | Sepilok (2), Kinabatangan (2), Kundasang (2), Kota Kinabalu (2) |
 | 28.–29.08. | Perhentian Besar | Kota Bharu (1) |
 | 29.08.–05.09. | Perhentian Besar (zusammen 8) | Perhentian Besar (7) |
 | 05.–07.09. | Kuala Lumpur (2) | Kuala Lumpur (2) |
-| Inlandsflüge | rund 1.000 € | rund 1.140 € |
+| Inlandsflüge | rund 1.090 € | rund 1.210 € |
 
 Gewählt wird später, empfohlen bis Ende März 2027.
 

@@ -2,6 +2,8 @@
 
 **Stand: 24.12.2026** · Die Familie hält beide Routen offen und entscheidet später. Preise für 2 Erwachsene und 2 Kinder.
 
+> **Nachtrag 24.12.2026:** Die Cameron Highlands sind gestrichen. Dafür gibt es ab 18.08. George Town auf Penang, 4 Nächte in der Route Kuching und 2 in der Route Sabah. Aktuelle Nächte und Flüge stehen in `docs/stand-der-planung.md`. Die Tabellen unten zeigen den Stand davor.
+
 ## Kurzfazit
 
 Festland und Borneo passen in 23 Nächte, wenn auf Borneo nur eine Gegend besucht wird. Vorschlag: Kuching in Sarawak statt Ost-Sabah. Der fertige Plan steht in `reiseplan/index.html`.

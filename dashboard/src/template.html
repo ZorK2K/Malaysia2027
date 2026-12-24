@@ -255,14 +255,17 @@ const commons=t=>'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(t
 const photoSrc=id=>'photos/'+id+'.jpg';
 
 /* ---------- state ---------- */
-const S={votes:{},notes:{},nights:{},opt:{},variant:'B',stopNotes:{},msgs:[],route:'K',plans:{},alt:null};
+const S={votes:{},notes:{},nights:{},opt:{},variant:'B',stopNotes:{},msgs:[],route:'K',plans:{},alt:null,v:2};
 /* Zwei Routen (K = Kuching, S = Sabah). Nächte und Optionen gelten je Route, Stimmen und Notizen für beide. */
 const BASE=R.stops.map(s=>({...s}));
 const defPlan=k=>{const r=R.routes[k],p={nights:{},opt:{}};for(const s of BASE){p.nights[s.id]=r.n[s.id]??s.n;p.opt[s.id]=!s.opt||r.on.includes(s.id)}return p};
 for(const k in R.routes)S.plans[k]=defPlan(k);
 /* Nächte und Optionen aus der Zeit vor den zwei Routen: bleiben erhalten (alt); eigene Änderungen gelten für Route Sabah. */
 const ALT_N={kl1:3,melaka:1,ch:3,ipoh:1,penang:2,sepilok:2,kina:2,kundasang:2,kk:2,bade:7,kl2:2},ALT_OPT=['melaka','ipoh','penang'];
+/* Stand 2 (24.12.2026): George Town statt Cameron Highlands. Unveränderte alte Vorgaben auf die neuen setzen, eigene Änderungen behalten. */
+function toV2(x){const K=x.plans.K,S2=x.plans.S;if(K&&K.nights){if(K.nights.penang===3)K.nights.penang=4;if(K.nights.kuching===3)K.nights.kuching=4}if(S2&&S2.opt&&S2.opt.penang===false)S2.opt.penang=true}
 function adopt(x){
+  if(x.plans&&x.v!==2){x=JSON.parse(JSON.stringify(x));toV2(x)}
   if(x.plans){for(const k in R.routes){const p=x.plans[k]||{};S.plans[k]={nights:{...S.plans[k].nights,...p.nights},opt:{...S.plans[k].opt,...p.opt}}}if(R.routes[x.route])S.route=x.route;if(x.alt)S.alt=x.alt}
   else if(x.nights&&x.opt){S.alt={nights:x.nights,opt:x.opt,variant:x.variant||'B'};
     for(const id in ALT_N){if(x.nights[id]!==undefined&&x.nights[id]!==ALT_N[id])S.plans.S.nights[id]=x.nights[id];if(x.opt[id]!==undefined&&x.opt[id]!==!ALT_OPT.includes(id))S.plans.S.opt[id]=x.opt[id]}}
@@ -287,7 +290,7 @@ async function write(path,data){
   finally{busy[path]=false}
 }
 const timers={};const later=(k,fn,ms=700)=>{clearTimeout(timers[k]);timers[k]=setTimeout(fn,ms)};
-const planDoc=()=>({route:S.route,plans:S.plans,...(S.alt?{alt:S.alt}:{}),variant:S.variant,stopNotes:S.stopNotes,geaendert:new Date().toISOString()});
+const planDoc=()=>({v:2,route:S.route,plans:S.plans,...(S.alt?{alt:S.alt}:{}),variant:S.variant,stopNotes:S.stopNotes,geaendert:new Date().toISOString()});
 function setVote(id,v){S.votes[id]=S.votes[id]===v?'':v;const it=ITEMS.find(i=>i.id===id);
   write('entscheidungen/'+id,{wahl:S.votes[id],notiz:S.notes[id]||'',titel:it.title,geaendert:new Date().toISOString()});renderAll()}
 function setNote(id,t){S.notes[id]=t;const it=ITEMS.find(i=>i.id===id);
@@ -298,7 +301,7 @@ const savePlan=()=>later('plan',()=>write('plan/route',planDoc()),400);
 const dayMs=864e5;const d0=new Date(R.start+'T12:00:00');
 const fmt=d=>WD[d.getDay()]+' '+String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')+'.';
 function order(){const ids=R.routes[S.route].order;
-  if(V()==='C')return ['kl1','melaka','ch','ipoh','penang','kk','kundasang','sepilok','kina','bade','kl2'];return V()==='B'?ids:ids.filter(i=>i!=='kbr')}
+  if(V()==='C')return ['kl1','melaka','ipoh','penang','kk','kundasang','sepilok','kina','bade','kl2'];return V()==='B'?ids:ids.filter(i=>i!=='kbr')}
 function legs(){let t=0;const out=[];
   for(const id of order()){const s=R.stops.find(x=>x.id===id);const on=S.opt[id];const n=on?S.nights[id]:0;
     const a=new Date(d0.getTime()+t*dayMs);t+=n;const b=new Date(d0.getTime()+t*dayMs);out.push({s,on,n,a,b})}
@@ -356,7 +359,7 @@ function drawMap(vbIn){
   const {out}=legs();const act=out.filter(l=>l.on&&l.n>0);
   let route='';const rp=act.map(l=>P(...stopPos(l.s)));
   for(let i=0;i<rp.length-1;i++){const [x1,y1]=rp[i],[x2,y2]=rp[i+1];const dist=Math.hypot(x2-x1,y2-y1);if(dist<2)continue;
-    const fly=dist>250;const mx=(x1+x2)/2,my=(y1+y2)/2-(fly?dist*0.18:0);
+    const fly=dist>280;const mx=(x1+x2)/2,my=(y1+y2)/2-(fly?dist*0.18:0);
     route+=`<path d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" fill="none" stroke="${fly?'var(--hib)':'var(--sea)'}" stroke-width="${2.2*u}" stroke-dasharray="${fly?6*u+' '+5*u:'none'}" opacity=".85"/>`}
   const boxes=uiBoxes();
   /* Stationen (doppelte Orte wie KL Anfang/Ende zusammenfassen) */

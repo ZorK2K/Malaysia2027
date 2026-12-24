@@ -20,13 +20,14 @@
 - [ ] Reise- und Auslandskrankenversicherung: Gilt sie in Ost-Sabah trotz AA-Hinweis?
 - [ ] Inlandsflüge buchen, sobald das Badefinale steht (direkt bei Malaysia Airlines / AirAsia oft günstiger; Gepäck mitbuchen).
 - [ ] Kinabatangan-Lodges anfragen, sobald Preise 2027 stehen (Hochsaison bis 31.08.).
-- [ ] Unterkünfte für KL, Cameron Highlands, Kundasang, Kota Kinabalu und Perhentian suchen.
+- [ ] Unterkünfte für KL, George Town, Kundasang, Kota Kinabalu und Perhentian suchen.
 - [ ] Unterkunft auf Perhentian Besar bis Ende Februar 2027 buchen (Schulferien und Nationalfeiertag).
 - [ ] Schnuppertauchen für Kinder ab 8 Jahren bei Universal Diver (Perhentian Besar) anfragen (April bis Juni 2027).
 - [ ] Kurz vor Abreise: AA-Hinweise erneut prüfen; digitale Einreisekarte (MDAC) 3 Tage vorher ausfüllen.
 
 ## Erledigt
 
+- [x] Cameron Highlands gestrichen, dafür George Town mit Street Art – 24.12.2026
 - [x] Tauchen und Schnorcheln mit Kindern – 24.12.2026
 - [x] Schulferien 2027 geprüft: 27.08.–04.09. (Kelantan, Terengganu, Kedah), 28.08.–05.09. (übrige Staaten) – 24.12.2026
 - [x] Route im Entwurf (23 Nächte) – 07.12.2026
