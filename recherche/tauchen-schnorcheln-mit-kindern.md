@@ -7,7 +7,7 @@
 ## Kurzfazit
 
 - **Hauptziel bleibt Perhentian Besar.** Die Kinder können vom Strand aus schnorcheln, ein Elternteil taucht für rund 25 € pro Tauchgang.
-- **Mit Flasche tauchen geht für die Kinder 2027 noch nicht.** Bei PADI beginnt das mit 8 Jahren. Das 7-jährige Kind kann aber ein Schnorchelprogramm machen, falls eine Tauchschule es anbietet.
+- **Schnuppertauchen mit Flasche geht ab 8 Jahren** („Bubblemaker“ von PADI, höchstens 2 m tief). Auf Perhentian Besar gibt es das bei Universal Diver direkt am Hausriff, rund 62 €. Jüngere Kinder schnorcheln.
 - **Früh buchen, und zwar die Unterkunft.** Die Badewoche (29.08. bis 05.09.2027) liegt genau in den malaysischen Schulferien, dazu kommt am 31.08. der Nationalfeiertag. Unterkunft am besten bis Ende Februar 2027 festmachen. Tauchgänge brauchen viel weniger Vorlauf.
 - **Kota Kinabalu ist gut für einen einzelnen Tauch- oder Schnorcheltag**, der im Plan ohnehin am 28.08. steht.
 - **Sipadan, Mabul und Semporna bleiben draußen.** Das Auswärtige Amt rät weiter dringend von diesen Inseln ab (Stand 18.12.2026).
@@ -21,9 +21,25 @@
 | ab 8 Jahren | „Bubblemaker“ von PADI: Schnuppertauchen bis 2 m Tiefe [3] | Tauchschein |
 | ab 10 Jahren | Kindertauchschein (Junior Open Water), mit 10 und 11 Jahren bis 12 m [3] | |
 
-- Falls das ältere Kind bis zur Reise doch schon 8 wird, ist ein Bubblemaker möglich. Belegt habe ich ihn in Kota Kinabalu (Sunnyreef, ab 8 Jahren [4]).
-- Laut Divernet nimmt die Tauchschule Ombak auf den Perhentians Kinder schon ab 6 Jahren in SSI-Kurse [5]. ⚠️ Was genau sie mit 7 anbieten, müsste man dort anfragen.
+- Laut Divernet nimmt die Tauchschule Ombak auf den Perhentians Kinder schon ab 6 Jahren in SSI-Kurse [5]. ⚠️ Was genau sie unter 8 Jahren anbieten, müsste man dort anfragen.
 - Taucht ein Elternteil, muss der andere die Kinder im Wasser betreuen. ⚠️ Auf einem gemeinsamen Boot ist das für einen Erwachsenen mit zwei kleinen Kindern anstrengend. Einfacher: morgens taucht einer, die Kinder bleiben am Strand, nachmittags gehen alle zusammen ins Wasser.
+
+## Schnuppertauchen ab 8 Jahren (Bubblemaker)
+
+**Regeln:** Mindestalter 8 Jahre, höchstens 2 m tief. Das Kind muss sich im Wasser wohlfühlen, muss aber kein guter Schwimmer sein. Es ist ein Erlebnis und kein Tauchschein [29][31]. Ein Elternteil unterschreibt, dazu kommt ein Gesundheitsfragebogen [4]. Bei einem „Ja“ darin verlangt zum Beispiel Downbelow die Unterschrift eines Arztes [31].
+
+| Anbieter | Ort | Ablauf | Preis pro Kind |
+|---|---|---|---|
+| **Universal Diver** ⭐ | Perhentian Besar | 8 bis 9 Jahre, ca. 2 Stunden, ein Tauchgang am Hausriff, Ausrüstung dabei [30] | 280 RM plus 8 % Steuer = ca. 302 RM, **rund 62 €**; weiterer Tauchgang 150 RM plus Steuer |
+| YBD Dive Centre | Perhentian-Inseln (⚠️ welche der beiden, vorher klären) | bis 2 Stunden, im Pool oder im Meer, Voranmeldung nötig [32] | 250 RM im Pool, 350 RM im Meer (51 / 71 €) |
+| Downbelow | Gaya Island bei Kota Kinabalu | ganzer Tag, Abholung 08:15, zurück 16:30, laut Ablauf bis zu 3 kurze Tauchgänge, Mittagessen dabei [31] | nicht angegeben, anfragen |
+| Sunnyreef | Kota Kinabalu | ca. 1 Tag, höchstens 2 Kinder pro Lehrer, **keine Stornierung oder Umbuchung** [4] | nicht angegeben, anfragen |
+
+**Empfehlung: Universal Diver auf Perhentian Besar.** Es dauert nur zwei Stunden, ist direkt an der Insel, und bei schlechtem Wetter lässt es sich während der Badewoche leichter verschieben ⚠️. Den Tag in der ersten Hälfte der Woche einplanen.
+
+**Weniger passend: Kota Kinabalu am 28.08.** Das wäre ein voller Tag, und am nächsten Morgen um 10:10 geht der Flug. Downbelow taucht laut Ablauf mittags zweimal, der dritte Termin um 14 Uhr kann auch Schnorcheln sein. Der Abstand von 18 Stunden wäre dann knapp eingehalten.
+
+**Vorher zu klären:** Preis und Angebot für 2027, wie viele Kinder ein Lehrer betreut, passende Maske und Weste in Kindergröße, Sprache (Universal Diver nennt Englisch, Mandarin und Malaiisch [18]). Zu Hause einmal Maske und Schnorchel im Schwimmbad üben. Den Fragebogen vorab schicken lassen; bei Asthma, Ohrproblemen oder Ähnlichem vorher zum Kinderarzt. Mit Schnupfen nicht tauchen ⚠️.
 
 ## Die Gebiete im Vergleich
 
@@ -88,7 +104,7 @@ Die Ferien 2027 stehen fest: Kelantan und Terengganu haben vom 27.08. bis 04.09.
 |---|---|---|
 | **Unterkunft Perhentian Besar** | **Januar bis Ende Februar 2027** | Quellen nennen 2 bis 3 Monate [26], 3 bis 4 Monate [16] oder 5 bis 6 Monate [27] Vorlauf. Wegen der Ferien und als Familie den längsten Wert nehmen |
 | **Flüge nach und von Kota Bharu** | zusammen mit der Unterkunft | ⚠️ In den Ferien voraussichtlich gefragter |
-| **Kinderprogramm und Tauchschule** | ⚠️ April bis Juni 2027 per Nachricht anfragen | Klären: Angebot für 7-Jährige, Westen in Kindergröße, Sprache |
+| **Bubblemaker (ab 8 Jahren)** | ⚠️ April bis Juni 2027 anfragen und reservieren | Schulferien; YBD vergibt Plätze nach Reihenfolge der Anmeldung [32] |
 | **Einzelne Tauchgänge und Schnorcheltouren** | ⚠️ ein paar Tage bis zwei Wochen vorher | Mehrere Tauchschulen vor Ort |
 | **Tauchtag Kota Kinabalu** | ⚠️ 2 bis 4 Wochen vorher | Ferienbeginn am 28.08. |
 | **Sipadan (nur zur Info)** | 6 bis 12 Monate vorher | Genehmigung 450 RM pro Tag, Advanced-Schein Pflicht [28] |
@@ -105,8 +121,7 @@ Bleibt die Insel am Ende, ist das machbar, wenn die Unterkunft früh gebucht wir
 ## Noch offen
 
 1. Hat der tauchende Elternteil einen Schein, welchen, und wann war der letzte Tauchgang? Nach langer Pause ist ein Auffrischungstauchgang üblich (ca. 180 RM [17]).
-2. Wann wird das ältere Kind 8?
-3. Können beide Kinder schwimmen, und haben sie schon mit Maske geschnorchelt?
+2. Können beide Kinder schwimmen, und haben sie schon mit Maske geschnorchelt?
 
 ## Quellen
 
@@ -140,5 +155,9 @@ Alle abgerufen am 24.12.2026. Manche Seiten lagen nur als wenige Tage oder Woche
 26. [Perhentian Islands Guide: Unterkünfte](https://www.perhentianislands.my/accommodation-guide/)
 27. [Tripadvisor-Forum: Perhentian im August](https://www.tripadvisor.com/ShowTopic-g304003-i10681-k10589686-Perhentian_islands_in_August_sold_out-Pulau_Perhentian_Besar_Perhentian_Islands_Terenggan.html) (rund 9 Jahre alt)
 28. [Borneo Dream: Sipadan-Genehmigung](https://www.borneodream.com/sipadan-permit-rules/)
+29. [PADI: Altersgrenzen und Regeln](https://www.padi.com/blog/padi-diving-restrictions/)
+30. [Universal Diver: Schnuppertauchen und Bubblemaker](https://www.universaldiver.net/copy-of-discover-scuba-1)
+31. [Downbelow: Bubblemaker bei Kota Kinabalu](https://www.downbelowadventures.com/product/padi-bubblemaker-for-kids-manukan-island/)
+32. [YBD Dive Centre: Bubblemaker](https://ybddivecentre.com/index.php/bubblemaker/)
 
 Sicherheitshinweis: [Auswärtiges Amt, Malaysia](https://www.auswaertiges-amt.de/DE/Laenderinformationen/00-SiHi/MalaysiaSicherheit.html), Stand 18.12.2026.

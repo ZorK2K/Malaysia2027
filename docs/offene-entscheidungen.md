@@ -22,7 +22,7 @@
 - [ ] Kinabatangan-Lodges anfragen, sobald Preise 2027 stehen (Hochsaison bis 31.08.).
 - [ ] Unterkünfte für KL, Cameron Highlands, Kundasang, Kota Kinabalu und Perhentian suchen.
 - [ ] Unterkunft auf Perhentian Besar bis Ende Februar 2027 buchen (Schulferien und Nationalfeiertag).
-- [ ] Tauchschule wegen Programm für das 7-jährige Kind anfragen (April bis Juni 2027).
+- [ ] Schnuppertauchen für Kinder ab 8 Jahren bei Universal Diver (Perhentian Besar) anfragen (April bis Juni 2027).
 - [ ] Kurz vor Abreise: AA-Hinweise erneut prüfen; digitale Einreisekarte (MDAC) 3 Tage vorher ausfüllen.
 
 ## Erledigt
