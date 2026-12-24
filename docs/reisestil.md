@@ -27,7 +27,7 @@ Private Details stehen bewusst nicht hier, weil das Repository öffentlich ist.
 ## Was die Fotosammlungen zusätzlich zeigen
 
 - **Tiere brauchen Zeit.** In Costa Rica entstanden rund drei Viertel aller Motive an nur zwei Tagen: an Kolibri-Futterstellen und an einer Ara-Station.
-- **Licht zählt.** Sonnenaufgang, Abendlicht und blaue Stunde tauchen auf allen drei Reisen auf, mittags kaum Wichtiges.
+- **Licht zählt.** Sonnenaufgang, Abendlicht und blaue Stunde gehören zu den stärksten Landschafts- und Stadtbildern.
 - **Orte mit Menschen** sind wichtiger als reine Sehenswürdigkeiten: Märkte, Feste, Züge, Kinder am Wasser.
 - **Kleine Tiere im Dunkeln** wie Frösche und Krabben waren in Costa Rica ein eigenes starkes Motiv.
 
