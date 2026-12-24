@@ -1,7 +1,7 @@
 # Reisestil der Familie
 
 Stand: 24.12.2026. Grundlage: Reisetagebücher von drei Fernreisen (Costa Rica, Taiwan, Sri Lanka) eine Stichprobe der Reisefotos aus Taiwan und Sri Lanka
-und schriftliche Auswertungen der Fotosammlungen aller drei Reisen. Die Bilder dieser Sammlungen wurden dafür nicht noch einmal selbst angesehen.
+und schriftliche Auswertungen der Fotosammlungen aller drei Reisen. Zusätzlich wurden 237 Vorschaubilder aus allen drei Reisen angesehen (Auswahl, bevorzugt gut bewertete Bilder).
 Private Details stehen bewusst nicht hier, weil das Repository öffentlich ist.
 
 **Kurzfazit:** Aktiv und nah am Alltag im Land. Früh raus für Tiere und Aussicht, mittags Pause, abends Nachtmarkt oder kleines Lokal, dazwischen immer wieder Wasser.
@@ -30,6 +30,10 @@ Private Details stehen bewusst nicht hier, weil das Repository öffentlich ist.
 - **Licht zählt.** Sonnenaufgang, Abendlicht und blaue Stunde gehören zu den stärksten Landschafts- und Stadtbildern.
 - **Orte mit Menschen** sind wichtiger als reine Sehenswürdigkeiten: Märkte, Feste, Züge, Kinder am Wasser.
 - **Kleine Tiere im Dunkeln** wie Frösche und Krabben waren in Costa Rica ein eigenes starkes Motiv.
+- **Wasser ist immer dabei.** Die Kinder wirken dort besonders vergnügt, meist mit einfachen Dingen: Sand, Schaukel, flaches Wasser.
+- **Selbst etwas tun:** Hängebrücke, Felsen, offener Jeep und Zugtür.
+- **Aussicht** auf jeder Reise: Hängebrücken, Hochhaus, Felsen, Grate.
+- **Reisetage machen müde.** Schlafende Kinder sieht man vor allem dann. Nach Flügen einen ruhigen Tag einplanen.
 
 ## Regeln für den Plan
 
@@ -50,6 +54,7 @@ Private Details stehen bewusst nicht hier, weil das Repository öffentlich ist.
 | Fest der hungrigen Geister, 16.08.2027 [5] | Echtes Fest am ersten vollen Tag in Kuala Lumpur | Jetlag |
 | Teluk Keke, Perhentian Besar | Vom Strand erreichbar, geschützt, höchstens etwa 4 m tief [6] | Schildkröten nur mit Glück |
 | Schnuppertauchen für Kinder (PADI Bubblemaker) | Ab 8 Jahren, bis 2 m Tiefe [7] | Anbieter auf den Perhentians noch klären |
+| Cameron Highlands kürzen oder streichen | Teefelder und Hochland gab es gerade erst in Sri Lanka; die Nächte kämen Tieren oder Wasser zugute | Vorschlag, noch nicht entschieden |
 | Eine Nacht im Bako-Nationalpark | Nasenaffen früh morgens und spät nachmittags nahe der Unterkunft, geführte Nachtwanderung um 20 Uhr [8] | Zimmer sehr einfach und früh ausgebucht; Eignung für kleine Kinder klären |
 | Froschwanderung im Kubah-Nationalpark bei Kuching | Etwa 1,5 km im Dunkeln, über 50 Froscharten im Park [9] | Mindestalter und Termine beim Anbieter klären |
 | The Habitat, Penang Hill, am Abend | Hängebrücke in den Baumkronen, Brillenlanguren, Sonnenuntergangstour samstags und sonntags ab 17:30 Uhr [10] | Nur bei einem Penang-Aufenthalt am Wochenende |
