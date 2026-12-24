@@ -2,6 +2,7 @@
 
 Kurzes Protokoll, was wann gemacht wurde (neueste oben).
 
+- **24.12.2026** – Dritte Route „Kuala Lumpur und nur Borneo“ ergänzt, „nur Festland“ geprüft und gestrichen. Orang-Utan-Orte verglichen (`recherche/orang-utans-und-weitere-routen.md`).
 - **24.12.2026** – Cameron Highlands in beiden Routen gestrichen, dafür George Town auf Penang (4 oder 2 Nächte). Flüge neu geprüft.
 - **24.12.2026** – Beide Routen (Kuching und Sabah) als Alternativen ausgeplant. Dashboard mit Routenwechsel, Badezeiten und Ideenliste.
 - **24.12.2026** – Neuer Reiseplan (Vorschlag) mit Penang und Kuching statt Ost-Sabah: `reiseplan/`, Prüfung des alten Plans in `recherche/pruefung-route-dezember.md`.

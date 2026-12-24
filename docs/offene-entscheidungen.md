@@ -4,8 +4,8 @@
 
 ## Entscheidungen der Familie
 
-- [ ] **Badefinale festlegen.** Empfehlung: Perhentian Besar, in beiden Routen gleich.
-- [ ] **Route Kuching oder Route Sabah?** Beide sind ausgeplant (`reiseplan/`, Dashboard). Erst lesen, dann bis Ende März 2027 wählen.
+- [ ] **Badefinale festlegen.** Empfehlung: Perhentian Besar (Routen Kuching und Sabah).
+- [ ] **Route Kuching, Sabah oder nur Borneo?** Alle drei sind ausgeplant (`reiseplan/`, Dashboard). Erst lesen, dann bis Ende März 2027 wählen.
       Für Sabah vorher die Versicherung klären, weil das AA von der Ostküste abrät.
 - [ ] **Optionale Abstecher:** Ipoh, Melaka, Taman Negara – rein oder raus? (Penang ist in der Route Kuching dabei.)
 - [ ] **Bausteine im Dashboard** mit Ja / Vielleicht / Nein markieren (bisher steht nichts auf „Ja“).
@@ -27,6 +27,7 @@
 
 ## Erledigt
 
+- [x] „Nur Festland“ geprüft und gestrichen: Orang-Utans dort nur im Gehege – 24.12.2026
 - [x] Cameron Highlands gestrichen, dafür George Town mit Street Art – 24.12.2026
 - [x] Tauchen und Schnorcheln mit Kindern – 24.12.2026
 - [x] Schulferien 2027 geprüft: 27.08.–04.09. (Kelantan, Terengganu, Kedah), 28.08.–05.09. (übrige Staaten) – 24.12.2026

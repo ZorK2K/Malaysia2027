@@ -17,7 +17,8 @@ kann jederzeit einsteigen und weiterplanen.
 |---|---|
 | in 2 Minuten wissen, wo die Planung steht | [`docs/stand-der-planung.md`](docs/stand-der-planung.md) |
 | wissen, was noch entschieden werden muss | [`docs/offene-entscheidungen.md`](docs/offene-entscheidungen.md) |
-| beide Routen im Vergleich sehen | [`reiseplan/index.html`](reiseplan/index.html), Gründe in [`recherche/pruefung-route-dezember.md`](recherche/pruefung-route-dezember.md) |
+| die drei Routen im Vergleich sehen | [`reiseplan/index.html`](reiseplan/index.html), Gründe in [`recherche/pruefung-route-dezember.md`](recherche/pruefung-route-dezember.md) |
+| wissen, wo man Orang-Utans sieht und warum „nur Festland“ raus ist | [`recherche/orang-utans-und-weitere-routen.md`](recherche/orang-utans-und-weitere-routen.md) |
 | den Ablauf Tag für Tag sehen | [`plan/tag-fuer-tag-plan.md`](plan/tag-fuer-tag-plan.md) |
 | das Badefinale verstehen (Perhentian / KK / Semporna) | [`recherche/badefinale-vergleich.md`](recherche/badefinale-vergleich.md) |
 | Tauchen und Schnorcheln mit Kindern, Buchungsfristen | [`recherche/tauchen-schnorcheln-mit-kindern.md`](recherche/tauchen-schnorcheln-mit-kindern.md) |
@@ -27,17 +28,16 @@ kann jederzeit einsteigen und weiterplanen.
 | wissen, woher die Infos stammen | [`docs/quellen.md`](docs/quellen.md) |
 | als KI mitarbeiten | [`AGENTS.md`](AGENTS.md) |
 
-## Die Routen in Kürze (zwei Alternativen, je 23 Nächte)
+## Die Routen in Kürze (drei Alternativen, je 23 Nächte)
 
-| Datum | Route Kuching | Route Sabah |
-|---|---|---|
-| 15.–18.08. | Kuala Lumpur (3 Nächte) | Kuala Lumpur (3) |
-| 18.–20.08. | George Town auf Penang (zusammen 4) | George Town auf Penang (2) |
-| 20.–28.08. | George Town bis 22.08., Damai-Strand (2), Kuching (4) | Sepilok (2), Kinabatangan (2), Kundasang (2), Kota Kinabalu (2) |
-| 28.–29.08. | Perhentian Besar | Kota Bharu (1) |
-| 29.08.–05.09. | Perhentian Besar (zusammen 8) | Perhentian Besar (7) |
-| 05.–07.09. | Kuala Lumpur (2) | Kuala Lumpur (2) |
-| Inlandsflüge | rund 1.090 € | rund 1.210 € |
+| Datum | Route Kuching | Route Sabah | Kuala Lumpur und nur Borneo |
+|---|---|---|---|
+| 15.–18.08. | Kuala Lumpur (3 Nächte) | Kuala Lumpur (3) | Kuala Lumpur (3) |
+| 18.–28.08. | George Town (4), Damai-Strand (2), Kuching (4) | George Town (2), Sepilok (2), Kinabatangan (2), Kundasang (2), Kota Kinabalu (2) | Damai-Strand (2), Kuching (4), Mulu (3, ab 24.08.), Kundasang (2, ab 27.08.) |
+| 28.08.–05.09. | Perhentian Besar (8) | Kota Bharu (1), Perhentian Besar (7) | Insel Gaya (5, ab 29.08.), Kota Kinabalu (2) |
+| 05.–07.09. | Kuala Lumpur (2) | Kuala Lumpur (2) | Kuala Lumpur (2) |
+| Orang-Utans | Schutzgebiet Semenggoh | Schutzzentrum Sepilok und wilde Tiere am Kinabatangan | Schutzgebiet Semenggoh |
+| Inlandsflüge | rund 1.090 € | rund 1.210 € | rund 1.110 € |
 
 Gewählt wird später, empfohlen bis Ende März 2027.
 

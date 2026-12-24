@@ -120,7 +120,7 @@ details ul{margin:6px 0 0;padding-left:18px}
 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:8px 0;font-size:15px}
 dt{color:var(--mute)}dd{margin:0}
 /* variants */
-.rsw{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 10px}.rsw button{background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:var(--r);padding:12px 16px;text-align:left;display:grid;gap:3px;align-content:start;cursor:pointer}.rsw b{font:700 18px Outfit}.rsw span{font-size:14px;color:var(--mute)}.rsw button[aria-pressed=true]{border-color:#ffd166;box-shadow:0 0 0 3px #ffd166}.rsw b i{font:600 12px Outfit;background:#ffd166;color:#13231f;border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:2px;white-space:nowrap}.rnote{color:#fff;margin:4px 0 14px}.rnote a{color:#fff}[hidden]{display:none!important}
+.rsw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 10px}.rsw button{background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:var(--r);padding:12px 16px;text-align:left;display:grid;gap:3px;align-content:start;cursor:pointer}.rsw b{font:700 18px Outfit}.rsw span{font-size:14px;color:var(--mute)}.rsw button[aria-pressed=true]{border-color:#ffd166;box-shadow:0 0 0 3px #ffd166}.rsw b i{font:600 12px Outfit;background:#ffd166;color:#13231f;border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:2px;white-space:nowrap}.rnote{color:#fff;margin:4px 0 14px}.rnote a{color:#fff}[hidden]{display:none!important}
 .fact.gut{border-left-color:var(--yes)!important}#iName{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:9px 11px;font-size:16px;min-height:44px}
 .vars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
 .var{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:8px;align-content:start;text-align:left}
@@ -145,6 +145,9 @@ dt{color:var(--mute)}dd{margin:0}
 .status.on{opacity:1}
 @media (max-width:900px){.side{grid-template-columns:1fr}.vars,.claude{grid-template-columns:1fr}}
 @media (max-width:600px){.mapbox svg{aspect-ratio:.95}.zoom{right:10px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.zoom button{flex:none;padding:6px 11px}.legend{font-size:12px;gap:8px}}
+@media (max-width:700px){.rsw{grid-template-columns:1fr}}
+.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}.cmp>div{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:16px 18px;display:flex;flex-direction:column}.cmp>.on{border-color:var(--sea)}.cmp>div{min-width:0}.cmp dl{margin:10px 0 14px;display:grid;grid-template-columns:minmax(0,1fr);gap:9px}.cmp dt{font-size:13px;color:var(--mute)}.cmp dd{margin:0}.cmp button{margin-top:auto}.cmp .fz{font-weight:600;margin:4px 0 0}
+@media (max-width:760px){.cmp{grid-template-columns:1fr}}
 @media (max-width:600px){.rsw{gap:8px}.rsw button{padding:10px 12px}.rsw span{font-size:13px}.leg{grid-template-columns:1fr}.leg .move{grid-column:1}.kpi b{font-size:28px}.legend{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
@@ -160,13 +163,13 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
    </div>
    <div class="kpis" id="kpis"></div>
   </div>
-  <nav class="nav" aria-label="Bereiche"><a href="#route">Route & Nächte</a><a href="#bausteine">Ausflüge & Orte</a><a href="#badefinale">Badefinale</a><a href="#badezeit">Badezeit</a><a href="#claude">Für Claude</a><a href="#ideen">Ideen</a><a href="#wichtig">Wichtig</a></nav>
+  <nav class="nav" aria-label="Bereiche"><a href="#vergleich">Vergleich</a><a href="#route">Route & Nächte</a><a href="#bausteine">Ausflüge & Orte</a><a href="#badefinale">Badefinale</a><a href="#badezeit">Badezeit</a><a href="#claude">Für Claude</a><a href="#ideen">Ideen</a><a href="#wichtig">Wichtig</a></nav>
   <div class="rsw" id="routeSw" role="group" aria-label="Route wählen"></div>
-  <p class="small rnote">Bis 20. August und ab 29. August sind beide Routen gleich. Entscheiden müsst ihr erst bis Ende März 2027. <a href="https://claude.ai/artifact/XzkjA4VdPrBQZXhCcDY3Qg" target="_blank" rel="noopener">Vergleich und Lesetipps im Reiseplan</a></p>
+  <p class="small rnote">In allen drei Routen seht ihr echte Orang-Utans. Kuala Lumpur ist immer gleich, George Town und die Insel Perhentian sind es in Kuching und Sabah. Entscheiden müsst ihr erst bis Ende März 2027. <a href="https://claude.ai/artifact/XzkjA4VdPrBQZXhCcDY3Qg" target="_blank" rel="noopener">Vergleich und Lesetipps im Reiseplan</a></p>
   <div class="stage">
    <div class="mapbox">
     <div class="zoom" role="group" aria-label="Kartenausschnitt">
-     <button data-z="all" aria-pressed="true">Ganze Reise</button><button data-z="west">Halbinsel</button><button data-z="kl">Rund um KL</button><button data-z="sabah">Sabah</button><button data-z="kuching">Kuching</button><button id="mapBack" class="back" hidden>Zurück zur Übersicht</button>
+     <button data-z="all" aria-pressed="true">Ganze Reise</button><button data-z="west">Halbinsel</button><button data-z="kl">Rund um KL</button><button data-z="sabah">Sabah</button><button data-z="kuching">Kuching</button><button data-z="borneo">Borneo</button><button id="mapBack" class="back" hidden>Zurück zur Übersicht</button>
     </div>
     <svg id="map" viewBox="0 0 2020 672" role="img" aria-label="Karte von Malaysia mit der Reiseroute"></svg>
     <div class="legend"><span><i style="background:var(--sea)"></i>Station</span><span><i style="background:var(--yes)"></i>Ja</span><span><i style="background:var(--maybe)"></i>Vielleicht</span><span><i style="background:#fff;border:1px solid var(--mute)"></i>offen</span><span class="hint">Station antippen: Ausflüge dort sehen</span></div>
@@ -175,6 +178,12 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
   </div>
  </div>
 </header>
+
+<section class="band" id="vergleich" style="padding-bottom:0"><div class="wrap">
+ <h2>Drei Routen im Vergleich</h2>
+ <p class="mute">Orang-Utans im Wald gibt es in Malaysia nur auf Borneo, auf dem Festland leben sie im Gehege. Die Variante nur Festland ist deshalb raus. Flugpreise für alle vier Personen, Kiwi.com vom 24.12.2026.</p>
+ <div class="cmp" id="cmp"></div>
+</div></section>
 
 <section class="band" id="route"><div class="wrap">
  <h2>Route und Nächte</h2>
@@ -272,8 +281,8 @@ function adopt(x){
   if(x.variant)S.variant=x.variant;if(x.stopNotes)S.stopNotes={...x.stopNotes}}
 function useRoute(){S.nights=S.plans[S.route].nights;S.opt=S.plans[S.route].opt;const o=R.routes[S.route].stops;R.stops=BASE.map(s=>({...s,...o[s.id]}))}
 /* Mit Route Kuching endet die Reise immer auf Perhentian Besar. */
-const V=()=>S.route==='K'?'B':S.variant;
-const VAR=k=>{const v=R.variants[k];return S.route==='K'?{...v,flights:v.flightsK||v.flights,minus:v.minusK||v.minus,plan:v.planK||v.plan}:v};
+const V=()=>R.routes[S.route].vars?S.variant:'B';
+const VAR=k=>({...R.variants[k],...(R.routes[S.route].bade||{})});
 let db=null, mode='local';
 const LS='my27-v1';
 try{const o=JSON.parse(localStorage.getItem(LS)||'null');if(o){Object.assign(S,{votes:o.votes||{},notes:o.notes||{},msgs:o.msgs||[]});adopt(o)}}catch(e){}
@@ -317,12 +326,12 @@ function fitInfo(it){if(!it.days)return null;const L=legs().out.find(l=>l.s.id==
    Antippen einer Station zoomt hinein und zeigt ihre Ausflüge mit Namen. */
 const B=LAND.B,K=LAND.k;
 const P=(lat,lon)=>[(lon-B.x0)*100,(B.y1-lat)*100*K];
-const VB={all:[0,0,2020,672],west:[0,60,560,560],kl:[206,424,44,32],sabah:[1600,40,420,300],kuching:[1040,540,120,120]};
+const VB={all:[0,0,2020,672],west:[0,60,560,560],kl:[206,424,44,32],sabah:[1600,40,420,300],kuching:[1040,540,120,120],borneo:[1040,60,720,560]};
 const svg=$('#map');
 function fitVB(v){const w=svg.clientWidth||900,h=svg.clientHeight||360,a=w/h;let [x,y,W,H]=v;if(W/H<a){const n=H*a;x-=(n-W)/2;W=n}else{const n=W/a;y-=(n-H)/2;H=n}return [x,y,W,H]}
 let zoom='all',focus=null,sel={type:'stop',id:'kl1'},curVB=null,animId=0;
 function itemColor(id){const v=S.votes[id];return v==='ja'?'var(--yes)':v==='vielleicht'?'var(--maybe)':v==='nein'?'var(--no)':'#fff'}
-const SNAME={kl1:'Kuala Lumpur',kl2:'Kuala Lumpur',ch:'Cameron Highlands',kk:'Kota Kinabalu',penang:'Penang',damai:'Damai-Strand',kbr:'Kota Bharu',kina:'Kinabatangan'};
+const SNAME={kl1:'Kuala Lumpur',kl2:'Kuala Lumpur',ch:'Cameron Highlands',kk:'Kota Kinabalu',penang:'Penang',damai:'Damai-Strand',kbr:'Kota Bharu',kina:'Kinabatangan',gaya:'Insel Gaya',mulu:'Mulu'};
 const stopName=s=>s.id==='bade'?VAR(V()).place:(SNAME[s.id]||s.short);
 const itemShort=it=>it.short||it.title;
 function stopItems(id){const sid=id==='kl2'?'kl1':id==='bade'?'bade'+V():id;return ITEMS.filter(i=>i.stop===sid)}
@@ -359,7 +368,7 @@ function drawMap(vbIn){
   const {out}=legs();const act=out.filter(l=>l.on&&l.n>0);
   let route='';const rp=act.map(l=>P(...stopPos(l.s)));
   for(let i=0;i<rp.length-1;i++){const [x1,y1]=rp[i],[x2,y2]=rp[i+1];const dist=Math.hypot(x2-x1,y2-y1);if(dist<2)continue;
-    const fly=dist>280;const mx=(x1+x2)/2,my=(y1+y2)/2-(fly?dist*0.18:0);
+    const fly=dist>280||act[i-1]?.s.id==='mulu';const mx=(x1+x2)/2,my=(y1+y2)/2-(fly?dist*0.18:0);
     route+=`<path d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" fill="none" stroke="${fly?'var(--hib)':'var(--sea)'}" stroke-width="${2.2*u}" stroke-dasharray="${fly?6*u+' '+5*u:'none'}" opacity=".85"/>`}
   const boxes=uiBoxes();
   /* Stationen (doppelte Orte wie KL Anfang/Ende zusammenfassen) */
@@ -456,7 +465,7 @@ function renderRoute(){const {out,total}=legs();let k=0;
     ${live&&s.leg?`<div class="move">${esc(s.id==='bade'?VAR(V()).plan:s.leg)}</div>`:''}</div>`}).join('')}
 
 /* ---------- items ---------- */
-const inRoute=it=>!it.stop||order().includes(it.stop.startsWith('bade')?'bade':it.stop)&&(S.route!=='K'||!/^bade[AC]$/.test(it.stop));
+const inRoute=it=>!it.stop||order().includes(it.stop.startsWith('bade')?'bade':it.stop)&&(R.routes[S.route].vars||!/^bade[AC]$/.test(it.stop));
 let F={q:'',stop:'',cat:'',vote:''};
 function renderFilters(){$('#fStop').innerHTML='<option value="">Alle Stationen</option>'+R.stops.filter(s=>order().includes(s.id)).map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('')+'<option value="none">Ohne Station</option>';
   $('#fVote').innerHTML=[['','Alle'],['offen','Offen'],['ja','Ja'],['vielleicht','Vielleicht'],['nein','Nein']].map(([v,t])=>`<button type="button" class="chip" data-fv="${v}" aria-pressed="${F.vote===v}">${t}</button>`).join(' ')}
@@ -479,14 +488,14 @@ $('#fStop').addEventListener('change',e=>{F.stop=e.target.value;renderGrid()});
 $('#fCat').addEventListener('change',e=>{F.cat=e.target.value;renderGrid()});
 
 /* ---------- variants ---------- */
-function renderVars(){$('#varInfo').textContent=S.route==='K'?'8 Nächte, Sa 28.08. bis So 05.09. Mit Route Kuching endet die Reise auf Perhentian Besar. Andere Strände gibt es nur mit Route Sabah.':'7 Nächte, So 29.08. bis So 05.09. Flugkosten Inland für alle 4 (Kiwi-Suche: B vom 24.12.2026, A und C vom 07.12.2026). Antippen wählt die Variante, die Karte zeigt dann den Weg.';
-  $('#vars').innerHTML=Object.keys(R.variants).filter(k=>S.route==='S'||k==='B').map(k=>[k,VAR(k)]).map(([k,v])=>`<button type="button" class="var" data-var="${k}" aria-pressed="${V()===k}">
+function renderVars(){$('#varInfo').textContent=R.routes[S.route].badeInfo||'7 Nächte, So 29.08. bis So 05.09. Flugkosten Inland für alle 4 (Kiwi-Suche: B vom 24.12.2026, A und C vom 07.12.2026). Antippen wählt die Variante, die Karte zeigt dann den Weg.';
+  $('#vars').innerHTML=Object.keys(R.variants).filter(k=>R.routes[S.route].vars||k==='B'&&order().includes('bade')).map(k=>[k,VAR(k)]).map(([k,v])=>`<button type="button" class="var" data-var="${k}" aria-pressed="${V()===k}">
   ${v.recommended?'<span class="badge">Empfehlung</span>':v.warn?'<span class="badge warn">Sicherheitshinweis</span>':'<span class="badge" style="background:var(--mute)">Bequem</span>'}
   <h3>${k}: ${esc(v.name)}</h3><span class="price">${esc(v.flights)}</span><span class="small mute">Inlandsflüge${v.extraDay?', +1 Reisetag':''}</span>
   <span><b>Plus:</b> ${esc(v.plus)}</span><span><b>Minus:</b> ${esc(v.minus)}</span><span class="small mute">${esc(v.plan)}</span></button>`).join('')}
 
 /* ---------- claude ---------- */
-function summary(){const {out,total}=legs();let t='Reiseplan Malaysia 2027, Stand '+new Date().toLocaleString('de-DE')+'\n\n'+R.routes[S.route].name+' ('+total+' Nächte):\n';
+function summary(){const {out,total}=legs();let t='Reiseplan Malaysia 2027, Stand '+new Date().toLocaleString('de-DE')+'\n\n'+'Route '+R.routes[S.route].name+' ('+total+' Nächte):\n';
   for(const l of out)if(l.on&&l.n)t+='- '+fmt(l.a)+'–'+fmt(l.b)+' '+(l.s.id==='bade'?'Badefinale '+V()+' ('+VAR(V()).name+')':l.s.name)+', '+l.n+' N.'+(S.stopNotes[l.s.id]?' Notiz: '+S.stopNotes[l.s.id]:'')+'\n';
   for(const [lab,key] of [['Ja','ja'],['Vielleicht','vielleicht'],['Nein','nein']]){const l=ITEMS.filter(i=>S.votes[i.id]===key);if(l.length)t+='\n'+lab+': '+l.map(i=>i.title).join('; ')+'\n'}
   const n=ITEMS.filter(i=>S.notes[i.id]);if(n.length)t+='\nNotizen zu Orten:\n'+n.map(i=>'- '+i.title+': '+S.notes[i.id]).join('\n')+'\n';
@@ -517,7 +526,8 @@ $('#saison').innerHTML=R.saison.map(x=>`<div class="fact ${x.gut?'gut':''}"><b>$
 $('#credits').innerHTML=ITEMS.filter(i=>i.photo).map(i=>`<p>${esc(i.title)}: <a href="${commons(i.photo.file)}" target="_blank" rel="noopener">${esc(i.photo.file)}</a>, ${esc(i.photo.by)}, ${esc(i.photo.lic)}</p>`).join('');
 
 function renderSwitch(){$('#routeSw').innerHTML=Object.entries(R.routes).map(([k,v])=>`<button type="button" data-route="${k}" aria-pressed="${S.route===k}"><b>${esc(v.name)}${S.route===k?'<i>angezeigt</i>':''}</b><span>${esc(v.sub)}</span></button>`).join('');
-  document.querySelector('[data-z=sabah]').hidden=S.route!=='S';document.querySelector('[data-z=kuching]').hidden=S.route!=='K'}
+  for(const [z,k] of [['sabah','S'],['kuching','K'],['borneo','N']])document.querySelector(`[data-z=${z}]`).hidden=S.route!==k;
+  $('#cmp').innerHTML=R.vergleich.map(([k,rows,fz])=>`<div class="${S.route===k?'on':''}"><h3>${esc(R.routes[k].name)}</h3><p class="fz">${esc(fz)}</p><dl>${rows.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl><button type="button" class="btn ghost" data-route="${k}" ${S.route===k?'disabled':''}>${S.route===k?'Wird angezeigt':'Diese Route zeigen'}</button></div>`).join('')}
 function renderAll(){renderSwitch();renderKpis();renderRoute();renderGrid();renderVars();renderSide();renderClaude();drawMap()}
 
 /* ---------- events (delegated) ---------- */
@@ -525,7 +535,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
   if(t.dataset.vote){setVote(t.dataset.id,t.dataset.vote)}
   else if(t.dataset.n){const id=t.dataset.sid;S.nights[id]=Math.max(0,Math.min(10,S.nights[id]+ +t.dataset.n));if(R.stops.find(s=>s.id===id).opt&&S.nights[id]>0)S.opt[id]=true;savePlan();renderAll()}
   else if(t.dataset.route){if(t.dataset.route!==S.route){S.route=t.dataset.route;useRoute();sel={type:'stop',id:'kl1'};focus=null;zoom='all';F.stop='';savePlan();renderFilters();renderAll()}}
-  else if(t.dataset.var){const alt=S.variant,neu=t.dataset.var;if(S.route==='S'){if(alt==='B'&&neu!=='B')S.nights.bade+=S.nights.kbr;if(alt!=='B'&&neu==='B')S.nights.bade=Math.max(0,S.nights.bade-S.nights.kbr);S.variant=neu}savePlan();sel={type:'stop',id:'bade'};renderAll()}
+  else if(t.dataset.var){const alt=S.variant,neu=t.dataset.var;if(R.routes[S.route].vars){if(alt==='B'&&neu!=='B')S.nights.bade+=S.nights.kbr;if(alt!=='B'&&neu==='B')S.nights.bade=Math.max(0,S.nights.bade-S.nights.kbr);S.variant=neu}savePlan();sel={type:'stop',id:'bade'};renderAll()}
   else if(t.dataset.stopsel){select('stop',t.dataset.stopsel);document.querySelector('.stage').scrollIntoView({block:'start'})}
   else if(t.dataset.itemsel){select('item',t.dataset.itemsel)}
   else if(t.dataset.mapsel){select('item',t.dataset.mapsel);document.querySelector('.stage').scrollIntoView({block:'start'})}

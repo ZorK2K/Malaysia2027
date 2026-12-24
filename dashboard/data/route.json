@@ -114,6 +114,19 @@
    "legType": "flight"
   },
   {
+   "id": "mulu",
+   "name": "Mulu-Nationalpark",
+   "short": "Mulu",
+   "lat": 4.045,
+   "lon": 114.81,
+   "n": 3,
+   "pool": true,
+   "what": "Riesige Höhlen, mit dem Langboot zur Clearwater-Höhle, abends Millionen Fledermäuse.",
+   "stay": "Zum Beispiel Mulu Benarat Lodge (421 € für 3 Nächte, mit Pool) oder Mulu Marriott (1.199 €, Bewertung 9,0).",
+   "leg": "Fr 27.08.: Flug MY3252 Mulu 11:50 → Kota Kinabalu 12:45, 263 € mit Koffern. Dann 2 Std. Auto nach Kundasang.",
+   "legType": "flight"
+  },
+  {
    "id": "kina",
    "name": "Kinabatangan-Fluss",
    "short": "Kinabatangan",
@@ -137,6 +150,19 @@
    "what": "Blick auf den Mount Kinabalu, Kinabalu-Park, Desa-Milchfarm, Poring. Kühl (15–22 °C).",
    "stay": "Unterkunft mit Bergblick (noch offen).",
    "leg": "2 Std. Auto nach Kota Kinabalu, unterwegs Markt in Nabalu (Annahme 250–350 RM).",
+   "legType": "road"
+  },
+  {
+   "id": "gaya",
+   "name": "Insel Gaya bei Kota Kinabalu",
+   "short": "Gaya",
+   "lat": 6.015,
+   "lon": 116.04,
+   "n": 5,
+   "pool": true,
+   "what": "Baden und Schnorcheln vom Steg, Schnuppertauchen ab 8 Jahren. Das Riff ist mittelmäßig, je nach Strömung treibt Müll an.",
+   "stay": "Zum Beispiel Gayana Marine Resort (1.769 € für 5 Nächte, Preis für 31.08.–05.09.). Günstiger auf dem Festland: Shangri-La Tanjung Aru (1.133 €, 8,5), dann mit Tagesausflügen per Boot.",
+   "leg": "Fr 03.09.: mit dem Boot zurück in die Stadt.",
    "legType": "road"
   },
   {
@@ -214,10 +240,7 @@
    "recommended": true,
    "plus": "Bestes Wetter Ende August, Schildkröten und kleine Riffhaie direkt vor dem Strand, günstiges Tauchen.",
    "minus": "Eine Nacht in Kota Bharu. Schulferien und Merdeka (31.08.), deshalb bis Ende Februar 2027 buchen. Laut Reiseblog kein Geldautomat auf der Insel.",
-   "plan": "Sa 28.08. Direktflug KK → Kota Bharu (676 €), Nacht in Kota Bharu. So 29.08. Taxi und Boot. 7 Nächte Insel. So 05.09. MH5311 Kota Bharu 15:40 → KL-Subang 16:50, 146 €.",
-   "flightsK": "≈ 1.090 €",
-   "minusK": "Schulferien und Merdeka (31.08.), deshalb bis Ende Februar 2027 buchen. Laut Reiseblog kein Geldautomat auf der Insel.",
-   "planK": "Sa 28.08. vormittags Flug aus Kuching, mittags Taxi und Boot. 8 Nächte Insel. So 05.09. MH5311 Kota Bharu 15:40 → KL-Subang 16:50, 146 €."
+   "plan": "Sa 28.08. Direktflug KK → Kota Bharu (676 €), Nacht in Kota Bharu. So 29.08. Taxi und Boot. 7 Nächte Insel. So 05.09. MH5311 Kota Bharu 15:40 → KL-Subang 16:50, 146 €."
   },
   "C": {
    "name": "Semporna / Mabul",
@@ -243,11 +266,11 @@
   ],
   [
    "Entscheiden",
-   "Bis Ende Februar das buchen, was in beiden Routen gleich ist: Insel, Kuala Lumpur, George Town ab 18. August. Bis Ende März 2027 die Route wählen, dann die Borneo-Flüge buchen."
+   "Bis Ende Februar 2027 buchen: Kuala Lumpur (in allen Routen gleich) und die Insel Perhentian, außer ihr wollt nur Borneo. Bis Ende März die Route wählen, dann die übrigen Flüge buchen."
   ],
   [
    "Schulferien",
-   "28.08. bis 05.09.2027, in Kelantan und Terengganu schon ab 27.08. Das ist genau eure Inselzeit: Unterkunft bis Ende Februar 2027 buchen."
+   "28.08. bis 05.09.2027, in Kelantan und Terengganu schon ab 27.08. Das ist genau eure Zeit am Meer: Unterkunft bis Ende Februar 2027 buchen."
   ],
   [
    "Sicherheit",
@@ -259,7 +282,7 @@
   ],
   [
    "Einreise",
-   "Digitale Einreisekarte (MDAC) 3 Tage vor Ankunft online ausfüllen."
+   "Digitale Einreisekarte (MDAC) 3 Tage vor Ankunft online ausfüllen. Sarawak und Sabah stempeln bei der Einreise noch einmal, Pässe also auch auf Inlandsflügen dabeihaben."
   ],
   [
    "Essen mit Kindern",
@@ -268,8 +291,8 @@
  ],
  "routes": {
   "K": {
-   "name": "Route Kuching",
-   "sub": "4 Nächte George Town, Damai-Strand, Kuching. Kein Abraten des Auswärtigen Amts. Inlandsflüge rund 1.090 €.",
+   "name": "Kuching",
+   "sub": "George Town, Damai-Strand, Kuching, Insel. Orang-Utans halbwild, wenig Ortswechsel.",
    "order": [
     "kl1",
     "melaka",
@@ -294,11 +317,17 @@
      "stay": "Zum Beispiel The Century Hotel in der Altstadt (332 € für 4 Nächte, Bewertung 8,4) oder Courtyard by Marriott (468 €, 8,5), beide mit Pool.",
      "leg": "So 22.08.: Flug AK5432 Penang 14:20 → Kuching 16:20, 322 € (mit 2 Koffern geschätzt 365 €). Danach 45–60 Min. zum Damai-Strand."
     }
-   }
+   },
+   "bade": {
+    "flights": "≈ 1.090 €",
+    "minus": "Schulferien und Merdeka (31.08.), deshalb bis Ende Februar 2027 buchen. Laut Reiseblog kein Geldautomat auf der Insel.",
+    "plan": "Sa 28.08. vormittags Flug aus Kuching, mittags Taxi und Boot. 8 Nächte Insel. So 05.09. MH5311 Kota Bharu 15:40 → KL-Subang 16:50, 146 €."
+   },
+   "badeInfo": "8 Nächte, Sa 28.08. bis So 05.09. Mit dieser Route endet die Reise auf Perhentian Besar. Andere Strände gibt es nur mit der Route Sabah."
   },
   "S": {
-   "name": "Route Sabah",
-   "sub": "2 Nächte George Town, Sepilok, Kinabatangan, Mount Kinabalu. Das Auswärtige Amt rät von der Ostküste ab. Inlandsflüge rund 1.210 €.",
+   "name": "Sabah",
+   "sub": "George Town, Sepilok, Fluss, Mount Kinabalu, Insel. Meiste Tiere, aber das Auswärtige Amt rät von der Ostküste ab.",
    "order": [
     "kl1",
     "melaka",
@@ -332,7 +361,47 @@
      "stay": "Zum Beispiel The Century Hotel in der Altstadt (151 € für 2 Nächte, Bewertung 8,4) oder Courtyard by Marriott (236 €, 8,5), beide mit Pool.",
      "leg": "Fr 20.08.: Flug Penang 09:50 → Sandakan 17:45 mit Umstieg in KL (MH1143, MH2668), 385 € für alle 4 mit Koffern. Taxi nach Sepilok 30 Min."
     }
-   }
+   },
+   "vars": true
+  },
+  "N": {
+   "name": "KL und nur Borneo",
+   "sub": "Kuching, Höhlen von Mulu, Mount Kinabalu, Insel Gaya. Viel Natur, dafür das schwächere Meer.",
+   "order": [
+    "kl1",
+    "damai",
+    "kuching",
+    "mulu",
+    "kundasang",
+    "gaya",
+    "kk",
+    "kl2"
+   ],
+   "on": [],
+   "n": {
+    "kuching": 4
+   },
+   "stops": {
+    "kl1": {
+     "leg": "Mi 18.08.: Flug MH4660 Kuala Lumpur 08:30 → Kuching 10:20, 232 € für alle 4 mit Koffern. Danach 45–60 Min. zum Damai-Strand."
+    },
+    "damai": {
+     "what": "Zwei ruhige Tage am Meer gleich am Anfang. Kulturdorf Sarawak zu Fuß, Bootstour bei Santubong mit Delfinen und Nasenaffen.",
+     "leg": "Fr 20.08.: mittags nach Kuching, ca. 45 Min. mit dem Auto."
+    },
+    "kuching": {
+     "leg": "Di 24.08.: Flug MY3752 Kuching 09:45 → Mulu 11:25, 305 € für alle 4 mit Koffern."
+    },
+    "kundasang": {
+     "stay": "Zum Beispiel Suang Noh Homestay (90 € für 2 Nächte, Bewertung 8,8).",
+     "leg": "So 29.08.: 2 Std. Auto nach Kota Kinabalu, dann ca. 15 Min. Boot zur Insel Gaya."
+    },
+    "kk": {
+     "stay": "Zum Beispiel Horizon Hotel (163 € für 2 Nächte Ende August, Bewertung 8,6), mit Pool.",
+     "leg": "So 05.09.: Flug MH4456 Kota Kinabalu 10:10 → Kuala Lumpur 12:50, 312 € für alle 4 mit Koffern."
+    }
+   },
+   "badeInfo": "Diese Route endet nicht auf den Perhentian-Inseln. Die Tage am Meer liegen vom 29.08. bis 03.09. auf der Insel Gaya bei Kota Kinabalu."
   }
  },
  "saison": [
@@ -380,6 +449,122 @@
   [
    "Isla Guru, Pangkor",
    "https://islaguru.com/articles/pangkor-island-when-to-go"
+  ]
+ ],
+ "vergleich": [
+  [
+   "K",
+   [
+    [
+     "Orang-Utans",
+     "Schutzgebiet Semenggoh bei Kuching: ausgewilderte Tiere im Wald, Ranger erklären die Regeln. Zwei Besuche geplant"
+    ],
+    [
+     "Chance Ende August",
+     "Gut. An ruhigen Tagen 1 bis 3 Tiere, in guten Monaten 4 bis 8"
+    ],
+    [
+     "Mit euren Kindern",
+     "Einfach: kurzer Weg, etwa eine Stunde"
+    ],
+    [
+     "Wasser",
+     "Sehr gut: Schnorcheln vom Strand auf Perhentian"
+    ],
+    [
+     "Kultur",
+     "Stark: George Town und Kuching"
+    ],
+    [
+     "Stationen",
+     "6"
+    ],
+    [
+     "Inlandsflüge",
+     "3, rund 1.090 €"
+    ],
+    [
+     "Risiko",
+     "Rauch Ende August"
+    ]
+   ],
+   "Meine Empfehlung"
+  ],
+  [
+   "S",
+   [
+    [
+     "Orang-Utans",
+     "Schutzzentrum Sepilok mit Infos und Aufzuchtstation, danach wilde Tiere auf Flusstouren am Kinabatangan"
+    ],
+    [
+     "Chance Ende August",
+     "In Sepilok junge Tiere hinter Glas fast sicher, am Futterplatz ungewiss, weil dann Fruchtzeit ist. Am Fluss sah eine Lodge sie im Schnitt bei 62 %"
+    ],
+    [
+     "Mit euren Kindern",
+     "Gut: Sepilok einfach, am Fluss Boote ohne offizielles Mindestalter, aber früh und lang"
+    ],
+    [
+     "Wasser",
+     "Sehr gut: Schnorcheln vom Strand auf Perhentian"
+    ],
+    [
+     "Kultur",
+     "Mittel: George Town, Märkte"
+    ],
+    [
+     "Stationen",
+     "9"
+    ],
+    [
+     "Inlandsflüge",
+     "3, rund 1.210 €"
+    ],
+    [
+     "Risiko",
+     "Auswärtiges Amt rät von der Ostküste ab"
+    ]
+   ],
+   "Einzige Route mit wilden Orang-Utans"
+  ],
+  [
+   "N",
+   [
+    [
+     "Orang-Utans",
+     "Wie Kuching: Schutzgebiet Semenggoh, zwei Besuche. Keine Flusstour zu wilden Tieren"
+    ],
+    [
+     "Chance Ende August",
+     "Gut, wie in der Route Kuching"
+    ],
+    [
+     "Mit euren Kindern",
+     "Einfach. Nur Mulu hat lange Wege"
+    ],
+    [
+     "Wasser",
+     "Mittel: mäßiges Riff, im Schnitt 18 bis 22 Regentage im Monat"
+    ],
+    [
+     "Kultur",
+     "Mittel: Kuching und Kulturdorf"
+    ],
+    [
+     "Stationen",
+     "8"
+    ],
+    [
+     "Inlandsflüge",
+     "4, rund 1.110 €"
+    ],
+    [
+     "Risiko",
+     "Rauch, Regen, teure Insel"
+    ]
+   ],
+   "Für Natur statt Strand"
   ]
  ]
 }

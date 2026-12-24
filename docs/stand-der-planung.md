@@ -13,20 +13,19 @@
 
 - Noch nichts (keine Unterkünfte, keine Inlandsflüge).
 
-## Zwei Routen als Alternativen
+## Drei Routen als Alternativen
 
-Die Familie hält seit 24.12.2026 beide Routen offen und will erst Reiseführer, Berichte und Foren lesen.
-Empfohlener Termin für die Wahl: Ende März 2027. Bis 20.08. und ab 29.08. sind beide gleich.
+Die Familie hält seit 24.12.2026 mehrere Routen offen und will erst Reiseführer, Berichte und Foren lesen.
+Empfohlener Termin für die Wahl: Ende März 2027. Gesetzt ist: Die Familie will echte Orang-Utans sehen, im Schutzgebiet mit Infos oder auf einer Trekking- oder Flusstour. „Nur Festland“ ist deshalb gestrichen.
 
-| Datum | Route Kuching | Route Sabah |
-|---|---|---|
-| 15.–18.08. | Kuala Lumpur (3 Nächte) | Kuala Lumpur (3) |
-| 18.–20.08. | George Town auf Penang (zusammen 4) | George Town auf Penang (2) |
-| 20.–28.08. | George Town bis 22.08., Damai-Strand (2), Kuching (4) | Sepilok (2), Kinabatangan (2), Kundasang (2), Kota Kinabalu (2) |
-| 28.–29.08. | Perhentian Besar | Kota Bharu (1) |
-| 29.08.–05.09. | Perhentian Besar (zusammen 8) | Perhentian Besar (7) |
-| 05.–07.09. | Kuala Lumpur (2) | Kuala Lumpur (2) |
-| Inlandsflüge | rund 1.090 € | rund 1.210 € |
+| Datum | Route Kuching | Route Sabah | Kuala Lumpur und nur Borneo |
+|---|---|---|---|
+| 15.–18.08. | Kuala Lumpur (3 Nächte) | Kuala Lumpur (3) | Kuala Lumpur (3) |
+| 18.–28.08. | George Town (4), Damai-Strand (2), Kuching (4) | George Town (2), Sepilok (2), Kinabatangan (2), Kundasang (2), Kota Kinabalu (2) | Damai-Strand (2), Kuching (4), Mulu (3, ab 24.08.), Kundasang (2, ab 27.08.) |
+| 28.08.–05.09. | Perhentian Besar (8) | Kota Bharu (1), Perhentian Besar (7) | Insel Gaya (5, ab 29.08.), Kota Kinabalu (2) |
+| 05.–07.09. | Kuala Lumpur (2) | Kuala Lumpur (2) | Kuala Lumpur (2) |
+| Orang-Utans | Schutzgebiet Semenggoh | Schutzzentrum Sepilok und wilde Tiere am Kinabatangan | Schutzgebiet Semenggoh |
+| Inlandsflüge | rund 1.090 € | rund 1.210 € | rund 1.110 € |
 
 Details: `reiseplan/index.html` und Dashboard. Der ältere Entwurf mit nur einer Route steht noch in `plan/tag-fuer-tag-plan.md`.
 
@@ -52,7 +51,11 @@ Details: `reiseplan/index.html` und Dashboard. Der ältere Entwurf mit nur einer
 | Kuching: Kuching → Kota Bharu | Sa 28.08. | AK5507 | 575 € mit zwei Koffern |
 | Sabah: Penang → Sandakan über KL | Fr 20.08. | MH1143 + MH2668, 09:50–17:45 | 385 € mit Koffern |
 | Sabah: Kota Kinabalu → Kota Bharu | Sa 28.08. | AK5345, 17:40–20:15 | 676 € mit zwei Koffern |
-| Beide: Kota Bharu → Subang (KL) | So 05.09. | MH5311 | 146 € |
+| Kuching und Sabah: Kota Bharu → Subang (KL) | So 05.09. | MH5311 | 146 € |
+| Nur Borneo: Kuala Lumpur → Kuching | Mi 18.08. | MH4660, 08:30 | 232 € mit Koffern |
+| Nur Borneo: Kuching → Mulu | Di 24.08. | MY3752, 09:45 | 305 € mit Koffern |
+| Nur Borneo: Mulu → Kota Kinabalu | Fr 27.08. | MY3252, 11:50 | 263 € mit Koffern |
+| Nur Borneo: Kota Kinabalu → Kuala Lumpur | So 05.09. | MH4456, 10:10 | 312 € mit Koffern |
 
 ## Woher das alles kommt
 
