@@ -1,5 +1,7 @@
 # Malaysia & Borneo 2027 – Tag-für-Tag-Plan
 
+> **Hinweis (24.12.2026):** Älterer Entwurf mit nur einer Route. Aktuell sind die beiden Alternativen in `reiseplan/index.html`.
+
 **Familie:** 2 Erwachsene, 2 Kinder (4 und 7 Jahre) · **Reise:** Sa 14.08. bis Di 07.09.2027 · **23 Nächte vor Ort**
 **Stand:** 07.12.2026 · Preise für alle 4 Personen zusammen, wenn nicht anders angegeben.
 

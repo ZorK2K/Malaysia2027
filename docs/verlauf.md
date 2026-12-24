@@ -2,6 +2,7 @@
 
 Kurzes Protokoll, was wann gemacht wurde (neueste oben).
 
+- **24.12.2026** – Beide Routen (Kuching und Sabah) als Alternativen ausgeplant. Dashboard mit Routenwechsel, Badezeiten und Ideenliste.
 - **24.12.2026** – Neuer Reiseplan (Vorschlag) mit Penang und Kuching statt Ost-Sabah: `reiseplan/`, Prüfung des alten Plans in `recherche/pruefung-route-dezember.md`.
 - **24.12.2026** – Recherche Tauchen und Schnorcheln mit Kindern, Schulferien 2027 und Buchungsfristen ergänzt.
 - **24.12.2026** – Reisestil aus Reisetagebüchern und Fotos abgeleitet, mit neuen Ideen (`docs/reisestil.md`).

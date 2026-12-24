@@ -611,12 +611,12 @@
    "lat": 5.414,
    "lon": 100.333,
    "cat": "optional",
-   "tag": "Weggelassene Top-Alternative",
+   "tag": "Route Kuching · Kultur",
    "travel": "3 Std. ab Highlands (oder 1 Std. Flug ab KL)",
    "kids": "Super · Street-Art-Jagd & Standseilbahn",
    "budget": "€€",
    "pros": "Berühmte Wandbilder zum Suchen, Pfahlbauten am Meer (Clan Jetties) & steile Standseilbahn auf den Penang Hill.",
-   "cons": "Benötigt 2 zusätzliche Nächte, die sonst bei Borneo oder am Strand fehlen.",
+   "cons": "Nur in der Route Kuching mit 3 Nächten dabei. In der Route Sabah bräuchte es zwei zusätzliche Nächte.",
    "subs": [
     [
      "Street Art Schnitzeljagd (Armenian Street)",
@@ -624,14 +624,14 @@
     ],
     [
      "Penang Hill & The Habitat",
-     "Standseilbahn + Baumwipfelpfad mit Affen."
+     "Standseilbahn und Hängebrücke in den Baumkronen, Brillenlanguren. Samstags und sonntags Abendtour ab 17:30 Uhr, passt auf den 21. oder 22.08."
     ],
     [
      "Clan Jetties (Chew Jetty)",
      "Historische Holzdörfer auf Stelzen im Meer."
     ]
    ],
-   "why": "Bewusst weggelassen für ein ruhigeres Tempo – aber eure Top-Option für mehr Stadt, Kultur & Essen.",
+   "why": "Stadt, Kultur und Straßenessen an einem Ort.",
    "src": "Gemini-Planer",
    "photo": {
     "file": "Penang - Little Children on a Bicycle.JPG",
@@ -1407,7 +1407,12 @@
    "budget": "€€",
    "pros": "Nasenaffen und Bartschweine, dazu Strand und Wald. Am besten mit Führer.",
    "cons": "Krokodile: Baden verboten. Rückfahrt bis 15 Uhr.",
-   "subs": [],
+   "subs": [
+    [
+     "Eine Nacht im Park",
+     "Nasenaffen früh und spät nahe der Unterkunft, geführte Nachtwanderung um 20 Uhr. Sehr einfache Zimmer, früh ausgebucht. Eignung für das kleine Kind klären."
+    ]
+   ],
    "why": "Tiere und Bootsfahrt an einem Tag.",
    "src": "Recherche 24.12.2026",
    "photo": null,
@@ -1469,6 +1474,25 @@
    "src": "Recherche 24.12.2026",
    "photo": null,
    "short": "Höhlen"
+  },
+  {
+   "id": "sar-kubah",
+   "title": "Froschwanderung im Kubah-Nationalpark",
+   "stop": "kuching",
+   "lat": 1.61,
+   "lon": 110.197,
+   "cat": "optional",
+   "tag": "Route Kuching · Option",
+   "travel": "Auto ab Kuching",
+   "kids": "Etwa 1,5 km im Dunkeln",
+   "budget": "€€",
+   "pros": "Mit Führer nachts Frösche suchen, im Park leben über 50 Arten.",
+   "cons": "Mindestalter und Termine beim Anbieter klären. Es wird spät für das kleine Kind.",
+   "subs": [],
+   "why": "Für Fotos und als Abenteuer für das große Kind.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Frösche"
   },
   {
    "id": "sar-langhaus",

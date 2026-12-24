@@ -4,10 +4,10 @@
 
 ## Entscheidungen der Familie
 
-- [ ] **Badefinale festlegen.** Empfehlung: Perhentian Besar. Davon hängen die Inlandsflüge ab.
-- [ ] **Neue Route annehmen?** Kuching (Sarawak) statt Sepilok/Kinabatangan, Vorschlag in `reiseplan/`. Gründe in `recherche/pruefung-route-dezember.md`.
-- [ ] **Ost-Sabah ja oder nein?** (Sepilok, Kinabatangan) – AA rät ab. Erst Versicherung klären, dann entscheiden.
-- [ ] **Optionale Abstecher:** Ipoh, Penang, Melaka, Taman Negara – rein oder raus?
+- [ ] **Badefinale festlegen.** Empfehlung: Perhentian Besar, in beiden Routen gleich.
+- [ ] **Route Kuching oder Route Sabah?** Beide sind ausgeplant (`reiseplan/`, Dashboard). Erst lesen, dann bis Ende März 2027 wählen.
+      Für Sabah vorher die Versicherung klären, weil das AA von der Ostküste abrät.
+- [ ] **Optionale Abstecher:** Ipoh, Melaka, Taman Negara – rein oder raus? (Penang ist in der Route Kuching dabei.)
 - [ ] **Bausteine im Dashboard** mit Ja / Vielleicht / Nein markieren (bisher steht nichts auf „Ja“).
 - [ ] **Insel am Ende oder vor dem 27.08.?** Die Badewoche liegt genau in den Schulferien. → `recherche/tauchen-schnorcheln-mit-kindern.md`
 - [ ] **Pool im Badefinale wichtig?** Auf Perhentian haben nur wenige Unterkünfte einen Pool.

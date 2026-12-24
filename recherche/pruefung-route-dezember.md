@@ -1,6 +1,6 @@
 # Prüfung des Reiseplans und neue Route
 
-**Stand: 24.12.2026** · Vorschlag, von der Familie noch nicht entschieden. Preise für 2 Erwachsene und 2 Kinder.
+**Stand: 24.12.2026** · Die Familie hält beide Routen offen und entscheidet später. Preise für 2 Erwachsene und 2 Kinder.
 
 ## Kurzfazit
 
@@ -23,6 +23,10 @@ Festland und Borneo passen in 23 Nächte, wenn auf Borneo nur eine Gegend besuch
 - **Viele Wechsel:** acht Stationen, dazu ein sehr langer Reisetag am 21.08.
 - **Übersehener Direktflug:** Kota Kinabalu – Kota Bharu, AirAsia AK5345, 17:40–20:15 (gesehen für 28.08.2027 als Teil einer Verbindung ab Sandakan). Falls die alte Route bleibt, spart er den Umstieg in Kuala Lumpur.
 - **Schulferien 2027:** 28.08.–05.09., in Kelantan und Terengganu 27.08.–04.09. [4]
+
+## Route Sabah, verbessert
+
+Kuala Lumpur 3, Cameron Highlands 2, Sepilok 2, Kinabatangan 2, Kundasang 2, Kota Kinabalu 2, Kota Bharu 1, Perhentian Besar 7, Kuala Lumpur 2 Nächte. Der Direktflug Kota Kinabalu – Kota Bharu am Sa 28.08. spart den Umstieg in Kuala Lumpur. Zwischen 26. und 30.08. war er nur Donnerstag und Samstag zu finden. Mit Kuala Lumpur – Sandakan am 20.08. (317 €), dem Direktflug (676 €) und Kota Bharu – Subang (146 €) kosten die Inlandsflüge rund 1.140 €.
 
 ## Flüge der neuen Route (Kiwi.com, 24.12.2026)
 

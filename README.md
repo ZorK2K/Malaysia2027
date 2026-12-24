@@ -1,13 +1,13 @@
 # Malaysia & Borneo 2027 – Familienreise
 
-Planung einer Familienreise durch Malaysia und Borneo (Sabah), **Sa 14.08. bis Di 07.09.2027**.
+Planung einer Familienreise durch Malaysia und Borneo (Sarawak oder Sabah), **Sa 14.08. bis Di 07.09.2027**.
 Familie: 2 Erwachsene, 2 Kinder (2027 vier und sieben Jahre alt).
 
 Hier liegt alles, was bisher recherchiert und geplant wurde: Route, Tag-für-Tag-Plan, Vergleiche,
 Unterkünfte, ein interaktives Dashboard und die Quellen. Ziel: Ein Mensch oder eine andere KI
 kann jederzeit einsteigen und weiterplanen.
 
-> **Stand:** 08.12.2026 · **Gebucht ist noch nichts** (außer evtl. die Langstreckenflüge, siehe unten).
+> **Stand:** 24.12.2026 · **Gebucht ist noch nichts** (außer evtl. die Langstreckenflüge, siehe unten).
 
 ---
 
@@ -17,7 +17,7 @@ kann jederzeit einsteigen und weiterplanen.
 |---|---|
 | in 2 Minuten wissen, wo die Planung steht | [`docs/stand-der-planung.md`](docs/stand-der-planung.md) |
 | wissen, was noch entschieden werden muss | [`docs/offene-entscheidungen.md`](docs/offene-entscheidungen.md) |
-| den neuen Routenvorschlag (24.12.2026) sehen | [`reiseplan/index.html`](reiseplan/index.html), Gründe in [`recherche/pruefung-route-dezember.md`](recherche/pruefung-route-dezember.md) |
+| beide Routen im Vergleich sehen | [`reiseplan/index.html`](reiseplan/index.html), Gründe in [`recherche/pruefung-route-dezember.md`](recherche/pruefung-route-dezember.md) |
 | den Ablauf Tag für Tag sehen | [`plan/tag-fuer-tag-plan.md`](plan/tag-fuer-tag-plan.md) |
 | das Badefinale verstehen (Perhentian / KK / Semporna) | [`recherche/badefinale-vergleich.md`](recherche/badefinale-vergleich.md) |
 | Tauchen und Schnorcheln mit Kindern, Buchungsfristen | [`recherche/tauchen-schnorcheln-mit-kindern.md`](recherche/tauchen-schnorcheln-mit-kindern.md) |
@@ -27,17 +27,19 @@ kann jederzeit einsteigen und weiterplanen.
 | wissen, woher die Infos stammen | [`docs/quellen.md`](docs/quellen.md) |
 | als KI mitarbeiten | [`AGENTS.md`](AGENTS.md) |
 
-## Die Route in Kürze (Entwurf, 23 Nächte)
+## Die Routen in Kürze (zwei Alternativen, je 23 Nächte)
 
-| Nächte | Ort | Datum |
+| Datum | Route Kuching | Route Sabah |
 |---|---|---|
-| 3 | Kuala Lumpur | 15.–18.08. |
-| 3 | Cameron Highlands | 18.–21.08. |
-| 2 | Sepilok (Borneo) | 21.–23.08. |
-| 2 | Kinabatangan-Fluss | 23.–25.08. |
-| 2 + 2 | Kundasang, dann Kota Kinabalu | 25.–29.08. |
-| 7 | **Badefinale** – Empfehlung: Perhentian Besar | 29.08.–05.09. |
-| 2 | Kuala Lumpur (letzte Nacht am Flughafen) | 05.–07.09. |
+| 15.–18.08. | Kuala Lumpur (3 Nächte) | Kuala Lumpur (3) |
+| 18.–20.08. | Cameron Highlands (2) | Cameron Highlands (2) |
+| 20.–28.08. | Penang (3), Damai-Strand (2), Kuching (3) | Sepilok (2), Kinabatangan (2), Kundasang (2), Kota Kinabalu (2) |
+| 28.–29.08. | Perhentian Besar | Kota Bharu (1) |
+| 29.08.–05.09. | Perhentian Besar (zusammen 8) | Perhentian Besar (7) |
+| 05.–07.09. | Kuala Lumpur (2) | Kuala Lumpur (2) |
+| Inlandsflüge | rund 1.000 € | rund 1.140 € |
+
+Gewählt wird später, empfohlen bis Ende März 2027.
 
 Langstrecke: Oman Air, München Sa 14.08. 20:10 → Kuala Lumpur So 15.08. 20:05; zurück Di 07.09. 09:30.
 Ob diese Flüge schon gebucht sind, ist nicht belegt.
@@ -68,7 +70,7 @@ Vor dem Buchen mit der Reiseversicherung klären. Details: [`docs/sicherheit-und
 ## Dashboard benutzen
 
 - **Online (privat):** als Claude-Artifact „Malaysia & Borneo 2027“. Dort lassen sich Bausteine mit
-  Ja / Vielleicht / Nein markieren, Nächte ändern und Notizen schreiben. Die Auswahl wird im Artifact gespeichert.
+  Ja / Vielleicht / Nein markieren, zwischen den Routen wechseln, Nächte ändern, Notizen und Ideen schreiben. Die Auswahl wird im Artifact gespeichert.
 - **Lokal:** `dashboard/dist/index.html` im Browser öffnen (Fotos werden über `dist/photos` → `../../photos` geladen).
 - **Neu bauen** nach Änderungen an `dashboard/data/*.json` oder `dashboard/src/template.html`:
 
