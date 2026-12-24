@@ -368,7 +368,7 @@ function drawMap(vbIn){
   const {out}=legs();const act=out.filter(l=>l.on&&l.n>0);
   let route='';const rp=act.map(l=>P(...stopPos(l.s)));
   for(let i=0;i<rp.length-1;i++){const [x1,y1]=rp[i],[x2,y2]=rp[i+1];const dist=Math.hypot(x2-x1,y2-y1);if(dist<2)continue;
-    const fly=dist>280||act[i-1]?.s.id==='mulu';const mx=(x1+x2)/2,my=(y1+y2)/2-(fly?dist*0.18:0);
+    const fly=dist>280||act[i].s.id==='mulu';const mx=(x1+x2)/2,my=(y1+y2)/2-(fly?dist*0.18:0);
     route+=`<path d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" fill="none" stroke="${fly?'var(--hib)':'var(--sea)'}" stroke-width="${2.2*u}" stroke-dasharray="${fly?6*u+' '+5*u:'none'}" opacity=".85"/>`}
   const boxes=uiBoxes();
   /* Stationen (doppelte Orte wie KL Anfang/Ende zusammenfassen) */
