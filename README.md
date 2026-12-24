@@ -21,6 +21,7 @@ kann jederzeit einsteigen und weiterplanen.
 | den Ablauf Tag für Tag sehen | [`plan/tag-fuer-tag-plan.md`](plan/tag-fuer-tag-plan.md) |
 | das Badefinale verstehen (Perhentian / KK / Semporna) | [`recherche/badefinale-vergleich.md`](recherche/badefinale-vergleich.md) |
 | Tauchen und Schnorcheln mit Kindern, Buchungsfristen | [`recherche/tauchen-schnorcheln-mit-kindern.md`](recherche/tauchen-schnorcheln-mit-kindern.md) |
+| Schnorcheln ohne Boot, Unterkünfte auf Perhentian Besar | [`recherche/schnorcheln-ohne-boot-perhentian.md`](recherche/schnorcheln-ohne-boot-perhentian.md) |
 | Unterkünfte in Sepilok und am Kinabatangan | [`recherche/unterkuenfte-sepilok-kinabatangan.md`](recherche/unterkuenfte-sepilok-kinabatangan.md) |
 | die Sicherheitslage (Auswärtiges Amt) | [`docs/sicherheit-und-versicherung.md`](docs/sicherheit-und-versicherung.md) |
 | wissen, woher die Infos stammen | [`docs/quellen.md`](docs/quellen.md) |
