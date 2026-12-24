@@ -66,6 +66,8 @@ Im Oktober 2026 hieß es im Parlament, dass es den Riffen auch um Perhentian und
 
 ## Perhentian Besar im Detail
 
+Strände und Unterkünfte zum Schnorcheln ohne Boot, mit Tagesaufteilung: [eigene Übersicht](schnorcheln-ohne-boot-perhentian.md).
+
 **Vom Strand aus**
 - **Tuna Bay:** Sandstrand, leichter Einstieg. Unbedingt innerhalb der Bojen bleiben, davor fahren viele Boote. Teile des Riffs sind kaputt [6].
 - **Teluk Pauh (Perhentian Island Resort):** Hier grasen Grüne Meeresschildkröten [13]. Gäste berichten von vielen Ausflugsbooten am Morgen und Ruhe ab etwa 13 Uhr (Bewertung von 2017 [14]). Also lieber nachmittags ins Wasser.
