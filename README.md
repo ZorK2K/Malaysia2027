@@ -17,6 +17,7 @@ kann jederzeit einsteigen und weiterplanen.
 |---|---|
 | in 2 Minuten wissen, wo die Planung steht | [`docs/stand-der-planung.md`](docs/stand-der-planung.md) |
 | wissen, was noch entschieden werden muss | [`docs/offene-entscheidungen.md`](docs/offene-entscheidungen.md) |
+| den neuen Routenvorschlag (24.12.2026) sehen | [`reiseplan/index.html`](reiseplan/index.html), Gründe in [`recherche/pruefung-route-dezember.md`](recherche/pruefung-route-dezember.md) |
 | den Ablauf Tag für Tag sehen | [`plan/tag-fuer-tag-plan.md`](plan/tag-fuer-tag-plan.md) |
 | das Badefinale verstehen (Perhentian / KK / Semporna) | [`recherche/badefinale-vergleich.md`](recherche/badefinale-vergleich.md) |
 | Tauchen und Schnorcheln mit Kindern, Buchungsfristen | [`recherche/tauchen-schnorcheln-mit-kindern.md`](recherche/tauchen-schnorcheln-mit-kindern.md) |

@@ -5,6 +5,7 @@
 ## Entscheidungen der Familie
 
 - [ ] **Badefinale festlegen.** Empfehlung: Perhentian Besar. Davon hängen die Inlandsflüge ab.
+- [ ] **Neue Route annehmen?** Kuching (Sarawak) statt Sepilok/Kinabatangan, Vorschlag in `reiseplan/`. Gründe in `recherche/pruefung-route-dezember.md`.
 - [ ] **Ost-Sabah ja oder nein?** (Sepilok, Kinabatangan) – AA rät ab. Erst Versicherung klären, dann entscheiden.
 - [ ] **Optionale Abstecher:** Ipoh, Penang, Melaka, Taman Negara – rein oder raus?
 - [ ] **Bausteine im Dashboard** mit Ja / Vielleicht / Nein markieren (bisher steht nichts auf „Ja“).

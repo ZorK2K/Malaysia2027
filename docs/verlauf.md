@@ -2,6 +2,7 @@
 
 Kurzes Protokoll, was wann gemacht wurde (neueste oben).
 
+- **24.12.2026** – Neuer Reiseplan (Vorschlag) mit Penang und Kuching statt Ost-Sabah: `reiseplan/`, Prüfung des alten Plans in `recherche/pruefung-route-dezember.md`.
 - **24.12.2026** – Recherche Tauchen und Schnorcheln mit Kindern, Schulferien 2027 und Buchungsfristen ergänzt.
 - **08.12.2026** – Repository aufgeräumt: alle Arbeitsstände zusammengeführt, README, AGENTS.md, Übersichten in `docs/`,
   Gemini-Planer unter `quellen/`.

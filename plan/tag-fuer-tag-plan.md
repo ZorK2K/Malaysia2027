@@ -10,6 +10,8 @@
 >
 > **Passt zu den anderen Ergebnissen im Projekt:** Badefinale-Vergleich (`recherche/badefinale-vergleich.md`, Empfehlung Perhentian Besar) und Unterkünfte Sepilok/Kinabatangan (`recherche/unterkuenfte-sepilok-kinabatangan.md`).
 
+> **Hinweis vom 24.12.2026:** Es gibt einen neuen Vorschlag mit Kuching statt Ost-Sabah, siehe `reiseplan/index.html`. Dieser Plan bleibt als Alternative, bis die Familie entschieden hat.
+
 ---
 
 ## 1. Überblick
