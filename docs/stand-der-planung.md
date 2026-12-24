@@ -32,7 +32,7 @@ Optionale Abstecher, die noch im Gespräch sind: Ipoh, Penang (George Town), Mel
 - **Badefinale: Perhentian Besar** (Variante B). Bestes Wetter Ende August, flaches Schnorcheln vom Strand,
   günstiges Tauchen. Kostet einen Reisetag mehr. Kota Kinabalu ist die bequeme Reserve.
   Semporna/Mabul gestrichen (AA rät dringend ab, sehr teuer). → `recherche/badefinale-vergleich.md`
-- **Tauchen/Schnorcheln:** Kinder schnorcheln, ein Elternteil taucht (Flasche bei PADI erst ab 8 Jahren). Unterkunft auf Perhentian
+- **Tauchen/Schnorcheln:** Kinder schnorcheln, ein Elternteil taucht (Schnuppertauchen für Kinder ab 8 Jahren möglich). Unterkunft auf Perhentian
   bis Ende Februar 2027 buchen, weil Schulferien sind. → `recherche/tauchen-schnorcheln-mit-kindern.md`
 - **Sepilok:** Sepilok B&B, Familienzimmer, ca. 154 € für 2 Nächte, kostenlos stornierbar.
 - **Kinabatangan:** Borneo Natural Sukau Bilit Resort, 3 Tage/2 Nächte als Paket, ca. 580 € für alle 4.
