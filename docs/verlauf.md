@@ -3,6 +3,7 @@
 Kurzes Protokoll, was wann gemacht wurde (neueste oben).
 
 - **24.12.2026** – Reisestil aus Reisetagebüchern und Fotos abgeleitet, mit neuen Ideen (`docs/reisestil.md`).
+  Danach mit den Auswertungen der Fotosammlungen und drei weiteren Ideen ergänzt.
 - **08.12.2026** – Repository aufgeräumt: alle Arbeitsstände zusammengeführt, README, AGENTS.md, Übersichten in `docs/`,
   Gemini-Planer unter `quellen/`.
 - **07.12.2026** – Dashboard (Karte, 41 Bausteine, Ja/Vielleicht/Nein, Nächte, Notizen) mit 40 geprüften Fotos.
