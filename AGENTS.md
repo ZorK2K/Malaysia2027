@@ -24,6 +24,8 @@ Die Familie entscheidet selbst; deine Aufgabe ist recherchieren, vergleichen, Vo
 - Budget: untere Mittelklasse.
 - Lieblingsblog: betterbeyond.de; außerdem sommertage.com, kommwirmachendaseinfach.de, faszination-suedostasien.de.
 
+Ausführlich, mit Planungsregeln: `docs/reisestil.md`.
+
 ## Regeln
 
 - **Sprache:** Deutsch, einfach, kurze Sätze, kein Fachchinesisch.
