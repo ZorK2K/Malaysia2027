@@ -542,11 +542,11 @@
    "lon": 101.13,
    "cat": "optional",
    "tag": "Spontan-Stopp 1,5 Std.",
-   "travel": "1,5 Std. westlich unterhalb der Highlands",
+   "travel": "Zwischenstopp auf der Zugfahrt KL – Penang",
    "kids": "Gut · Versteckter Seegarten mit Schildkröten",
    "budget": "€",
    "pros": "Beeindruckende Höhlentempel (Kek Lok Tong, Sam Poh Tong, Ling Sen Tong) in steilen Kalksteinfelsen + Street Art in der Altstadt.",
-   "cons": "Mittags deutlich wärmer als oben in den Highlands.",
+   "cons": "Mittags heiß.",
    "subs": [
     [
      "Kek Lok Tong & Tasik Cermin",
@@ -561,7 +561,7 @@
      "Abendliche Garküchen-Straße in Ipoh."
     ]
    ],
-   "why": "Liegt direkt auf dem Weg von den Highlands Richtung Penang oder zurück nach KL.",
+   "why": "Liegt an der Bahnstrecke von KL nach Penang.",
    "src": "Gemini-Planer",
    "photo": {
     "file": "Ipoh Kek Lok Dong (8366358711).jpg",
@@ -594,7 +594,7 @@
      "Abends beleuchtete Thermalbecken."
     ]
    ],
-   "why": "Perfekter Bade- & Pool-Ausgleich, falls den Kindern in den kühlen Highlands das Wasser fehlt.",
+   "why": "Badetag, falls ihr die Zugfahrt nach Penang in Ipoh unterbrecht.",
    "src": "Gemini-Planer",
    "photo": {
     "file": "Lost Word of Tambun Main Entrance.JPG",
@@ -610,28 +610,36 @@
    "stop": "penang",
    "lat": 5.414,
    "lon": 100.333,
-   "cat": "optional",
-   "tag": "Weggelassene Top-Alternative",
-   "travel": "3 Std. ab Highlands (oder 1 Std. Flug ab KL)",
-   "kids": "Super · Street-Art-Jagd & Standseilbahn",
+   "cat": "draft",
+   "tag": "George Town · Street Art",
+   "travel": "Ab KL 4 Std. Zug und Fähre oder 1 Std. Flug",
+   "kids": "Super · Wandbilder suchen",
    "budget": "€€",
-   "pros": "Berühmte Wandbilder zum Suchen, Pfahlbauten am Meer (Clan Jetties) & steile Standseilbahn auf den Penang Hill.",
-   "cons": "Benötigt 2 zusätzliche Nächte, die sonst bei Borneo oder am Strand fehlen.",
+   "pros": "Wandbilder mit echten Fahrrädern und Schaukeln, 52 Eisenfiguren, dazu Häuser auf Stelzen im Hafen.",
+   "cons": "Früh gehen, mittags ist es heiß und vor den bekannten Bildern voll. Manche Bilder sind verblasst. Nicht auf die Fahrräder klettern lassen.",
    "subs": [
     [
-     "Street Art Schnitzeljagd (Armenian Street)",
-     "Kinder lieben es, die echten Fahrräder & Schaukeln in den Wandbildern zu suchen."
+     "Kinder auf dem Fahrrad",
+     "Armenian Street, das bekannteste Bild."
     ],
     [
-     "Penang Hill & The Habitat",
-     "Standseilbahn + Baumwipfelpfad mit Affen."
+     "Junge auf dem Motorrad",
+     "Lebuh Ah Quee, ganz in der Nähe."
     ],
     [
-     "Clan Jetties (Chew Jetty)",
-     "Historische Holzdörfer auf Stelzen im Meer."
+     "Kinder auf der Schaukel",
+     "Gat Lebuh Chulia, Richtung Hafen."
+    ],
+    [
+     "Chew Jetty",
+     "Häuser auf Stelzen, dort wohnen Leute, also leise sein."
+    ],
+    [
+     "Hin Bus Depot",
+     "Große Wandbilder in einem alten Busdepot, Mo bis Fr ab 12 Uhr, Sa und So ab 10 Uhr."
     ]
    ],
-   "why": "Bewusst weggelassen für ein ruhigeres Tempo – aber eure Top-Option für mehr Stadt, Kultur & Essen.",
+   "why": "Statt der Cameron Highlands: Ihr wolltet lieber Street Art als Teefelder.",
    "src": "Gemini-Planer",
    "photo": {
     "file": "Penang - Little Children on a Bicycle.JPG",
@@ -640,6 +648,25 @@
     "note": ""
    },
    "short": "Wandbilder"
+  },
+  {
+   "id": "penang-hill",
+   "title": "Penang Hill und The Habitat",
+   "stop": "penang",
+   "lat": 5.424,
+   "lon": 100.269,
+   "cat": "optional",
+   "tag": "Sarawak · Aussicht",
+   "travel": "Ca. 30 Min. ab George Town (Annahme), dann Bergbahn",
+   "kids": "Bergbahn und Hängebrücke",
+   "budget": "€€",
+   "pros": "Bergbahn, Hängebrücke in den Baumkronen und Brillenlanguren. Samstags und sonntags Tour zum Sonnenuntergang ab 17:30 Uhr.",
+   "cons": "In der Route Sabah seid ihr nur Mi bis Fr da, dann ohne diese Tour.",
+   "subs": [],
+   "why": "Passt auf Samstag, 21.08., mit gutem Licht zum Fotografieren.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Penang Hill"
   },
   {
    "id": "penang-mkt-chulia",
@@ -653,7 +680,7 @@
    "kids": "Legendär · Lok Lok Spieße & Pfannkuchen",
    "budget": "€",
    "pros": "Penang gilt als die Streetfood-Hauptstadt Asiens: Char Kway Teow aus dem Wok, Wan Tan Mee, Lok Lok Spieße & frische Säfte.",
-   "cons": "Nur relevant, wenn ihr Penang als Zwischenstopp aktiviert.",
+   "cons": "Abends voll und laut.",
    "subs": [
     [
      "Chulia Street Night Hawkers",
@@ -668,7 +695,7 @@
      "Überdachtes Hawker-Center mit Live-Musik (auch bei Regen super!)."
     ]
    ],
-   "why": "Falls ihr Penang wählt, sind diese beiden Straßen abends euer kulinarisches Wohnzimmer.",
+   "why": "Das Abendessen in George Town.",
    "src": "Gemini-Planer",
    "photo": {
     "file": "Char Kway Teow, Georgetown, Penang, Malaysia.JPG",
@@ -718,7 +745,7 @@
    "lat": 5.865,
    "lon": 117.95,
    "cat": "draft",
-   "tag": "Im Entwurf · Herzstück",
+   "tag": "Route Sabah · Herzstück",
    "travel": "2,5 Std. Flug KL → Sandakan + 25 Min. Taxi",
    "kids": "Absolutes Highlight · Flache Holzstege",
    "budget": "€€",
@@ -755,7 +782,7 @@
    "lat": 5.864,
    "lon": 117.948,
    "cat": "draft",
-   "tag": "Im Entwurf",
+   "tag": "Route Sabah",
    "travel": "2 Min. Fußweg (direkt gegenüber von Sepilok)",
    "kids": "Super · Hochstege durch die Baumkronen",
    "budget": "€€",
@@ -784,7 +811,7 @@
    "lat": 5.875,
    "lon": 117.935,
    "cat": "draft",
-   "tag": "Im Entwurf",
+   "tag": "Route Sabah",
    "travel": "5 Min. (Grab / Taxi ab Sepilok)",
    "kids": "Top · Stabiler Stahl-Skywalk + Gleithörnchen!",
    "budget": "€",
@@ -817,12 +844,12 @@
    "lat": 5.51,
    "lon": 118.2,
    "cat": "draft",
-   "tag": "Im Entwurf · Herzstück",
+   "tag": "Route Sabah · Herzstück",
    "travel": "1,5–2 Std. Van-Transfer ab Sepilok (Sukau / Bilit)",
    "kids": "Perfekt für Kinder · Tiere direkt vom Boot!",
    "budget": "€€ (Lodge-Pakete inkl. Essen & Boot)",
    "pros": "Wilde Orang-Utans, Nasenaffen, Makaken, Nashornvögel, Krokodile & mit Glück Zwergelefanten bequem vom Flussboot aus.",
-   "cons": "Einfache Lodges ohne Pool; frühes Aufstehen für die 06:00-Uhr-Bootstour.",
+   "cons": "Einfache Lodges ohne Pool; frühes Aufstehen für die 06:00-Uhr-Bootstour. Wilde Orang-Utans: Eine Lodge meldet im Schnitt 62 % Erfolg nach eigener Zählung, eine Familie sah auf vier Touren keinen.",
    "subs": [
     [
      "Sunrise & Sunset River Cruise",
@@ -937,7 +964,7 @@
    "lat": 5.95,
    "lon": 116.05,
    "cat": "draft",
-   "tag": "Im Entwurf · Pool-Puffer",
+   "tag": "Route Sabah · Pool-Puffer",
    "travel": "45 Min. Flug Sandakan → KK + 15 Min. Transfer",
    "kids": "Perfekt · Großer Pool + Strand-Sonnenuntergang",
    "budget": "€€€ (Gezieltes Komfort-Upgrade)",
@@ -1369,6 +1396,292 @@
     "note": ""
    },
    "short": "Desa-Milchfarm"
+  },
+  {
+   "id": "sar-semenggoh",
+   "title": "Orang-Utans in Semenggoh",
+   "stop": "kuching",
+   "lat": 1.401,
+   "lon": 110.314,
+   "cat": "draft",
+   "tag": "Sarawak · Herzstück",
+   "travel": "Auto oder Taxi ab Kuching",
+   "kids": "Kurzer Besuch, gut machbar",
+   "budget": "€ (10 RM, Kinder 5 RM)",
+   "pros": "Halbwilde Orang-Utans kommen zur Fütterung um 9 und 15 Uhr aus dem Wald. April bis Oktober gilt als gute Zeit.",
+   "cons": "Sie kommen nur, wenn sie wollen. Vorher online anmelden.",
+   "subs": [
+    [
+     "Zwei Versuche",
+     "Einmal um 15 Uhr am Ankunftstag, einmal um 9 Uhr an einem anderen Tag."
+    ]
+   ],
+   "why": "Euer Hauptwunsch, in den Routen Kuching und nur Borneo. Ein Familienblog fand die Tiere hier leichter zu sehen als in Sepilok.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Orang-Utans"
+  },
+  {
+   "id": "sar-bako",
+   "title": "Bako-Nationalpark",
+   "stop": "kuching",
+   "lat": 1.717,
+   "lon": 110.467,
+   "cat": "draft",
+   "tag": "Sarawak · Tiere",
+   "travel": "Auto, dann 20 Min. Boot",
+   "kids": "Kurzer Weg von 800 m",
+   "budget": "€€",
+   "pros": "Nasenaffen und Bartschweine, dazu Strand und Wald. Am besten mit Führer.",
+   "cons": "Krokodile: Baden verboten. Rückfahrt bis 15 Uhr.",
+   "subs": [
+    [
+     "Eine Nacht im Park",
+     "Nasenaffen früh und spät nahe der Unterkunft, geführte Nachtwanderung um 20 Uhr. Sehr einfache Zimmer, früh ausgebucht. Eignung für das kleine Kind klären."
+    ]
+   ],
+   "why": "Tiere und Bootsfahrt an einem Tag.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Bako"
+  },
+  {
+   "id": "sar-kulturdorf",
+   "title": "Kulturdorf Sarawak",
+   "stop": "damai",
+   "lat": 1.749,
+   "lon": 110.317,
+   "cat": "draft",
+   "tag": "Sarawak · Kultur",
+   "travel": "Wenige Gehminuten vom Hotel",
+   "kids": "Langhäuser zum Hineingehen, Vorführung 11:30 Uhr",
+   "budget": "€€",
+   "pros": "Langhäuser verschiedener Volksgruppen an einem Ort, mit Tanzvorführung.",
+   "cons": "Es ist ein Freilichtmuseum, kein bewohntes Dorf.",
+   "subs": [],
+   "why": "Ein starker Kulturtag mitten auf Borneo.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Kulturdorf"
+  },
+  {
+   "id": "sar-santubong",
+   "title": "Bootstour bei Santubong",
+   "stop": "damai",
+   "lat": 1.715,
+   "lon": 110.33,
+   "cat": "draft",
+   "tag": "Sarawak · Tiere vom Boot",
+   "travel": "Nahe Damai-Strand",
+   "kids": "Am späten Nachmittag, bis in den Abend",
+   "budget": "€€€ (ca. 870 RM für alle 4)",
+   "pros": "Mit Glück Delfine, Nasenaffen und Krokodile, nach Einbruch der Dunkelheit Glühwürmchen.",
+   "cons": "Ersetzt den Kinabatangan nur zum Teil.",
+   "subs": [],
+   "why": "Ihr mögt Tiere vom Boot besonders.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Bootstour"
+  },
+  {
+   "id": "sar-hoehlen",
+   "title": "Fairy Cave und Wind Cave",
+   "stop": "kuching",
+   "lat": 1.38,
+   "lon": 110.118,
+   "cat": "optional",
+   "tag": "Sarawak · Option",
+   "travel": "Auto ab Kuching",
+   "kids": "Treppen, Taschenlampe mitnehmen",
+   "budget": "€",
+   "pros": "Große begehbare Höhlen, passt auf den freien Freitag.",
+   "cons": "Öffnungszeiten noch nicht geprüft.",
+   "subs": [],
+   "why": "Alternative zum zweiten Versuch in Semenggoh.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Höhlen"
+  },
+  {
+   "id": "sar-kubah",
+   "title": "Froschwanderung im Kubah-Nationalpark",
+   "stop": "kuching",
+   "lat": 1.61,
+   "lon": 110.197,
+   "cat": "optional",
+   "tag": "Sarawak · Option",
+   "travel": "Auto ab Kuching",
+   "kids": "Etwa 1,5 km im Dunkeln",
+   "budget": "€€",
+   "pros": "Mit Führer nachts Frösche suchen, im Park leben über 50 Arten.",
+   "cons": "Mindestalter und Termine beim Anbieter klären. Es wird spät für das kleine Kind.",
+   "subs": [],
+   "why": "Für Fotos und als Abenteuer für das große Kind.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Frösche"
+  },
+  {
+   "id": "sar-langhaus",
+   "title": "Langhaus Annah Rais",
+   "stop": "kuching",
+   "lat": 1.135,
+   "lon": 110.27,
+   "cat": "optional",
+   "tag": "Sarawak · Option",
+   "travel": "Auto ab Kuching",
+   "kids": "Ruhiger Ausflug",
+   "budget": "€",
+   "pros": "Bewohntes Langhaus der Bidayuh.",
+   "cons": "Fahrzeit und Eintritt noch nicht geprüft.",
+   "subs": [],
+   "why": "Echter Alltag als Ergänzung zum Kulturdorf.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Langhaus"
+  },
+  {
+   "id": "beach-bubble",
+   "title": "Schnuppertauchen am Hausriff",
+   "stop": "badeB",
+   "lat": 5.9,
+   "lon": 102.757,
+   "cat": "draft",
+   "tag": "Beide Routen · Mi 01.09.",
+   "travel": "Universal Diver auf Perhentian Besar",
+   "kids": "Ab 8 Jahren, bis 2 m Tiefe",
+   "budget": "€€ (ca. 62 € pro Kind)",
+   "pros": "Etwa 2 Stunden am Hausriff. Ein Elternteil begleitet, der andere schnorchelt mit dem jüngeren Kind vom Strand aus.",
+   "cons": "Vorher fragen, ob der begleitende Elternteil mit unter Wasser darf. Angebot und Preis für 2027 bestätigen lassen.",
+   "subs": [
+    [
+     "Ersatztage",
+     "Do 02.09. und Fr 03.09., falls das Wetter nicht passt."
+    ]
+   ],
+   "why": "Fest eingeplant, ohne Bootsfahrt für alle.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Schnuppertauchen"
+  },
+  {
+   "id": "mulu-hirsch",
+   "title": "Deer Cave und Fledermäuse",
+   "stop": "mulu",
+   "lat": 4.024,
+   "lon": 114.823,
+   "cat": "draft",
+   "tag": "KL und nur Borneo · Höhepunkt",
+   "travel": "Vom Parkeingang 3 km Holzsteg, einfache Strecke",
+   "kids": "Für ein 4-jähriges Kind lang, Trage oder robusten Buggy mitnehmen",
+   "budget": "€€ (Führung über den Park)",
+   "pros": "Eine der größten Höhlen der Welt. Abends fliegen bei gutem Wetter 2,5 bis 3,5 Millionen Fledermäuse aus.",
+   "cons": "Bei Wetterumschwung bleiben sie manchmal drin. Der Rückweg ist dunkel, Taschenlampen einpacken.",
+   "subs": [
+    [
+     "Zeit",
+     "Die Fledermäuse fliegen meist zwischen 17:30 und 18:30 Uhr."
+    ]
+   ],
+   "why": "So etwas hattet ihr noch auf keiner Reise.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Fledermäuse"
+  },
+  {
+   "id": "mulu-clearwater",
+   "title": "Langboot zur Clearwater-Höhle",
+   "stop": "mulu",
+   "lat": 4.061,
+   "lon": 114.83,
+   "cat": "draft",
+   "tag": "KL und nur Borneo",
+   "travel": "Langboot ab Park",
+   "kids": "Weste ist Pflicht, viele Stufen",
+   "budget": "€€",
+   "pros": "Mit dem Langboot zur Höhle, danach Baden im klaren Wasser an der Quelle.",
+   "cons": "Früh buchen, Führungen sind oft Monate vorher voll.",
+   "subs": [],
+   "why": "Boot, Höhle und Baden an einem Vormittag.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Clearwater"
+  },
+  {
+   "id": "mulu-canopy",
+   "title": "Baumkronenweg in Mulu",
+   "stop": "mulu",
+   "lat": 4.047,
+   "lon": 114.818,
+   "cat": "optional",
+   "tag": "KL und nur Borneo",
+   "travel": "Zu Fuß ab Park",
+   "kids": "Erst ab 6 Jahren, ein Elternteil bleibt beim jüngeren Kind",
+   "budget": "€ (55 RM pro Person)",
+   "pros": "Zwei Stunden über Hängebrücken in den Baumkronen, mit Führer.",
+   "cons": "Kleine Gruppen, früh buchen.",
+   "subs": [],
+   "why": "Selber machen statt nur zuschauen.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Baumkronenweg"
+  },
+  {
+   "id": "gaya-schnorcheln",
+   "title": "Schnorcheln vor Gaya",
+   "stop": "gaya",
+   "lat": 6.011,
+   "lon": 116.05,
+   "cat": "draft",
+   "tag": "KL und nur Borneo",
+   "travel": "Vom Steg der Unterkunft, ohne Boot",
+   "kids": "Einstieg am Steg, für das jüngere Kind nur mit Weste und an der Hand",
+   "budget": "Im Hotelpreis",
+   "pros": "Riesenmuscheln, Fische und manchmal Schildkröten direkt vor der Unterkunft.",
+   "cons": "Gäste berichten 2026 auch von toten Korallen und angetriebenem Müll. Deutlich schwächer als Perhentian.",
+   "subs": [],
+   "why": "Die beste Möglichkeit ohne Boot in dieser Route.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Schnorcheln"
+  },
+  {
+   "id": "gaya-bubble",
+   "title": "Schnuppertauchen vor Gaya",
+   "stop": "gaya",
+   "lat": 6.02,
+   "lon": 116.02,
+   "cat": "draft",
+   "tag": "KL und nur Borneo",
+   "travel": "Boot, etwa 10 Minuten ab Stadt",
+   "kids": "Ab 8 Jahren",
+   "budget": "Preis anfragen",
+   "pros": "Tauchschule Downbelow bietet das Kinderprogramm „Bubblemaker“ an.",
+   "cons": "Von einer Inselunterkunft aus die Abholung vorher klären.",
+   "subs": [],
+   "why": "Ersatz für das Schnuppertauchen auf Perhentian.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Schnuppertauchen"
+  },
+  {
+   "id": "sar-batangai",
+   "title": "Batang Ai: Trekking zu wilden Orang-Utans",
+   "stop": "kuching",
+   "lat": 1.29,
+   "lon": 112.05,
+   "cat": "optional",
+   "tag": "Sarawak · Option",
+   "travel": "4 bis 5 Stunden Auto ab Kuching, dann 1 bis 1,5 Stunden Langboot",
+   "kids": "Eher nicht mit 4 Jahren: Dschungelwege, teils steil. Kinderpreise gibt es ab 6 Jahren",
+   "budget": "€€€ (3 Tage ab 1.600 RM pro Erwachsenem, Kinder 1.300 RM)",
+   "pros": "Größter Bestand wilder Orang-Utans in Sarawak, dazu Übernachtung bei einem Iban-Langhaus.",
+   "cons": "Oft sieht man nur Nester und Fraßspuren. Mindestens zwei Nächte nötig, die an anderer Stelle fehlen.",
+   "subs": [],
+   "why": "Echtes Trekking. Für eine Reise, wenn beide Kinder größer sind.",
+   "src": "Recherche 24.12.2026",
+   "photo": null,
+   "short": "Batang Ai"
   }
  ]
 }

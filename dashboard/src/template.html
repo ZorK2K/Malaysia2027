@@ -120,6 +120,8 @@ details ul{margin:6px 0 0;padding-left:18px}
 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:8px 0;font-size:15px}
 dt{color:var(--mute)}dd{margin:0}
 /* variants */
+.rsw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 10px}.rsw button{background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:var(--r);padding:12px 16px;text-align:left;display:grid;gap:3px;align-content:start;cursor:pointer}.rsw b{font:700 18px Outfit}.rsw span{font-size:14px;color:var(--mute)}.rsw button[aria-pressed=true]{border-color:#ffd166;box-shadow:0 0 0 3px #ffd166}.rsw b i{font:600 12px Outfit;background:#ffd166;color:#13231f;border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:2px;white-space:nowrap}.rnote{color:#fff;margin:4px 0 14px}.rnote a{color:#fff}[hidden]{display:none!important}
+.fact.gut{border-left-color:var(--yes)!important}#iName{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:9px 11px;font-size:16px;min-height:44px}
 .vars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
 .var{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:8px;align-content:start;text-align:left}
 .var[aria-pressed=true]{border-color:var(--sea);box-shadow:0 0 0 3px color-mix(in srgb,var(--sea) 25%,transparent)}
@@ -143,7 +145,10 @@ dt{color:var(--mute)}dd{margin:0}
 .status.on{opacity:1}
 @media (max-width:900px){.side{grid-template-columns:1fr}.vars,.claude{grid-template-columns:1fr}}
 @media (max-width:600px){.mapbox svg{aspect-ratio:.95}.zoom{right:10px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.zoom button{flex:none;padding:6px 11px}.legend{font-size:12px;gap:8px}}
-@media (max-width:600px){.leg{grid-template-columns:1fr}.leg .move{grid-column:1}.kpi b{font-size:28px}.legend{display:none}}
+@media (max-width:700px){.rsw{grid-template-columns:1fr}}
+.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}.cmp>div{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:16px 18px;display:flex;flex-direction:column}.cmp>.on{border-color:var(--sea)}.cmp>div{min-width:0}.cmp dl{margin:10px 0 14px;display:grid;grid-template-columns:minmax(0,1fr);gap:9px}.cmp dt{font-size:13px;color:var(--mute)}.cmp dd{margin:0}.cmp button{margin-top:auto}.cmp .fz{font-weight:600;margin:4px 0 0}
+@media (max-width:760px){.cmp{grid-template-columns:1fr}}
+@media (max-width:600px){.rsw{gap:8px}.rsw button{padding:10px 12px}.rsw span{font-size:13px}.leg{grid-template-columns:1fr}.leg .move{grid-column:1}.kpi b{font-size:28px}.legend{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 </style>
@@ -154,15 +159,17 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
   <div class="head">
    <div>
     <h1>Malaysia & Borneo mit Kindern</h1>
-    <p>15. August bis 7. September 2027. Tippt auf der Karte eine Station an, stellt die Nächte ein und sagt bei jedem Ausflug Ja, Vielleicht oder Nein. Notizen landen bei Claude.</p>
+    <p>15. August bis 7. September 2027. Tippt auf der Karte eine Station an, stellt die Nächte ein und sagt bei jedem Ausflug Ja, Vielleicht oder Nein. Notizen und Nachrichten liest Claude mit.</p>
    </div>
    <div class="kpis" id="kpis"></div>
   </div>
-  <nav class="nav" aria-label="Bereiche"><a href="#route">Route & Nächte</a><a href="#bausteine">Ausflüge & Orte</a><a href="#badefinale">Badefinale</a><a href="#claude">Für Claude</a><a href="#wichtig">Wichtig</a></nav>
+  <nav class="nav" aria-label="Bereiche"><a href="#vergleich">Vergleich</a><a href="#route">Route & Nächte</a><a href="#bausteine">Ausflüge & Orte</a><a href="#badefinale">Badefinale</a><a href="#badezeit">Badezeit</a><a href="#claude">Für Claude</a><a href="#ideen">Ideen</a><a href="#wichtig">Wichtig</a></nav>
+  <div class="rsw" id="routeSw" role="group" aria-label="Route wählen"></div>
+  <p class="small rnote">In allen drei Routen seht ihr echte Orang-Utans. Kuala Lumpur ist immer gleich, George Town und die Insel Perhentian sind es in Kuching und Sabah. Entscheiden müsst ihr erst bis Ende März 2027. <a href="https://claude.ai/artifact/XzkjA4VdPrBQZXhCcDY3Qg" target="_blank" rel="noopener">Vergleich und Lesetipps im Reiseplan</a></p>
   <div class="stage">
    <div class="mapbox">
     <div class="zoom" role="group" aria-label="Kartenausschnitt">
-     <button data-z="all" aria-pressed="true">Ganze Reise</button><button data-z="west">Halbinsel</button><button data-z="kl">Rund um KL</button><button data-z="sabah">Sabah</button><button id="mapBack" class="back" hidden>Zurück zur Übersicht</button>
+     <button data-z="all" aria-pressed="true">Ganze Reise</button><button data-z="west">Halbinsel</button><button data-z="kl">Rund um KL</button><button data-z="sabah">Sabah</button><button data-z="kuching">Kuching</button><button data-z="borneo">Borneo</button><button id="mapBack" class="back" hidden>Zurück zur Übersicht</button>
     </div>
     <svg id="map" viewBox="0 0 2020 672" role="img" aria-label="Karte von Malaysia mit der Reiseroute"></svg>
     <div class="legend"><span><i style="background:var(--sea)"></i>Station</span><span><i style="background:var(--yes)"></i>Ja</span><span><i style="background:var(--maybe)"></i>Vielleicht</span><span><i style="background:#fff;border:1px solid var(--mute)"></i>offen</span><span class="hint">Station antippen: Ausflüge dort sehen</span></div>
@@ -171,6 +178,12 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
   </div>
  </div>
 </header>
+
+<section class="band" id="vergleich" style="padding-bottom:0"><div class="wrap">
+ <h2>Drei Routen im Vergleich</h2>
+ <p class="mute">Orang-Utans im Wald gibt es in Malaysia nur auf Borneo, auf dem Festland leben sie im Gehege. Die Variante nur Festland ist deshalb raus. Flugpreise für alle vier Personen, Kiwi.com vom 24.12.2026.</p>
+ <div class="cmp" id="cmp"></div>
+</div></section>
 
 <section class="band" id="route"><div class="wrap">
  <h2>Route und Nächte</h2>
@@ -193,8 +206,14 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 
 <section class="band" id="badefinale" style="padding-top:0"><div class="wrap">
  <h2>Badefinale: welche Woche am Meer?</h2>
- <p class="mute">7 Nächte, So 29.08. bis So 05.09. Flugkosten Inland für alle 4 (Kiwi-Suche vom 07.12.2026). Antippen wählt die Variante, die Karte zeigt dann den Weg.</p>
+ <p class="mute" id="varInfo"></p>
  <div class="vars" id="vars"></div>
+</div></section>
+
+<section class="band" id="badezeit" style="padding-top:0"><div class="wrap">
+ <h2>Wo ist im August und September Badezeit?</h2>
+ <p class="mute">Kurz: an der Ostküste des Festlands. Die Westküste hat dann Regenzeit und trübes Wasser.</p>
+ <div class="facts" id="saison"></div>
 </div></section>
 
 <section class="band" id="claude" style="padding-top:0"><div class="wrap">
@@ -211,11 +230,25 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
  </div>
 </div></section>
 
+<section class="band" id="ideen" style="padding-top:0"><div class="wrap">
+ <h2>Ideen von Freunden und Familie</h2>
+ <p class="mute">Wart ihr schon dort oder habt ihr einen Tipp? Schreibt ihn mit Namen auf. Die Auswahl oben ändert sich dadurch nicht.</p>
+ <div class="claude">
+  <form id="iForm" class="notes">
+   <label for="iName" class="small mute">Euer Name</label><input id="iName" maxlength="60" required autocomplete="name">
+   <label for="iText" class="small mute">Eure Idee</label><textarea id="iText" rows="4" maxlength="2000" required placeholder="z. B. Lieblingsstrand, gutes Essen, was sich nicht gelohnt hat"></textarea>
+   <div><button class="btn" type="submit">Idee eintragen</button></div>
+   <p class="small mute" id="iInfo">Alle, die diese Seite öffnen können, können die Einträge lesen.</p>
+  </form>
+  <div class="notes" id="iList"></div>
+ </div>
+</div></section>
+
 <section class="band" id="wichtig" style="padding-top:0"><div class="wrap">
  <h2>Wichtig zu wissen</h2>
  <div class="facts" id="facts"></div>
  <details style="margin-top:22px"><summary>Fotonachweis (Wikimedia Commons)</summary><div class="credits" id="credits"></div></details>
- <p class="small mute">Annahmen sind im Text als Annahme markiert. Preise Stand 07.12.2026, vor dem Buchen prüfen. Grundlage: Gemini-Planer, Tag-für-Tag-Plan, Badefinale-Vergleich und Unterkunfts-Vergleich aus dem Projekt.</p>
+ <p class="small mute">Annahmen sind im Text als Annahme markiert. Preise Stand 07.12. und 24.12.2026, vor dem Buchen prüfen. Grundlage: Gemini-Planer, Tag-für-Tag-Plan, Badefinale-Vergleich und Unterkunfts-Vergleich aus dem Projekt.</p>
 </div></section>
 <div class="status" id="status" role="status"></div>
 
@@ -231,11 +264,29 @@ const commons=t=>'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(t
 const photoSrc=id=>'photos/'+id+'.jpg';
 
 /* ---------- state ---------- */
-const S={votes:{},notes:{},nights:{},opt:{},variant:'B',stopNotes:{},msgs:[]};
-for(const s of R.stops){S.nights[s.id]=s.n;S.opt[s.id]=!s.opt}
+const S={votes:{},notes:{},nights:{},opt:{},variant:'B',stopNotes:{},msgs:[],route:'K',plans:{},alt:null,v:2};
+/* Zwei Routen (K = Kuching, S = Sabah). Nächte und Optionen gelten je Route, Stimmen und Notizen für beide. */
+const BASE=R.stops.map(s=>({...s}));
+const defPlan=k=>{const r=R.routes[k],p={nights:{},opt:{}};for(const s of BASE){p.nights[s.id]=r.n[s.id]??s.n;p.opt[s.id]=!s.opt||r.on.includes(s.id)}return p};
+for(const k in R.routes)S.plans[k]=defPlan(k);
+/* Nächte und Optionen aus der Zeit vor den zwei Routen: bleiben erhalten (alt); eigene Änderungen gelten für Route Sabah. */
+const ALT_N={kl1:3,melaka:1,ch:3,ipoh:1,penang:2,sepilok:2,kina:2,kundasang:2,kk:2,bade:7,kl2:2},ALT_OPT=['melaka','ipoh','penang'];
+/* Stand 2 (24.12.2026): George Town statt Cameron Highlands. Unveränderte alte Vorgaben auf die neuen setzen, eigene Änderungen behalten. */
+function toV2(x){const K=x.plans.K,S2=x.plans.S;if(K&&K.nights){if(K.nights.penang===3)K.nights.penang=4;if(K.nights.kuching===3)K.nights.kuching=4}if(S2&&S2.opt&&S2.opt.penang===false)S2.opt.penang=true}
+function adopt(x){
+  if(x.plans&&x.v!==2){x=JSON.parse(JSON.stringify(x));toV2(x)}
+  if(x.plans){for(const k in R.routes){const p=x.plans[k]||{};S.plans[k]={nights:{...S.plans[k].nights,...p.nights},opt:{...S.plans[k].opt,...p.opt}}}if(R.routes[x.route])S.route=x.route;if(x.alt)S.alt=x.alt}
+  else if(x.nights&&x.opt){S.alt={nights:x.nights,opt:x.opt,variant:x.variant||'B'};
+    for(const id in ALT_N){if(x.nights[id]!==undefined&&x.nights[id]!==ALT_N[id])S.plans.S.nights[id]=x.nights[id];if(x.opt[id]!==undefined&&x.opt[id]!==!ALT_OPT.includes(id))S.plans.S.opt[id]=x.opt[id]}}
+  if(x.variant)S.variant=x.variant;if(x.stopNotes)S.stopNotes={...x.stopNotes}}
+function useRoute(){S.nights=S.plans[S.route].nights;S.opt=S.plans[S.route].opt;const o=R.routes[S.route].stops;R.stops=BASE.map(s=>({...s,...o[s.id]}))}
+/* Mit Route Kuching endet die Reise immer auf Perhentian Besar. */
+const V=()=>R.routes[S.route].vars?S.variant:'B';
+const VAR=k=>({...R.variants[k],...(R.routes[S.route].bade||{})});
 let db=null, mode='local';
 const LS='my27-v1';
-try{const o=JSON.parse(localStorage.getItem(LS)||'null');if(o)Object.assign(S,o)}catch(e){}
+try{const o=JSON.parse(localStorage.getItem(LS)||'null');if(o){Object.assign(S,{votes:o.votes||{},notes:o.notes||{},msgs:o.msgs||[]});adopt(o)}}catch(e){}
+useRoute();
 const saveLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}};
 let toastT;const toast=t=>{const el=$('#status');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1600)};
 const busy={};const pending={};
@@ -248,7 +299,7 @@ async function write(path,data){
   finally{busy[path]=false}
 }
 const timers={};const later=(k,fn,ms=700)=>{clearTimeout(timers[k]);timers[k]=setTimeout(fn,ms)};
-const planDoc=()=>({nights:S.nights,opt:S.opt,variant:S.variant,stopNotes:S.stopNotes,geaendert:new Date().toISOString()});
+const planDoc=()=>({v:2,route:S.route,plans:S.plans,...(S.alt?{alt:S.alt}:{}),variant:S.variant,stopNotes:S.stopNotes,geaendert:new Date().toISOString()});
 function setVote(id,v){S.votes[id]=S.votes[id]===v?'':v;const it=ITEMS.find(i=>i.id===id);
   write('entscheidungen/'+id,{wahl:S.votes[id],notiz:S.notes[id]||'',titel:it.title,geaendert:new Date().toISOString()});renderAll()}
 function setNote(id,t){S.notes[id]=t;const it=ITEMS.find(i=>i.id===id);
@@ -258,13 +309,13 @@ const savePlan=()=>later('plan',()=>write('plan/route',planDoc()),400);
 /* ---------- route maths ---------- */
 const dayMs=864e5;const d0=new Date(R.start+'T12:00:00');
 const fmt=d=>WD[d.getDay()]+' '+String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')+'.';
-function order(){const ids=R.stops.map(s=>s.id);
-  if(S.variant==='C')return ['kl1','melaka','ch','ipoh','penang','kk','kundasang','sepilok','kina','bade','kl2'];return ids}
+function order(){const ids=R.routes[S.route].order;
+  if(V()==='C')return ['kl1','melaka','ipoh','penang','kk','kundasang','sepilok','kina','bade','kl2'];return V()==='B'?ids:ids.filter(i=>i!=='kbr')}
 function legs(){let t=0;const out=[];
   for(const id of order()){const s=R.stops.find(x=>x.id===id);const on=S.opt[id];const n=on?S.nights[id]:0;
     const a=new Date(d0.getTime()+t*dayMs);t+=n;const b=new Date(d0.getTime()+t*dayMs);out.push({s,on,n,a,b})}
   return {out,total:t}}
-function stopPos(s){if(s.id==='bade'){const v=R.variants[S.variant];return [v.lat,v.lon]}return [s.lat,s.lon]}
+function stopPos(s){if(s.id==='bade'){const v=VAR(V());return [v.lat,v.lon]}return [s.lat,s.lon]}
 function fitInfo(it){if(!it.days)return null;const L=legs().out.find(l=>l.s.id===it.stop);
   if(!L||!L.on||!L.n)return {ok:false,t:'Station ist im Plan gerade aus'};
   const hits=[];for(let d=new Date(L.a);d<L.b;d=new Date(d.getTime()+dayMs))if(it.days.includes(d.getDay()))hits.push(fmt(d));
@@ -275,15 +326,15 @@ function fitInfo(it){if(!it.days)return null;const L=legs().out.find(l=>l.s.id==
    Antippen einer Station zoomt hinein und zeigt ihre Ausflüge mit Namen. */
 const B=LAND.B,K=LAND.k;
 const P=(lat,lon)=>[(lon-B.x0)*100,(B.y1-lat)*100*K];
-const VB={all:[0,0,2020,672],west:[0,60,560,560],kl:[206,424,44,32],sabah:[1600,40,420,300]};
+const VB={all:[0,0,2020,672],west:[0,60,560,560],kl:[206,424,44,32],sabah:[1600,40,420,300],kuching:[1040,540,120,120],borneo:[1040,60,720,560]};
 const svg=$('#map');
 function fitVB(v){const w=svg.clientWidth||900,h=svg.clientHeight||360,a=w/h;let [x,y,W,H]=v;if(W/H<a){const n=H*a;x-=(n-W)/2;W=n}else{const n=W/a;y-=(n-H)/2;H=n}return [x,y,W,H]}
 let zoom='all',focus=null,sel={type:'stop',id:'kl1'},curVB=null,animId=0;
 function itemColor(id){const v=S.votes[id];return v==='ja'?'var(--yes)':v==='vielleicht'?'var(--maybe)':v==='nein'?'var(--no)':'#fff'}
-const SNAME={kl1:'Kuala Lumpur',kl2:'Kuala Lumpur',ch:'Cameron Highlands',kk:'Kota Kinabalu',penang:'Penang',kina:'Kinabatangan'};
-const stopName=s=>s.id==='bade'?R.variants[S.variant].place:(SNAME[s.id]||s.short);
+const SNAME={kl1:'Kuala Lumpur',kl2:'Kuala Lumpur',ch:'Cameron Highlands',kk:'Kota Kinabalu',penang:'Penang',damai:'Damai-Strand',kbr:'Kota Bharu',kina:'Kinabatangan',gaya:'Insel Gaya',mulu:'Mulu'};
+const stopName=s=>s.id==='bade'?VAR(V()).place:(SNAME[s.id]||s.short);
 const itemShort=it=>it.short||it.title;
-function stopItems(id){const sid=id==='kl2'?'kl1':id==='bade'?'bade'+S.variant:id;return ITEMS.filter(i=>i.stop===sid)}
+function stopItems(id){const sid=id==='kl2'?'kl1':id==='bade'?'bade'+V():id;return ITEMS.filter(i=>i.stop===sid)}
 function itemStopId(it){if(!it.stop)return null;if(/^bade/.test(it.stop))return 'bade';return it.stop}
 function focusVB(id){const s=R.stops.find(x=>x.id===id);const pts=[P(...stopPos(s)),...stopItems(id).map(i=>P(i.lat,i.lon))];
   const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
@@ -317,7 +368,7 @@ function drawMap(vbIn){
   const {out}=legs();const act=out.filter(l=>l.on&&l.n>0);
   let route='';const rp=act.map(l=>P(...stopPos(l.s)));
   for(let i=0;i<rp.length-1;i++){const [x1,y1]=rp[i],[x2,y2]=rp[i+1];const dist=Math.hypot(x2-x1,y2-y1);if(dist<2)continue;
-    const fly=dist>250;const mx=(x1+x2)/2,my=(y1+y2)/2-(fly?dist*0.18:0);
+    const fly=dist>280||act[i].s.id==='mulu';const mx=(x1+x2)/2,my=(y1+y2)/2-(fly?dist*0.18:0);
     route+=`<path d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" fill="none" stroke="${fly?'var(--hib)':'var(--sea)'}" stroke-width="${2.2*u}" stroke-dasharray="${fly?6*u+' '+5*u:'none'}" opacity=".85"/>`}
   const boxes=uiBoxes();
   /* Stationen (doppelte Orte wie KL Anfang/Ende zusammenfassen) */
@@ -327,7 +378,7 @@ function drawMap(vbIn){
   for(const g of groups){[g.px,g.py]=toPx(g.x,g.y);g.on=sel.type==='stop'&&g.ids.includes(sel.id)||focus&&g.ids.includes(focus);boxes.push({x:g.px-8,y:g.py-8,w:16,h:16})}
   /* Ausflüge */
   const showItems=zoom!=='all'||focus;let dots=[];
-  if(showItems){dots=ITEMS.map(it=>{const [x,y]=P(it.lat,it.lon);const [px,py]=toPx(x,y);return {it,px,py,sx:px,sy:py,mine:focus&&itemStopId(it)===focus||(!focus&&false)}}).filter(d=>inView([d.px,d.py]));
+  if(showItems){dots=ITEMS.filter(inRoute).map(it=>{const [x,y]=P(it.lat,it.lon);const [px,py]=toPx(x,y);return {it,px,py,sx:px,sy:py,mine:focus&&itemStopId(it)===focus||(!focus&&false)}}).filter(d=>inView([d.px,d.py]));
     for(let n=0;n<30;n++)for(let i=0;i<dots.length;i++)for(let j=i+1;j<dots.length;j++){const a=dots[i],b=dots[j];let dx=b.sx-a.sx,dy=b.sy-a.sy,d=Math.hypot(dx,dy);
       if(d<15){if(d<.01){dx=Math.cos(i+j);dy=Math.sin(i+j);d=1}const m=(15-d)/2;a.sx-=dx/d*m;a.sy-=dy/d*m;b.sx+=dx/d*m;b.sy+=dy/d*m}}
     for(const d of dots)boxes.push({x:d.sx-6,y:d.sy-6,w:12,h:12})}
@@ -360,7 +411,7 @@ function drawMap(vbIn){
       `<text x="${x+14*u}" y="${y+(h/2+FI*.36)*u}" font-size="${FI*u}">${esc(t)}</text></g>`}
   let stopDots='';for(const g of groups){const [x,y]=[g.x,g.y];stopDots+=`<circle class="sdot" data-stop="${g.ids[0]}" cx="${x}" cy="${y}" r="${(g.on?7:6)*u}" fill="${g.on?'var(--hib)':'var(--sea)'}" stroke="#fff" stroke-width="${2*u}"/>`}
   svg.innerHTML=`<rect x="-3000" y="-3000" width="8000" height="7000" fill="var(--seaMap)"/><path d="${LAND.other}" fill="var(--land2)" stroke="var(--coast)" stroke-width="${0.8*u}"/><path d="${LAND.my}" fill="var(--land)" stroke="var(--coast)" stroke-width="${1*u}"/>`+
-   (zoom==='all'&&!focus?`<text x="1010" y="330" text-anchor="middle" font-size="22" fill="var(--mute)" stroke-width="0" opacity=".8" font-style="italic">Südchinesisches Meer</text><text x="1700" y="560" font-size="18" fill="var(--mute)" stroke-width="0" opacity=".8">Borneo (Sabah)</text>`:'')+route+dotSvg+stopDots+lead+labels;
+   (zoom==='all'&&!focus?`<text x="1010" y="330" text-anchor="middle" font-size="22" fill="var(--mute)" stroke-width="0" opacity=".8" font-style="italic">Südchinesisches Meer</text><text x="1700" y="560" font-size="18" fill="var(--mute)" stroke-width="0" opacity=".8">Borneo</text>`:'')+route+dotSvg+stopDots+lead+labels;
 }
 function focusStop(id){goView(()=>{focus=id==='kl2'?'kl1':id})}
 svg.addEventListener('click',e=>{const g=e.target.closest('[data-stop],[data-item]');if(!g)return;
@@ -389,12 +440,12 @@ function renderSide(){const el=$('#side');
     <p class="small mute">Aber: ${esc(it.cons)}</p>
     <label class="small mute" for="sn">Notiz für Claude</label><textarea id="sn" data-note="${esc(it.id)}">${esc(S.notes[it.id]||'')}</textarea>
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost" type="button" data-jump="${esc(it.id)}">Karte unten öffnen</button>${st?`<button class="btn ghost" type="button" data-stopsel="${st.id}">Zurück zu ${esc(st.name)}</button>`:''}</div></div>`;}
-  else{const s=R.stops.find(x=>x.id===sel.id);const L=legs().out.find(l=>l.s.id===s.id);const its=ITEMS.filter(i=>i.stop===s.id||(s.id==='bade'&&i.stop==='bade'+S.variant));
-    const name=s.id==='bade'?'Badefinale: '+R.variants[S.variant].name:s.name;
+  else{const s=R.stops.find(x=>x.id===sel.id);const L=legs().out.find(l=>l.s.id===s.id)||{on:false,n:0};const its=ITEMS.filter(i=>i.stop===s.id||(s.id==='bade'&&i.stop==='bade'+V()));
+    const name=s.id==='bade'?'Badefinale: '+VAR(V()).name:s.name;
     el.innerHTML=`<div class="col"><p class="when">${L.on&&L.n?fmt(L.a)+' bis '+fmt(L.b)+', '+L.n+' '+(L.n===1?'Nacht':'Nächte'):'gerade nicht im Plan'}</p><h3>${esc(name)}</h3>
     <p>${esc(s.what)}</p>
     <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">${stepper(s.id)}${s.opt?`<label class="tog"><input type="checkbox" data-opt="${s.id}" ${S.opt[s.id]?'checked':''}> einplanen</label>`:''}${s.pool?'<span class="pool">Pool</span>':''}</div>
-    <p class="small"><b>Unterkunft:</b> ${esc(s.stay)}</p><p class="small mute"><b>Weiter:</b> ${esc(s.id==='bade'?R.variants[S.variant].plan:s.leg)}</p>
+    <p class="small"><b>Unterkunft:</b> ${esc(s.stay)}</p><p class="small mute"><b>Weiter:</b> ${esc(s.id==='bade'?VAR(V()).plan:s.leg)}</p>
     <label class="small mute" for="sn2">Notiz zu dieser Station</label><textarea id="sn2" data-stopnote="${s.id}">${esc(S.stopNotes[s.id]||'')}</textarea></div>
     <div class="col"><h3 style="font-size:16px">${its.length?its.length+' Ausflüge hier':'Noch keine Ausflüge hinterlegt'}</h3>`+
     its.map(i=>`<div class="mini">${photoTag(i)}<div><button class="t" type="button" data-itemsel="${esc(i.id)}">${esc(i.title)}</button><div class="small mute">${S.votes[i.id]?{ja:'Ja',vielleicht:'Vielleicht',nein:'Nein'}[S.votes[i.id]]:'noch offen'}</div></div></div>`).join('')+'</div>'}
@@ -407,15 +458,16 @@ function renderRoute(){const {out,total}=legs();let k=0;
   const diff=total-23;
   $('#sum').innerHTML=`<div class="sum ${diff?'bad':''}"><b style="font:700 22px Outfit">${total} von 23 Nächten</b><span>${diff>0?diff+' zu viel: irgendwo kürzen':diff<0?(-diff)+' frei: irgendwo verlängern':'Passt genau zu den Flügen.'}</span><span class="mute">Pool-Stopps: ${out.filter(l=>l.on&&l.n&&l.s.pool).length}</span></div>`;
   $('#routeList').innerHTML=out.map(l=>{const s=l.s;const live=l.on&&l.n>0;if(live)k++;
-    const name=s.id==='bade'?'Badefinale: '+R.variants[S.variant].name:s.name;
+    const name=s.id==='bade'?'Badefinale: '+VAR(V()).name:s.name;
     return `<div class="leg ${live?'':'off'}"><div class="d">${live?fmt(l.a):'aus'}<small>${live?'bis '+fmt(l.b):s.opt?'optional':''}</small></div>
     <div><h3>${live?`<span class="num">${k}</span>`:''}<button class="t" type="button" data-stopsel="${s.id}" style="background:none;border:0;padding:0;font:inherit;text-align:left;cursor:pointer">${esc(name)}</button>${s.pool?'<span class="pool">Pool</span>':''}</h3><p class="mute" style="margin:4px 0 0">${esc(s.what)}</p></div>
     <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">${s.opt?`<label class="tog"><input type="checkbox" data-opt="${s.id}" ${S.opt[s.id]?'checked':''}> einplanen</label>`:''}${stepper(s.id)}</div>
-    ${live&&s.leg?`<div class="move">${esc(s.id==='bade'?R.variants[S.variant].plan:s.leg)}</div>`:''}</div>`}).join('')}
+    ${live&&s.leg?`<div class="move">${esc(s.id==='bade'?VAR(V()).plan:s.leg)}</div>`:''}</div>`}).join('')}
 
 /* ---------- items ---------- */
+const inRoute=it=>!it.stop||order().includes(it.stop.startsWith('bade')?'bade':it.stop)&&(R.routes[S.route].vars||!/^bade[AC]$/.test(it.stop));
 let F={q:'',stop:'',cat:'',vote:''};
-function renderFilters(){$('#fStop').innerHTML='<option value="">Alle Stationen</option>'+R.stops.map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('')+'<option value="none">Ohne Station</option>';
+function renderFilters(){$('#fStop').innerHTML='<option value="">Alle Stationen</option>'+R.stops.filter(s=>order().includes(s.id)).map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('')+'<option value="none">Ohne Station</option>';
   $('#fVote').innerHTML=[['','Alle'],['offen','Offen'],['ja','Ja'],['vielleicht','Vielleicht'],['nein','Nein']].map(([v,t])=>`<button type="button" class="chip" data-fv="${v}" aria-pressed="${F.vote===v}">${t}</button>`).join(' ')}
 function cardHtml(it){const st=R.stops.find(s=>s.id===it.stop||(it.stop||'').startsWith('bade')&&s.id==='bade');const v=S.votes[it.id]||'';const f=fitInfo(it);
   const where=(it.stop||'').startsWith('bade')?'Badefinale Variante '+it.stop.slice(4):st?st.name:'eigener Abstecher';
@@ -427,7 +479,7 @@ function cardHtml(it){const st=R.stops.find(s=>s.id===it.stop||(it.stop||'').sta
    <p class="small mute">${esc(it.why)}${it.photo&&it.photo.note?' Foto: '+esc(it.photo.note)+'.':''}</p><button type="button" class="btn ghost" data-mapsel="${esc(it.id)}">Auf der Karte zeigen</button></details>
   <textarea aria-label="Notiz für Claude zu ${esc(it.title)}" placeholder="Notiz für Claude" data-note="${esc(it.id)}" rows="2" style="min-height:44px">${esc(S.notes[it.id]||'')}</textarea></div></article>`}
 function renderGrid(){const q=F.q.toLowerCase();
-  const list=ITEMS.filter(it=>(!q||(it.title+' '+it.pros+' '+it.tag+' '+it.subs.flat().join(' ')).toLowerCase().includes(q))
+  const list=ITEMS.filter(it=>inRoute(it)&&(!q||(it.title+' '+it.pros+' '+it.tag+' '+it.subs.flat().join(' ')).toLowerCase().includes(q))
    &&(!F.stop||(F.stop==='none'?!it.stop:(it.stop===F.stop||F.stop==='bade'&&(it.stop||'').startsWith('bade'))))&&(!F.cat||it.cat===F.cat)
    &&(!F.vote||(F.vote==='offen'?!S.votes[it.id]:S.votes[it.id]===F.vote)));
   $('#grid').innerHTML=list.length?list.map(cardHtml).join(''):'<p class="mute">Nichts gefunden. Filter zurücksetzen oder anders suchen.</p>';wireImgs($('#grid'))}
@@ -436,14 +488,15 @@ $('#fStop').addEventListener('change',e=>{F.stop=e.target.value;renderGrid()});
 $('#fCat').addEventListener('change',e=>{F.cat=e.target.value;renderGrid()});
 
 /* ---------- variants ---------- */
-function renderVars(){$('#vars').innerHTML=Object.entries(R.variants).map(([k,v])=>`<button type="button" class="var" data-var="${k}" aria-pressed="${S.variant===k}">
+function renderVars(){$('#varInfo').textContent=R.routes[S.route].badeInfo||'7 Nächte, So 29.08. bis So 05.09. Flugkosten Inland für alle 4 (Kiwi-Suche: B vom 24.12.2026, A und C vom 07.12.2026). Antippen wählt die Variante, die Karte zeigt dann den Weg.';
+  $('#vars').innerHTML=Object.keys(R.variants).filter(k=>R.routes[S.route].vars||k==='B'&&order().includes('bade')).map(k=>[k,VAR(k)]).map(([k,v])=>`<button type="button" class="var" data-var="${k}" aria-pressed="${V()===k}">
   ${v.recommended?'<span class="badge">Empfehlung</span>':v.warn?'<span class="badge warn">Sicherheitshinweis</span>':'<span class="badge" style="background:var(--mute)">Bequem</span>'}
   <h3>${k}: ${esc(v.name)}</h3><span class="price">${esc(v.flights)}</span><span class="small mute">Inlandsflüge${v.extraDay?', +1 Reisetag':''}</span>
   <span><b>Plus:</b> ${esc(v.plus)}</span><span><b>Minus:</b> ${esc(v.minus)}</span><span class="small mute">${esc(v.plan)}</span></button>`).join('')}
 
 /* ---------- claude ---------- */
-function summary(){const {out,total}=legs();let t='Reiseplan Malaysia 2027, Stand '+new Date().toLocaleString('de-DE')+'\n\nRoute ('+total+' Nächte):\n';
-  for(const l of out)if(l.on&&l.n)t+='- '+fmt(l.a)+'–'+fmt(l.b)+' '+(l.s.id==='bade'?'Badefinale '+S.variant+' ('+R.variants[S.variant].name+')':l.s.name)+', '+l.n+' N.'+(S.stopNotes[l.s.id]?' Notiz: '+S.stopNotes[l.s.id]:'')+'\n';
+function summary(){const {out,total}=legs();let t='Reiseplan Malaysia 2027, Stand '+new Date().toLocaleString('de-DE')+'\n\n'+'Route '+R.routes[S.route].name+' ('+total+' Nächte):\n';
+  for(const l of out)if(l.on&&l.n)t+='- '+fmt(l.a)+'–'+fmt(l.b)+' '+(l.s.id==='bade'?'Badefinale '+V()+' ('+VAR(V()).name+')':l.s.name)+', '+l.n+' N.'+(S.stopNotes[l.s.id]?' Notiz: '+S.stopNotes[l.s.id]:'')+'\n';
   for(const [lab,key] of [['Ja','ja'],['Vielleicht','vielleicht'],['Nein','nein']]){const l=ITEMS.filter(i=>S.votes[i.id]===key);if(l.length)t+='\n'+lab+': '+l.map(i=>i.title).join('; ')+'\n'}
   const n=ITEMS.filter(i=>S.notes[i.id]);if(n.length)t+='\nNotizen zu Orten:\n'+n.map(i=>'- '+i.title+': '+S.notes[i.id]).join('\n')+'\n';
   if(S.msgs.length)t+='\nNachrichten an Claude:\n'+S.msgs.map(m=>'- '+m.text).join('\n')+'\n';return t}
@@ -455,21 +508,34 @@ function renderClaude(){const n=ITEMS.filter(i=>S.notes[i.id]);
 $('#cForm').addEventListener('submit',async e=>{e.preventDefault();const t=$('#cText').value.trim();if(!t)return;
   const m={text:t,zeit:new Date().toISOString()};S.msgs.push(m);$('#cText').value='';saveLocal();renderClaude();
   if(db){try{const ref=await db.collection('kommentare').add(m);m.id=ref.id;saveLocal();toast('Nachricht gespeichert')}catch(err){toast('Nur lokal gespeichert')}}else toast('Nachricht gespeichert (nur in diesem Browser)')});
+let IDEEN=[];
+function renderIdeen(){$('#iList').innerHTML=IDEEN.length?[...IDEEN].sort((a,b)=>String(b.zeit||'').localeCompare(String(a.zeit||''))).map(m=>`<div class="note"><div class="w">${esc(m.name||'Ohne Namen')}${m.zeit&&!isNaN(new Date(m.zeit))?', '+esc(new Date(m.zeit).toLocaleDateString('de-DE')):''}</div>${esc(m.text)}${m.antwort?`<div class="note" style="margin-top:8px;border-color:var(--sea)"><div class="w">Antwort von Claude</div>${esc(m.antwort)}</div>`:''}</div>`).join(''):'<p class="mute">Noch keine Ideen eingetragen.</p>'}
+$('#iForm').addEventListener('submit',async e=>{e.preventDefault();const name=$('#iName').value.trim(),text=$('#iText').value.trim();if(!name||!text)return;
+  const btn=e.target.querySelector('button');btn.disabled=true;
+  try{if(!db)throw 0;await db.collection('ideen').add({name,text,zeit:new Date().toISOString()});$('#iText').value='';$('#iInfo').textContent='Danke, die Idee ist gespeichert.'}
+  catch(err){let k=false;try{await navigator.clipboard.writeText(name+': '+text);k=true}catch(x){}
+    $('#iInfo').textContent='Mit diesem Zugang lässt sich hier nichts speichern. '+(k?'Euer Text ist kopiert, bitte schickt ihn per Nachricht.':'Bitte kopiert euren Text und schickt ihn per Nachricht.')}
+  finally{btn.disabled=false}});
 $('#copyAll').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(summary());toast('Kopiert')}catch(e){$('#cText').value=summary();$('#cText').select();toast('Text steht im Feld, bitte selbst kopieren')}});
 
 /* ---------- kpis, facts, credits ---------- */
-function renderKpis(){const {total}=legs();const ja=ITEMS.filter(i=>S.votes[i.id]==='ja').length;const open=ITEMS.filter(i=>!S.votes[i.id]).length;
+function renderKpis(){const {total}=legs();const ja=ITEMS.filter(i=>S.votes[i.id]==='ja').length;const open=ITEMS.filter(i=>inRoute(i)&&!S.votes[i.id]).length;
   $('#kpis').innerHTML=`<div class="kpi ${total!==23?'bad':''}"><b>${total}/23</b><span>Nächte verplant</span></div><div class="kpi"><b>${ja}</b><span>Ausflüge mit Ja</span></div><div class="kpi"><b>${open}</b><span>noch offen</span></div>`}
 $('#facts').innerHTML=R.facts.map(([a,b])=>`<div class="fact ${a==='Sicherheit'?'warn':''}"><b>${esc(a)}</b><br>${esc(b)}</div>`).join('')+`<div class="fact"><b>Flüge</b><br>${esc(R.flights.hin)}.<br>${esc(R.flights.rueck)}.</div>`;
+$('#saison').innerHTML=R.saison.map(x=>`<div class="fact ${x.gut?'gut':''}"><b>${esc(x.ort)}</b><br><b class="small">${esc(x.kurz)}</b><br>${esc(x.text)}</div>`).join('')+`<p class="small mute" style="grid-column:1/-1;margin:0">Quellen: ${R.saisonQ.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(', ')}</p>`;
 $('#credits').innerHTML=ITEMS.filter(i=>i.photo).map(i=>`<p>${esc(i.title)}: <a href="${commons(i.photo.file)}" target="_blank" rel="noopener">${esc(i.photo.file)}</a>, ${esc(i.photo.by)}, ${esc(i.photo.lic)}</p>`).join('');
 
-function renderAll(){renderKpis();renderRoute();renderGrid();renderVars();renderSide();renderClaude();drawMap()}
+function renderSwitch(){$('#routeSw').innerHTML=Object.entries(R.routes).map(([k,v])=>`<button type="button" data-route="${k}" aria-pressed="${S.route===k}"><b>${esc(v.name)}${S.route===k?'<i>angezeigt</i>':''}</b><span>${esc(v.sub)}</span></button>`).join('');
+  for(const [z,k] of [['sabah','S'],['kuching','K'],['borneo','N']])document.querySelector(`[data-z=${z}]`).hidden=S.route!==k;
+  $('#cmp').innerHTML=R.vergleich.map(([k,rows,fz])=>`<div class="${S.route===k?'on':''}"><h3>${esc(R.routes[k].name)}</h3><p class="fz">${esc(fz)}</p><dl>${rows.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl><button type="button" class="btn ghost" data-route="${k}" ${S.route===k?'disabled':''}>${S.route===k?'Wird angezeigt':'Diese Route zeigen'}</button></div>`).join('')}
+function renderAll(){renderSwitch();renderKpis();renderRoute();renderGrid();renderVars();renderSide();renderClaude();drawMap()}
 
 /* ---------- events (delegated) ---------- */
 document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
   if(t.dataset.vote){setVote(t.dataset.id,t.dataset.vote)}
   else if(t.dataset.n){const id=t.dataset.sid;S.nights[id]=Math.max(0,Math.min(10,S.nights[id]+ +t.dataset.n));if(R.stops.find(s=>s.id===id).opt&&S.nights[id]>0)S.opt[id]=true;savePlan();renderAll()}
-  else if(t.dataset.var){S.variant=t.dataset.var;savePlan();sel={type:'stop',id:'bade'};renderAll()}
+  else if(t.dataset.route){if(t.dataset.route!==S.route){S.route=t.dataset.route;useRoute();sel={type:'stop',id:'kl1'};focus=null;zoom='all';F.stop='';savePlan();renderFilters();renderAll()}}
+  else if(t.dataset.var){const alt=S.variant,neu=t.dataset.var;if(R.routes[S.route].vars){if(alt==='B'&&neu!=='B')S.nights.bade+=S.nights.kbr;if(alt!=='B'&&neu==='B')S.nights.bade=Math.max(0,S.nights.bade-S.nights.kbr);S.variant=neu}savePlan();sel={type:'stop',id:'bade'};renderAll()}
   else if(t.dataset.stopsel){select('stop',t.dataset.stopsel);document.querySelector('.stage').scrollIntoView({block:'start'})}
   else if(t.dataset.itemsel){select('item',t.dataset.itemsel)}
   else if(t.dataset.mapsel){select('item',t.dataset.mapsel);document.querySelector('.stage').scrollIntoView({block:'start'})}
@@ -480,7 +546,7 @@ document.addEventListener('input',e=>{const t=e.target;
   if(t.dataset.note!==undefined&&t.dataset.note){setNote(t.dataset.note,t.value);document.querySelectorAll(`textarea[data-note="${CSS.escape(t.dataset.note)}"]`).forEach(x=>{if(x!==t)x.value=t.value})}
   if(t.dataset.stopnote){S.stopNotes[t.dataset.stopnote]=t.value;savePlan()}});
 
-renderFilters();renderAll();
+renderFilters();renderAll();renderIdeen();
 
 /* ---------- cloud storage ---------- */
 (async()=>{try{
@@ -491,8 +557,9 @@ renderFilters();renderAll();
     for(const d of snap.docs){const x=d.data()||{};S.votes[d.id]=x.wahl||'';S.notes[d.id]=x.notiz||''}
     saveLocal();renderKpis();renderGrid();renderClaude();drawMap();if(sel.type==='item')renderSide()},()=>{});
   db.doc('plan/route').onSnapshot(d=>{if(!d.exists){if(!d.metadata.fromCache)write('plan/route',planDoc());return}const x=d.data();
-    if(x.nights)S.nights=Object.assign({},S.nights,x.nights);if(x.opt)S.opt=Object.assign({},S.opt,x.opt);if(x.variant)S.variant=x.variant;if(x.stopNotes)S.stopNotes=Object.assign({},x.stopNotes);
-    saveLocal();renderKpis();renderRoute();renderVars();drawMap();renderSide()},()=>{});
+    const vor=S.route;adopt(x);useRoute();if(vor!==S.route){sel={type:'stop',id:'kl1'};focus=null}
+    saveLocal();renderFilters();renderAll()},()=>{});
+  db.collection('ideen').onSnapshot(snap=>{IDEEN=snap.docs.map(d=>d.data()||{});renderIdeen()},()=>{});
   db.collection('kommentare').onSnapshot(snap=>{S.msgs=snap.docs.map(d=>Object.assign({id:d.id},d.data()));saveLocal();renderClaude()},()=>{});
  }catch(e){db=null;mode='local'}})();
 }

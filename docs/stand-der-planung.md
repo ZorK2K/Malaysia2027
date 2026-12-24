@@ -1,6 +1,6 @@
 # Stand der Planung
 
-**Stand: 08.12.2026**
+**Stand: 24.12.2026**
 
 ## Fest bzw. gesetzt
 
@@ -13,40 +13,49 @@
 
 - Noch nichts (keine Unterkünfte, keine Inlandsflüge).
 
-## Entwurf der Route
+## Drei Routen als Alternativen
 
-| Nächte | Ort | Datum | Pool |
+Die Familie hält seit 24.12.2026 mehrere Routen offen und will erst Reiseführer, Berichte und Foren lesen.
+Empfohlener Termin für die Wahl: Ende März 2027. Gesetzt ist: Die Familie will echte Orang-Utans sehen, im Schutzgebiet mit Infos oder auf einer Trekking- oder Flusstour. „Nur Festland“ ist deshalb gestrichen.
+
+| Datum | Route Kuching | Route Sabah | Kuala Lumpur und nur Borneo |
 |---|---|---|---|
-| 3 | Kuala Lumpur | So 15.08. – Mi 18.08. | ja |
-| 3 | Cameron Highlands | Mi 18.08. – Sa 21.08. | nein (kühl) |
-| 2 | Sepilok | Sa 21.08. – Mo 23.08. | nein |
-| 2 | Kinabatangan-Fluss | Mo 23.08. – Mi 25.08. | nein |
-| 2 + 2 | Kundasang, dann Kota Kinabalu | Mi 25.08. – So 29.08. | ja in KK |
-| 7 | Badefinale | So 29.08. – So 05.09. | ja |
-| 2 | Kuala Lumpur, letzte Nacht im Flughafenhotel | So 05.09. – Di 07.09. | ja |
+| 15.–18.08. | Kuala Lumpur (3 Nächte) | Kuala Lumpur (3) | Kuala Lumpur (3) |
+| 18.–28.08. | George Town (4), Damai-Strand (2), Kuching (4) | George Town (2), Sepilok (2), Kinabatangan (2), Kundasang (2), Kota Kinabalu (2) | Damai-Strand (2), Kuching (4), Mulu (3, ab 24.08.), Kundasang (2, ab 27.08.) |
+| 28.08.–05.09. | Perhentian Besar (8) | Kota Bharu (1), Perhentian Besar (7) | Insel Gaya (5, ab 29.08.), Kota Kinabalu (2) |
+| 05.–07.09. | Kuala Lumpur (2) | Kuala Lumpur (2) | Kuala Lumpur (2) |
+| Orang-Utans | Schutzgebiet Semenggoh | Schutzzentrum Sepilok und wilde Tiere am Kinabatangan | Schutzgebiet Semenggoh |
+| Inlandsflüge | rund 1.090 € | rund 1.210 € | rund 1.110 € |
 
-Optionale Abstecher, die noch im Gespräch sind: Ipoh, Penang (George Town), Melaka, Taman Negara.
+Details: `reiseplan/index.html` und Dashboard. Der ältere Entwurf mit nur einer Route steht noch in `plan/tag-fuer-tag-plan.md`.
 
 ## Bisherige Empfehlungen
 
 - **Badefinale: Perhentian Besar** (Variante B). Bestes Wetter Ende August, flaches Schnorcheln vom Strand,
   günstiges Tauchen. Kostet einen Reisetag mehr. Kota Kinabalu ist die bequeme Reserve.
   Semporna/Mabul gestrichen (AA rät dringend ab, sehr teuer). → `recherche/badefinale-vergleich.md`
+- **Tauchen/Schnorcheln:** Kinder schnorcheln, ein Elternteil taucht (Schnuppertauchen für Kinder ab 8 Jahren möglich). Unterkunft auf Perhentian
+  bis Ende Februar 2027 buchen, weil Schulferien sind. Empfehlung: Tuna Bay Island Resort, Ersatz Abdul's Chalet.
+  Schnuppertauchen geplant am Mi 01.09.2027. → `recherche/schnorcheln-ohne-boot-perhentian.md` → `recherche/tauchen-schnorcheln-mit-kindern.md`
 - **Sepilok:** Sepilok B&B, Familienzimmer, ca. 154 € für 2 Nächte, kostenlos stornierbar.
 - **Kinabatangan:** Borneo Natural Sukau Bilit Resort, 3 Tage/2 Nächte als Paket, ca. 580 € für alle 4.
   → `recherche/unterkuenfte-sepilok-kinabatangan.md`
 - **Letzte Nacht** am Flughafen KLIA (z. B. Sama-Sama), weil der Rückflug um 09:30 geht.
 
-## Inlandsflüge (Preise Kiwi.com, 07.12.2026, alle 4 Personen)
+## Inlandsflüge (Preise Kiwi.com, 24.12.2026, alle 4 Personen)
 
 | Strecke | Datum | Flug | Preis |
 |---|---|---|---|
-| Kuala Lumpur → Sandakan | Sa 21.08. | MH2668, 14:50–17:45 | 292 € |
-| Kota Kinabalu → KL → Kota Bharu (Variante B) | So 29.08. | FY2531 + MH1396 | 540 € |
-| Kota Bharu → Kuala Lumpur (Variante B) | So 05.09. | MH1427, 14:50–16:05 | 223 € |
-| Kota Kinabalu → Kuala Lumpur (Variante A) | So 05.09. | MH4456, 10:10–12:50 | 317 € |
-
-Summe Inlandsflüge mit Perhentian: ca. 1.055 €; mit Sabah-Variante ca. 610 €.
+| Beide: Kuala Lumpur → Penang | Mi 18.08. | Zug und Fähre, ca. 4 Std. (oder Flug, 146 €) | ca. 78 RM pro Erwachsenem |
+| Kuching: Penang → Kuching | So 22.08. | AK5432, 14:20 | 322 €, ⚠️ ca. 365 € mit zwei Koffern |
+| Kuching: Kuching → Kota Bharu | Sa 28.08. | AK5507 | 575 € mit zwei Koffern |
+| Sabah: Penang → Sandakan über KL | Fr 20.08. | MH1143 + MH2668, 09:50–17:45 | 385 € mit Koffern |
+| Sabah: Kota Kinabalu → Kota Bharu | Sa 28.08. | AK5345, 17:40–20:15 | 676 € mit zwei Koffern |
+| Kuching und Sabah: Kota Bharu → Subang (KL) | So 05.09. | MH5311 | 146 € |
+| Nur Borneo: Kuala Lumpur → Kuching | Mi 18.08. | MH4660, 08:30 | 232 € mit Koffern |
+| Nur Borneo: Kuching → Mulu | Di 24.08. | MY3752, 09:45 | 305 € mit Koffern |
+| Nur Borneo: Mulu → Kota Kinabalu | Fr 27.08. | MY3252, 11:50 | 263 € mit Koffern |
+| Nur Borneo: Kota Kinabalu → Kuala Lumpur | So 05.09. | MH4456, 10:10 | 312 € mit Koffern |
 
 ## Woher das alles kommt
 
