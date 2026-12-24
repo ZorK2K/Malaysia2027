@@ -11,7 +11,8 @@ Festland und Borneo passen in 23 Nächte, wenn auf Borneo nur eine Gegend besuch
 | 3 | Kuala Lumpur | 15.–18.08. |
 | 2 | Cameron Highlands | 18.–20.08. |
 | 3 | Penang | 20.–23.08. |
-| 5 | Kuching | 23.–28.08. |
+| 2 | Damai-Strand bei Kuching | 23.–25.08. |
+| 3 | Kuching | 25.–28.08. |
 | 8 | Perhentian Besar | 28.08.–05.09. |
 | 2 | Kuala Lumpur | 05.–07.09. |
 
@@ -32,6 +33,10 @@ Festland und Borneo passen in 23 Nächte, wenn auf Borneo nur eine Gegend besuch
 | Kota Bharu – Subang (KL) | So 05.09., MH5311, 15:40–16:50 | 146 € mit Koffern |
 
 Kuching – Kota Bharu geht nur Di, Do und Sa [5].
+
+## Abgleich mit dem Reisestil
+
+Grundlage ist `docs/reisestil.md`. Deshalb ein Hauptpunkt am Vormittag, Mittagspause und zwei Wasserblöcke. Der erste liegt am Damai-Strand (Hotels 183–214 € für 2 Nächte, Booking.com, 24.12.2026), direkt neben dem Kulturdorf. Er ist zum Ausruhen, nicht zum Schnorcheln. Ob dort im August Quallen oder Krokodile ein Problem sind, ist ⚠️ nicht geklärt. Die Insel bleibt mit 8 Nächten länger als die üblichen 2 bis 5.
 
 ## Risiko Rauch
 
